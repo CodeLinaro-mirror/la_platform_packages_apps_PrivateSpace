@@ -20,7 +20,7 @@
     package="com.android.privatespace">
 
     <application
-        android:label="Private Space">
+        android:label="@string/private_space_app_label">
         <activity android:name=".PrivateSpaceActivity"
             android:exported="true"
             android:theme="@style/Theme.Transparent">
