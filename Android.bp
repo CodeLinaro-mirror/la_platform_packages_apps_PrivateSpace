@@ -13,3 +13,19 @@ license {
         "NOTICE",
     ],
 }
+
+android_app {
+    name: "PrivateSpace",
+    certificate: "platform",
+    platform_apis: true,
+    privileged: true,
+    optimize: {
+        enabled: true,
+    },
+    srcs: [
+        "src/**/*.kt",
+    ],
+    static_libs: [
+        "androidx.appcompat_appcompat",
+    ],
+}
