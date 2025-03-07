@@ -24,4 +24,14 @@
     <string name="shortcut_label_add_files">Add files</string>
     <!-- Label for the app shortcut to launch the market  app. [CHAR LIMIT=25] -->
     <string name="shortcut_label_open_market_app">Install apps</string>
+    <!-- Title of the move content dialog shown to the user to choose between moving and copying files into Private Space. -->
+    <string name="move_files_dialog_title">Move or copy files?</string>
+    <!-- Summary text of the move content dialog shown to the user to choose between moving and copying files into Private Space. -->
+    <string name="move_files_dialog_summary">If you move these files to your private space, they will be removed from their original folders</string>
+    <!-- Label for the move content dialog button to choose to move files. -->
+    <string name="move_files_dialog_button_label_move">Move</string>
+    <!-- Label for the move content dialog button to choose to copy files. -->
+    <string name="move_files_dialog_button_label_copy">Copy</string>
+    <!-- Label for the move content dialog button to choose to cancel the operation. -->
+    <string name="move_files_dialog_button_label_cancel">Cancel</string>
 </resources>

@@ -20,25 +20,35 @@ import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.content.IntentSender.SendIntentException
 import android.content.pm.LauncherApps
-import android.net.Uri
 import android.os.Bundle
 import android.util.Log
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
 import androidx.activity.result.ActivityResultLauncher
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.appcompat.app.AppCompatActivity
+import androidx.activity.viewModels
+import androidx.compose.material3.Button
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.res.stringResource
 
 /**
  * The main activity for the Private Space system app.
  *
  * This activity handles the following actions:
- * - `com.android.privatespace.action.ADD_FILES`: Opens a document picker to select files to add to
- *   the Private Space.
  * - `com.android.privatespace.action.OPEN_MARKET_APP`: Opens the market app (e.g. Play Store) to
  *   allow the user to install apps in the Private Space.
+ * - `com.android.privatespace.action.ADD_FILES`: Opens a document picker to select files to add to
+ *   the Private Space. When the document picker intent returns the dialog is shown to the user to
+ *   choose between moving the files to the Private Space, copying them, or canceling the operation.
  */
-class PrivateSpaceActivity : AppCompatActivity() {
+class PrivateSpaceActivity : ComponentActivity() {
 
     private lateinit var documentPickerLauncher: ActivityResultLauncher<Intent>
+
+    private val viewModel: PrivateSpaceViewModel by viewModels()
 
     companion object {
         private const val TAG = "PrivateSpaceActivity"
@@ -48,6 +58,7 @@ class PrivateSpaceActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+
         documentPickerLauncher =
             registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
                 if (result.resultCode == RESULT_OK) {
@@ -57,9 +68,11 @@ class PrivateSpaceActivity : AppCompatActivity() {
                         TAG,
                         "Document picker activity result not OK: resultCode = ${result.resultCode}",
                     )
-                    finish()
+                    viewModel.finishFlow()
                 }
             }
+
+        setContent { PrivateSpaceAppTheme { PrivateSpaceActivityScreen(viewModel = viewModel) } }
         handleIntent(intent)
     }
 
@@ -72,7 +85,7 @@ class PrivateSpaceActivity : AppCompatActivity() {
             else -> {
                 Log.d(TAG, "No known action specified")
                 // TODO(b/397383858): default to the Private Space settings screen
-                finish()
+                viewModel.finishFlow()
             }
         }
     }
@@ -92,7 +105,7 @@ class PrivateSpaceActivity : AppCompatActivity() {
             applicationContext.getSystemService(LauncherApps::class.java)
                 ?: run {
                     Log.e(TAG, "Failed to get LauncherApps service")
-                    finish()
+                    viewModel.finishFlow()
                     return
                 }
 
@@ -124,7 +137,7 @@ class PrivateSpaceActivity : AppCompatActivity() {
                 else -> throw e
             }
         } finally {
-            finish()
+            viewModel.finishFlow()
         }
     }
 
@@ -139,15 +152,40 @@ class PrivateSpaceActivity : AppCompatActivity() {
             }
         }
 
-        if (uris.isEmpty()) {
-            finish()
-            return
-        }
-
-        showAlertDialog(uris)
+        viewModel.showMoveFilesDialog(uris)
     }
 
-    private fun showAlertDialog(uris: List<Uri>) {
-        // TODO(b/394020346): implement the dialog
+    @Composable
+    fun PrivateSpaceActivityScreen(viewModel: PrivateSpaceViewModel) {
+        when (viewModel.uiState) {
+            PrivateSpaceUiState.STARTED -> {
+                // Show nothing, wait for the results of the document picker.
+            }
+            PrivateSpaceUiState.SHOW_MOVE_FILES_DIALOG -> {
+                ThreeButtonAlertDialog(
+                    onDismissRequest = viewModel::finishFlow,
+                    title = stringResource(R.string.move_files_dialog_title),
+                    message = stringResource(R.string.move_files_dialog_summary),
+                    primaryButton = {
+                        Button(onClick = viewModel::moveFiles) {
+                            Text(stringResource(R.string.move_files_dialog_button_label_move))
+                        }
+                    },
+                    secondaryButton = {
+                        OutlinedButton(onClick = viewModel::copyFiles) {
+                            Text(stringResource(R.string.move_files_dialog_button_label_copy))
+                        }
+                    },
+                    dismissButton = {
+                        TextButton(onClick = viewModel::finishFlow) {
+                            Text(stringResource(R.string.move_files_dialog_button_label_cancel))
+                        }
+                    },
+                )
+            }
+            PrivateSpaceUiState.FINISHED -> {
+                finish()
+            }
+        }
     }
 }
