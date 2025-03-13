@@ -17,6 +17,9 @@
  */
  -->
 <resources>
+    <!-- TODO(b/398234821): update the description to note that the label under the app icon is different once it is implemented -->
+    <!-- The name of the application as it appears under the main Launcher icon and in Settings apps stats -->
+    <string name="private_space_app_label">Private Space</string>
     <!-- Label for the app shortcut to start the workflow for moving files into Private Space. [CHAR LIMIT=25] -->
     <string name="shortcut_label_add_files">Add files</string>
     <!-- Label for the app shortcut to launch the market  app. [CHAR LIMIT=25] -->
