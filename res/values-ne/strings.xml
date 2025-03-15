@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+/**
+ * Copyright (c) 2025, The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+  -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- no translation found for private_space_app_label (4816454052314284927) -->
+    <skip />
+    <!-- no translation found for shortcut_label_add_files (5537029952988156354) -->
+    <skip />
+    <!-- no translation found for shortcut_label_open_market_app (4433521224840755768) -->
+    <skip />
+    <string name="move_files_dialog_title" msgid="4288920082565374705">"फाइलहरू सार्ने वा कपी गर्ने हो?"</string>
+    <string name="move_files_dialog_summary" msgid="5669539681627056766">"तपाईंले यी फाइलहरू सारेर आफ्नो निजी स्पेसमा लैजानुभयो भने ती फाइलका मूल फोल्डरहरूबाट ती फाइल हटाइने छन्"</string>
+    <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"सार्नुहोस्"</string>
+    <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"कपी गर्नुहोस्"</string>
+    <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"रद्द गर्नुहोस्"</string>
+</resources>

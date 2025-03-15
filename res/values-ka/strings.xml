@@ -22,14 +22,9 @@
     <string name="private_space_app_label" msgid="4816454052314284927">"კერძო სივრცე"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"ფაილების დამატება"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"აპების ინსტალაცია"</string>
-    <!-- no translation found for move_files_dialog_title (4288920082565374705) -->
-    <skip />
-    <!-- no translation found for move_files_dialog_summary (5669539681627056766) -->
-    <skip />
-    <!-- no translation found for move_files_dialog_button_label_move (1751064793113192183) -->
-    <skip />
-    <!-- no translation found for move_files_dialog_button_label_copy (7432216057718935377) -->
-    <skip />
-    <!-- no translation found for move_files_dialog_button_label_cancel (1323427446951554831) -->
-    <skip />
+    <string name="move_files_dialog_title" msgid="4288920082565374705">"ფაილების გადაადგილება გსურთ თუ კოპირება?"</string>
+    <string name="move_files_dialog_summary" msgid="5669539681627056766">"თუ ამ ფაილებს თქვენს კერძო სივრცეში გადაიტანთ, ისინი თავიანთი თავდაპირველი საქაღალდეებიდან ამოიშლება"</string>
+    <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"გადატანა"</string>
+    <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"კოპირება"</string>
+    <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"გაუქმება"</string>
 </resources>

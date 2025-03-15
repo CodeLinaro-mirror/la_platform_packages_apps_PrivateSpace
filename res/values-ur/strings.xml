@@ -22,14 +22,9 @@
     <string name="private_space_app_label" msgid="4816454052314284927">"نجی اسپیس"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"فائلز شامل کریں"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"ایپس انسٹال کریں"</string>
-    <!-- no translation found for move_files_dialog_title (4288920082565374705) -->
-    <skip />
-    <!-- no translation found for move_files_dialog_summary (5669539681627056766) -->
-    <skip />
-    <!-- no translation found for move_files_dialog_button_label_move (1751064793113192183) -->
-    <skip />
-    <!-- no translation found for move_files_dialog_button_label_copy (7432216057718935377) -->
-    <skip />
-    <!-- no translation found for move_files_dialog_button_label_cancel (1323427446951554831) -->
-    <skip />
+    <string name="move_files_dialog_title" msgid="4288920082565374705">"فائلوں کو منتقل کریں یا کاپی کریں؟"</string>
+    <string name="move_files_dialog_summary" msgid="5669539681627056766">"اگر آپ ان فائلوں کو اپنی پرائیویٹ اسپیس پر منتقل کرتے ہیں تو انہیں ان کے اصل فولڈرز سے ہٹا دیا جائے گا"</string>
+    <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"منتقل کریں"</string>
+    <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"کاپی کریں"</string>
+    <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"منسوخ کریں"</string>
 </resources>
