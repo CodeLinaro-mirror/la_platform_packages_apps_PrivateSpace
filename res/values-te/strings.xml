@@ -22,14 +22,9 @@
     <string name="private_space_app_label" msgid="4816454052314284927">"ప్రైవేట్ స్పేస్"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"ఫైళ్లను జోడించండి"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"యాప్‌లు ఇన్‌స్టాల్ చేయండి"</string>
-    <!-- no translation found for move_files_dialog_title (4288920082565374705) -->
-    <skip />
-    <!-- no translation found for move_files_dialog_summary (5669539681627056766) -->
-    <skip />
-    <!-- no translation found for move_files_dialog_button_label_move (1751064793113192183) -->
-    <skip />
-    <!-- no translation found for move_files_dialog_button_label_copy (7432216057718935377) -->
-    <skip />
-    <!-- no translation found for move_files_dialog_button_label_cancel (1323427446951554831) -->
-    <skip />
+    <string name="move_files_dialog_title" msgid="4288920082565374705">"ఫైళ్లను తరలించాలా లేక కాపీ చేయాలా?"</string>
+    <string name="move_files_dialog_summary" msgid="5669539681627056766">"మీరు ఈ ఫైళ్లను మీ ప్రైవేట్ స్పేస్‌కు తరలిస్తే, అవి వాటి ఒరిజినల్ ఫోల్డర్‌ల నుండి తీసివేయబడతాయి"</string>
+    <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"తరలించండి"</string>
+    <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"కాపీ చేయండి"</string>
+    <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"రద్దు చేయండి"</string>
 </resources>
