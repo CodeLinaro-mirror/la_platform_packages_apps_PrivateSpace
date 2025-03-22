@@ -49,9 +49,9 @@
     <!-- Move files completion notification description-->
     <string name="filetransfer_notification_move_complete_text">Your chosen files were moved to your private space</string>
     <!-- Label for the copy/move files notification action button-->
-    <string name="filetransfer_notification_action_label">Show in files</string>
-    <!-- Move content notification channel name as it appears in the notification settings of the Private space app.-->
-    <string name="filetransfer_notification_channel_name">File Transfer Progress</string>
-    <!-- Move content notification channel description as it appears in the notification settings of the Private space app.-->
-    <string name="filetransfer_notification_channel_description">"Progress, completion and error notifications for file transfer"</string>
+    <string name="filetransfer_notification_action_label">Show files</string>
+    <!-- Move content notification channel name as it appears in the notification settings of the Private space app. [CHAR LIMIT=40]-->
+    <string name="filetransfer_notification_channel_name">File transfer notifications</string>
+    <!-- Move content notification channel description as it appears in the notification settings of the Private space app. [CHAR LIMIT=300]-->
+    <string name="filetransfer_notification_channel_description">"When you copy or move files to your private space, you can receive notifications to update you on the progress"</string>
 </resources>
