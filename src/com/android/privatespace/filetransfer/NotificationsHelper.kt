@@ -1,0 +1,169 @@
+/*
+ * Copyright (C) 2025 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+package com.android.privatespace.filetransfer
+
+import android.app.DownloadManager
+import android.app.Notification
+import android.app.NotificationChannel
+import android.app.NotificationManager
+import android.app.PendingIntent
+import android.content.Context
+import android.content.Intent
+import com.android.privatespace.R
+import java.util.concurrent.atomic.AtomicBoolean
+
+/** A helper class to send file transfer progress and completion notifications to the user */
+class NotificationsHelper(private val context: Context) {
+
+    companion object {
+        private val NOTIFICATION_CHANNEL_ID: String = "FileTransferProgress"
+        const val NOTIFICATION_ID: Int = 1
+    }
+
+    private var canUpdateProgressNotification = AtomicBoolean(true)
+
+    private var notificationManager: NotificationManager =
+        context.getSystemService(NotificationManager::class.java)
+
+    fun createNotificationChannel() {
+        val channel =
+            NotificationChannel(
+                NOTIFICATION_CHANNEL_ID,
+                context.getString(R.string.filetransfer_notification_channel_name),
+                NotificationManager.IMPORTANCE_HIGH,
+            )
+        channel.description =
+            context.getString(R.string.filetransfer_notification_channel_description)
+        notificationManager.createNotificationChannel(channel)
+    }
+
+    fun displayCompletionNotification(numberOfFiles: Int, keepOriginal: Boolean) {
+        canUpdateProgressNotification.getAndSet(false)
+        val notification = buildCompletionNotification(numberOfFiles, keepOriginal)
+        notificationManager.notify(NOTIFICATION_ID, notification)
+    }
+
+    fun updateProgressNotification(progress: Int, numberOfFiles: Int, keepOriginal: Boolean) {
+        val notification = buildProgressNotification(progress, numberOfFiles, keepOriginal)
+        if (canUpdateProgressNotification.acquire) {
+            notificationManager.notify(NOTIFICATION_ID, notification)
+        }
+    }
+
+    fun buildProgressNotification(
+        progress: Int,
+        numberOfFiles: Int,
+        keepOriginal: Boolean,
+    ): Notification {
+        val openFileIntent = Intent(DownloadManager.ACTION_VIEW_DOWNLOADS)
+        openFileIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+
+        val notificationTitle =
+            context.resources.getString(
+                if (keepOriginal) R.string.filetransfer_notification_copy_progress_title
+                else R.string.filetransfer_notification_move_progress_title,
+                numberOfFiles,
+            )
+        val notificationText =
+            context
+                .getResources()
+                .getString(
+                    if (keepOriginal) R.string.filetransfer_notification_copy_progress_text
+                    else R.string.filetransfer_notification_move_progress_text
+                )
+
+        val pendingIntent =
+            PendingIntent.getActivity(
+                context,
+                0,
+                openFileIntent,
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+            )
+
+        return baseNotificationBuilder(notificationTitle, notificationText, context)
+            .setOngoing(true)
+            .setProgress(100, progress, false)
+            .setContentIntent(pendingIntent)
+            .addAction(
+                Notification.Action.Builder(
+                        R.drawable.ic_private_profile_badge,
+                        context.resources.getString(
+                            R.string.filetransfer_notification_action_label
+                        ),
+                        pendingIntent,
+                    )
+                    .build()
+            )
+            .build()
+    }
+
+    private fun buildCompletionNotification(
+        numberOfFiles: Int,
+        keepOriginal: Boolean,
+    ): Notification {
+        val openFileIntent = Intent(DownloadManager.ACTION_VIEW_DOWNLOADS)
+        openFileIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+
+        val notificationTitle =
+            context.resources.getString(
+                if (keepOriginal) R.string.filetransfer_notification_copy_complete_title
+                else R.string.filetransfer_notification_move_complete_title,
+                numberOfFiles,
+            )
+        val notificationText =
+            context.resources.getString(
+                if (keepOriginal) R.string.filetransfer_notification_copy_complete_text
+                else R.string.filetransfer_notification_move_complete_text
+            )
+
+        val pendingIntent =
+            PendingIntent.getActivity(
+                context,
+                0,
+                openFileIntent,
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+            )
+
+        return baseNotificationBuilder(notificationTitle, notificationText, context)
+            .setOngoing(false)
+            .setContentIntent(pendingIntent)
+            .setAutoCancel(true)
+            .addAction(
+                Notification.Action.Builder(
+                        R.drawable.ic_private_profile_badge,
+                        context.resources.getString(
+                            R.string.filetransfer_notification_action_label
+                        ),
+                        pendingIntent,
+                    )
+                    .build()
+            )
+            .build()
+    }
+
+    private fun baseNotificationBuilder(
+        contentTitle: String,
+        contentText: String,
+        context: Context,
+    ): Notification.Builder {
+        return Notification.Builder(context, NOTIFICATION_CHANNEL_ID)
+            .setContentTitle(contentTitle)
+            .setContentText(contentText)
+            .setSmallIcon(R.drawable.ic_private_profile_badge)
+            .setOnlyAlertOnce(true)
+    }
+}

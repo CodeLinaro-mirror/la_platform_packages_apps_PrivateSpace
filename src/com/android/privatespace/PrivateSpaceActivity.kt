@@ -167,12 +167,12 @@ class PrivateSpaceActivity : ComponentActivity() {
                     title = stringResource(R.string.move_files_dialog_title),
                     message = stringResource(R.string.move_files_dialog_summary),
                     primaryButton = {
-                        Button(onClick = viewModel::moveFiles) {
+                        Button(onClick = { viewModel.moveFiles(applicationContext) }) {
                             Text(stringResource(R.string.move_files_dialog_button_label_move))
                         }
                     },
                     secondaryButton = {
-                        OutlinedButton(onClick = viewModel::copyFiles) {
+                        OutlinedButton(onClick = { viewModel.copyFiles(applicationContext) }) {
                             Text(stringResource(R.string.move_files_dialog_button_label_copy))
                         }
                     },

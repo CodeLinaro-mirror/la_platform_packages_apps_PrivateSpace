@@ -33,7 +33,7 @@
                 android:resource="@xml/shortcuts" />
         </activity>
         <service
-            android:name=".FileTransferService"
+            android:name=".filetransfer.FileTransferService"
             android:exported="false"
             android:foregroundServiceType="mediaProcessing" />
 
@@ -41,5 +41,7 @@
 
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROCESSING" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
+    <uses-sdk android:minSdkVersion="36" android:targetSdkVersion="36" />
 </manifest>
