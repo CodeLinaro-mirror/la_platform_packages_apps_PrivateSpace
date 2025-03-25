@@ -24,26 +24,15 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Перамясціць"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Капіраваць"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Скасаваць"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (2461931256956245376) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (5822981195498127235) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (667008084900445279) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (2912472815860378028) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (3335832577999712410) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7414106168630442326) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (1851705090163843207) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (3869201560583963976) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_action_label (246086497333748169) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_name (7594734885507774601) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_description (9001002114688425095) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"Капіраванне файлаў (<xliff:g id="FILES">%1$d</xliff:g>)"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"Перамяшчэнне файлаў (<xliff:g id="FILES">%1$d</xliff:g>)"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"Файлы (<xliff:g id="FILES">%1$d</xliff:g>) скапіраваны"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"Файлы (<xliff:g id="FILES">%1$d</xliff:g>) перамешчаны"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"Выбраныя файлы капіруюцца ў прыватную прастору"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"Выбраныя файлы перамяшчаюцца ў прыватную прастору"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"Выбраныя файлы былі скапіраваны ў прыватную прастору"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"Выбраныя файлы былі перамешчаны ў прыватную прастору"</string>
+    <string name="filetransfer_notification_action_label" msgid="246086497333748169">"Паказаць ва ўкладцы \"Файлы\""</string>
+    <string name="filetransfer_notification_channel_name" msgid="7594734885507774601">"Стан пераносу файла"</string>
+    <string name="filetransfer_notification_channel_description" msgid="9001002114688425095">"Апавяшчэнні пра стан і завяршэнне пераносу файла, а таксама памылкі падчас гэтага працэсу"</string>
 </resources>

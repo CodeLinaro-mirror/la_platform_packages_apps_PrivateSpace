@@ -24,26 +24,15 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"ಸರಿಸಿ"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"ಕಾಪಿ ಮಾಡಿ"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"ರದ್ದುಮಾಡಿ"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (2461931256956245376) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (5822981195498127235) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (667008084900445279) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (2912472815860378028) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (3335832577999712410) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7414106168630442326) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (1851705090163843207) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (3869201560583963976) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_action_label (246086497333748169) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_name (7594734885507774601) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_description (9001002114688425095) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"<xliff:g id="FILES">%1$d</xliff:g> ಫೈಲ್(ಗಳನ್ನು) ಕಾಪಿ ಮಾಡಲಾಗುತ್ತಿದೆ"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"<xliff:g id="FILES">%1$d</xliff:g> ಫೈಲ್(ಗಳನ್ನು) ಮೂವ್ ಮಾಡಲಾಗುತ್ತಿದೆ"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"<xliff:g id="FILES">%1$d</xliff:g> ಫೈಲ್(ಗಳನ್ನು) ಕಾಪಿ ಮಾಡಲಾಗಿದೆ"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"<xliff:g id="FILES">%1$d</xliff:g> ಫೈಲ್(ಗಳನ್ನು) ಮೂವ್ ಮಾಡಲಾಗಿದೆ"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"ನಿಮ್ಮ ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಕಾಪಿ ಮಾಡಲಾಗುತ್ತಿದೆ"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"ನಿಮ್ಮ ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಮೂವ್ ಮಾಡಲಾಗುತ್ತಿದೆ"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"ನಿಮ್ಮ ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಕಾಪಿ ಮಾಡಲಾಗಿದೆ"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"ನಿಮ್ಮ ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಮೂವ್ ಮಾಡಲಾಗಿದೆ"</string>
+    <string name="filetransfer_notification_action_label" msgid="246086497333748169">"ಫೈಲ್‌ಗಳಲ್ಲಿ ತೋರಿಸಿ"</string>
+    <string name="filetransfer_notification_channel_name" msgid="7594734885507774601">"ಫೈಲ್ ವರ್ಗಾವಣೆ ಪ್ರಗತಿ"</string>
+    <string name="filetransfer_notification_channel_description" msgid="9001002114688425095">"ಫೈಲ್ ವರ್ಗಾವಣೆಗಾಗಿ ಪ್ರಗತಿ, ಪೂರ್ಣಗೊಳಿಸುವಿಕೆ ಮತ್ತು ದೋಷದ ನೋಟಿಫಿಕೇಶನ್‌ಗಳು"</string>
 </resources>
