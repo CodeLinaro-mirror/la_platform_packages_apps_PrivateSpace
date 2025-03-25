@@ -20,6 +20,7 @@ import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.content.IntentSender.SendIntentException
 import android.content.pm.LauncherApps
+import android.net.Uri
 import android.os.Bundle
 import android.util.Log
 import androidx.activity.ComponentActivity
@@ -144,10 +145,15 @@ class PrivateSpaceActivity : ComponentActivity() {
     private fun handleDocumentSelection(data: Intent) {
         val uris = buildList {
             // Single URI is passed in data, multiple URIs are passed in clipData
-            data.data?.let { add(it) }
+            data.data?.let {
+                persistUriPermissions(it)
+                add(it)
+            }
             data.clipData?.let { clipData ->
                 for (i in 0 until clipData.itemCount) {
-                    add(clipData.getItemAt(i).uri)
+                    val uri: Uri = clipData.getItemAt(i).uri
+                    persistUriPermissions(uri)
+                    add(uri)
                 }
             }
         }
@@ -187,5 +193,12 @@ class PrivateSpaceActivity : ComponentActivity() {
                 finish()
             }
         }
+    }
+
+    private fun persistUriPermissions(uri: Uri) {
+        applicationContext.contentResolver.takePersistableUriPermission(
+            uri,
+            Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION,
+        )
     }
 }

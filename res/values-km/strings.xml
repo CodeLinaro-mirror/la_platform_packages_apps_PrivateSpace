@@ -24,26 +24,15 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"ផ្លាស់ទី"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"ចម្លង"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"បោះបង់"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (2461931256956245376) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (5822981195498127235) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (667008084900445279) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (2912472815860378028) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (3335832577999712410) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7414106168630442326) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (1851705090163843207) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (3869201560583963976) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_action_label (246086497333748169) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_name (7594734885507774601) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_description (9001002114688425095) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"កំពុងចម្លងឯកសារ <xliff:g id="FILES">%1$d</xliff:g>"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"កំពុងផ្លាស់ទីឯកសារ <xliff:g id="FILES">%1$d</xliff:g>"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"បានចម្លងឯកសារ <xliff:g id="FILES">%1$d</xliff:g>"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"បាន​ផ្លាស់ទី​ឯកសារ <xliff:g id="FILES">%1$d</xliff:g>"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"ឯកសារដែលអ្នកបានជ្រើសរើសកំពុងត្រូវបានចម្លងទៅលំហឯកជនរបស់អ្នក"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"ឯកសារដែលអ្នកបានជ្រើសរើសកំពុងត្រូវបានផ្លាស់ទីទៅលំហឯកជនរបស់អ្នក"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"ឯកសារដែលអ្នកបានជ្រើសរើសត្រូវបានចម្លងទៅលំហឯកជនរបស់អ្នក"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"ឯកសារដែលអ្នកបានជ្រើសរើសត្រូវបានផ្លាស់ទីទៅលំហឯកជនរបស់អ្នក"</string>
+    <string name="filetransfer_notification_action_label" msgid="246086497333748169">"បង្ហាញ​ក្នុង​ឯកសារ"</string>
+    <string name="filetransfer_notification_channel_name" msgid="7594734885507774601">"ដំណើរការនៃការ​ផ្ទេរ​ឯកសារ"</string>
+    <string name="filetransfer_notification_channel_description" msgid="9001002114688425095">"ការជូនដំណឹងអំពីដំណើរការ ការបញ្ចប់ និងបញ្ហាសម្រាប់ការផ្ទេរឯកសារ"</string>
 </resources>
