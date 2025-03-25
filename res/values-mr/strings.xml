@@ -24,26 +24,15 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"हलवा"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"कॉपी करा"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"रद्द करा"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (2461931256956245376) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (5822981195498127235) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (667008084900445279) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (2912472815860378028) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (3335832577999712410) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7414106168630442326) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (1851705090163843207) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (3869201560583963976) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_action_label (246086497333748169) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_name (7594734885507774601) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_description (9001002114688425095) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"<xliff:g id="FILES">%1$d</xliff:g> फाइल कॉपी करत आहे"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"<xliff:g id="FILES">%1$d</xliff:g> फाइल हलवत आहे"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"<xliff:g id="FILES">%1$d</xliff:g> फाइल कॉपी केल्या आहेत"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"<xliff:g id="FILES">%1$d</xliff:g> फाइल हलवल्या आहेत"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"तुमच्या निवडलेल्या फाइल तुमच्या खाजगी स्पेसमध्ये कॉपी केल्या जात आहेत"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"तुमच्या निवडलेल्या फाइल तुमच्या खाजगी स्पेसमध्ये हलवल्या जात आहेत"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"तुमच्या निवडलेल्या फाइल तुमच्या खाजगी स्पेसमध्ये कॉपी केल्या आहेत"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"तुमच्या निवडलेल्या फाइल तुमच्या खाजगी स्पेसमध्ये हलवल्या आहेत"</string>
+    <string name="filetransfer_notification_action_label" msgid="246086497333748169">"फाइल मध्ये दाखवा"</string>
+    <string name="filetransfer_notification_channel_name" msgid="7594734885507774601">"फाइल ट्रान्सफरशी संबंधित प्रगती"</string>
+    <string name="filetransfer_notification_channel_description" msgid="9001002114688425095">"फाइल ट्रान्सफरशी संबंधित प्रगती, पूर्णत्व आणि एरर याची नोटिफिकेशन"</string>
 </resources>
