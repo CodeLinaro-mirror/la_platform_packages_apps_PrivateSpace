@@ -14,9 +14,17 @@
  * limitations under the License.
  */
 
-package com.android.privatespace
+package android.privatespace
 
-import androidx.test.ext.junit.runners.AndroidJUnit4
-import org.junit.runner.RunWith
+import android.net.Uri
 
-@RunWith(AndroidJUnit4::class) class PrivateSpaceActivityTest
+class TestUtils {
+    companion object {
+        fun getTestUris(): List<Uri> {
+            return arrayListOf(
+                Uri.parse("content://example/file1"),
+                Uri.parse("content://example/file2"),
+            )
+        }
+    }
+}

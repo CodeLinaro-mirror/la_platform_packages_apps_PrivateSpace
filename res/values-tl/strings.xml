@@ -32,7 +32,10 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"Inililipat sa iyong pribadong space ang iyong mga napiling file"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"Nakopya sa iyong pribadong space ang iyong mga napiling file"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"Inilipat sa iyong pribadong space ang iyong mga napiling file"</string>
-    <string name="filetransfer_notification_action_label" msgid="246086497333748169">"Ipakita sa mga file"</string>
-    <string name="filetransfer_notification_channel_name" msgid="7594734885507774601">"Pag-usad ng Paglilipat ng File"</string>
-    <string name="filetransfer_notification_channel_description" msgid="9001002114688425095">"Mga notification sa pag-usad, pagtapos, at error para sa paglilipat ng file"</string>
+    <!-- no translation found for filetransfer_notification_action_label (3580418408308393674) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_channel_name (5904517724807973216) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_channel_description (6731093270622225619) -->
+    <skip />
 </resources>

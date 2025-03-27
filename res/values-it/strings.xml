@@ -32,7 +32,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"I file che hai scelto verranno spostati nel tuo spazio privato"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"I file che hai scelto sono stati copiati nel tuo spazio privato"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"I file che hai scelto sono stati spostati nel tuo spazio privato"</string>
-    <string name="filetransfer_notification_action_label" msgid="246086497333748169">"Mostra nei file"</string>
-    <string name="filetransfer_notification_channel_name" msgid="7594734885507774601">"Avanzamento del trasferimento di file"</string>
-    <string name="filetransfer_notification_channel_description" msgid="9001002114688425095">"Notifiche relative ad avanzamento, completamento ed errori per il trasferimento di file"</string>
+    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Mostra file"</string>
+    <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Notifiche di trasferimento file"</string>
+    <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Quando copi o sposti file nel tuo spazio privato, puoi ricevere notifiche per conoscere l\'avanzamento"</string>
 </resources>

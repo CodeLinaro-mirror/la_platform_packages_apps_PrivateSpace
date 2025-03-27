@@ -32,7 +32,10 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"আপোনাৰ বাছনি কৰা ফাইলসমূহ আপোনাৰ প্ৰাইভেট স্পে’চলৈ স্থানান্তৰ কৰি থকা হৈছে"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"আপোনাৰ বাছনি কৰা ফাইলসমূহ আপোনাৰ প্ৰাইভেট স্পে’চলৈ প্ৰতিলিপি কৰা হৈছে"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"আপোনাৰ বাছনি কৰা ফাইলসমূহ আপোনাৰ প্ৰাইভেট স্পে’চলৈ স্থানান্তৰ কৰা হৈছে"</string>
-    <string name="filetransfer_notification_action_label" msgid="246086497333748169">"ফাইলত দেখুৱাওক"</string>
-    <string name="filetransfer_notification_channel_name" msgid="7594734885507774601">"ফাইল স্থানান্তৰণৰ অগ্ৰগতি"</string>
-    <string name="filetransfer_notification_channel_description" msgid="9001002114688425095">"ফাইল স্থানান্তৰণৰ অগ্ৰগতি, সম্পূৰ্ণ হোৱা আৰু আসোঁৱাহ সম্পৰ্কীয় জাননী"</string>
+    <!-- no translation found for filetransfer_notification_action_label (3580418408308393674) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_channel_name (5904517724807973216) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_channel_description (6731093270622225619) -->
+    <skip />
 </resources>
