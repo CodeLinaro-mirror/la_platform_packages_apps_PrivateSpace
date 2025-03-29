@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--  Copyright (C) 2025 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+ -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="private_space_app_label" msgid="4816454052314284927">"نجی اسپیس"</string>
+    <string name="shortcut_label_add_files" msgid="5537029952988156354">"فائلز شامل کریں"</string>
+    <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"ایپس انسٹال کریں"</string>
+    <string name="move_files_dialog_title" msgid="4288920082565374705">"فائلوں کو منتقل کریں یا کاپی کریں؟"</string>
+    <string name="move_files_dialog_summary" msgid="5669539681627056766">"اگر آپ ان فائلوں کو اپنی پرائیویٹ اسپیس پر منتقل کرتے ہیں تو انہیں ان کے اصل فولڈرز سے ہٹا دیا جائے گا"</string>
+    <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"منتقل کریں"</string>
+    <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"کاپی کریں"</string>
+    <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"منسوخ کریں"</string>
+    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"‫<xliff:g id="FILES">%1$d</xliff:g> فائل (فائلز) کاپی ہو رہی ہے"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"‫<xliff:g id="FILES">%1$d</xliff:g> فائل (فائلز) منتقل ہو رہی ہے"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"‫<xliff:g id="FILES">%1$d</xliff:g> فائل (فائلز) کاپی کی گئی"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"‫<xliff:g id="FILES">%1$d</xliff:g> فائل (فائلز) منتقل کر دی گئی"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"آپ کی منتخب فائلز کو آپ کی پرائیویٹ اسپیس میں کاپی کیا جا رہا ہے"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"آپ کی منتخب فائلز کو آپ کی پرائیویٹ اسپیس میں منتقل کیا جا رہا ہے"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"آپ کی منتخب فائلز کو آپ کی پرائیویٹ اسپیس میں کاپی کیا گیا تھا"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"آپ کی منتخب فائلز کو آپ کی پرائیویٹ اسپیس میں منتقل کر دیا گیا تھا"</string>
+    <string name="filetransfer_notification_action_label" msgid="246086497333748169">"فائلز میں دکھائیں"</string>
+    <string name="filetransfer_notification_channel_name" msgid="7594734885507774601">"فائل کی منتقلی کی پیشرفت"</string>
+    <string name="filetransfer_notification_channel_description" msgid="9001002114688425095">"فائل کی منتقلی کے لیے پیش رفت، تکمیل اور خرابی کی اطلاعات"</string>
+</resources>
