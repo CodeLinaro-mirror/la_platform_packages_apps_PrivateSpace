@@ -32,10 +32,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"Ընտրված ֆայլերը տեղափոխվում են ձեր մասնավոր տարածք"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"Ընտրված ֆայլերը պատճենվեցին ձեր մասնավոր տարածքում"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"Ընտրված ֆայլերը տեղափոխվեցին ձեր մասնավոր տարածք"</string>
-    <!-- no translation found for filetransfer_notification_action_label (3580418408308393674) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_name (5904517724807973216) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_description (6731093270622225619) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Ցույց տալ ֆայլերը"</string>
+    <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Ֆայլերի տեղափոխման մասին ծանուցումներ"</string>
+    <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Երբ դուք ֆայլեր եք պատճենում ձեր մասնավոր տարածքում կամ տեղափոխում այնտեղ, ձեզ կարող են ուղարկվել գործընթացի կարգավիճակի մասին ծանուցումներ"</string>
 </resources>

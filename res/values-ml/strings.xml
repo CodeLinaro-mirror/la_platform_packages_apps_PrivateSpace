@@ -32,10 +32,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"തിരഞ്ഞെടുത്ത ഫയലുകൾ നിങ്ങളുടെ സ്വകാര്യ സ്പേ‌സിലേക്ക് നീക്കുകയാണ്"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"തിരഞ്ഞെടുത്ത ഫയലുകൾ നിങ്ങളുടെ സ്വകാര്യ സ്പേ‌സിലേക്ക് പകർത്തി"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"തിരഞ്ഞെടുത്ത ഫയലുകൾ നിങ്ങളുടെ സ്വകാര്യ സ്പേ‌സിലേക്ക് നീക്കി"</string>
-    <!-- no translation found for filetransfer_notification_action_label (3580418408308393674) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_name (5904517724807973216) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_description (6731093270622225619) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ഫയലുകൾ കാണിക്കുക"</string>
+    <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ഫയൽ കൈമാറ്റം സംബന്ധിച്ച അറിയിപ്പുകൾ"</string>
+    <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"ഈ ഫയലുകൾ നിങ്ങളുടെ സ്വകാര്യ സ്പേസിലേക്ക് പകർത്തുകയോ നീക്കുകയോ ചെയ്‌താൽ, പുരോഗതി അറിയിച്ചുകൊണ്ടുള്ള അറിയിപ്പുകൾ നിങ്ങൾക്ക് സ്വീകരിക്കാം"</string>
 </resources>

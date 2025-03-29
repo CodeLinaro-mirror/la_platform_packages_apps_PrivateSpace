@@ -32,10 +32,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"तुमच्या निवडलेल्या फाइल तुमच्या खाजगी स्पेसमध्ये हलवल्या जात आहेत"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"तुमच्या निवडलेल्या फाइल तुमच्या खाजगी स्पेसमध्ये कॉपी केल्या आहेत"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"तुमच्या निवडलेल्या फाइल तुमच्या खाजगी स्पेसमध्ये हलवल्या आहेत"</string>
-    <!-- no translation found for filetransfer_notification_action_label (3580418408308393674) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_name (5904517724807973216) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_description (6731093270622225619) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"फाइल दाखवा"</string>
+    <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"फाइल ट्रान्सफरसंबंधित नोटिफिकेशन"</string>
+    <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"तुम्ही तुमच्या खाजगी स्पेसमध्ये फाइल कॉपी केल्यास किंवा हलवल्यास, प्रगतीबाबत अपडेट मिळवण्यासाठी तुम्ही नोटिफिकेशन मिळवू शकता"</string>
 </resources>

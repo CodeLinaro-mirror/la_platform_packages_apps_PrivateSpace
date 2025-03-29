@@ -32,10 +32,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"మీరు ఎంచుకున్న ఫైల్స్‌ను మీ ప్రైవేట్ స్పేస్‌కు తరలించారు"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"మీరు ఎంచుకున్న ఫైల్స్ మీ ప్రైవేట్ స్పేస్‌కు కాపీ అయ్యాయి"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"మీరు ఎంచుకున్న ఫైల్స్‌ను మీ ప్రైవేట్ స్పేస్‌కు తరలించారు"</string>
-    <!-- no translation found for filetransfer_notification_action_label (3580418408308393674) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_name (5904517724807973216) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_description (6731093270622225619) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ఫైళ్లను చూపండి"</string>
+    <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ఫైల్ బదిలీ నోటిఫికేషన్‌లు"</string>
+    <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"మీరు ఫైళ్లను మీ ప్రైవేట్ స్పేస్‌కు తరలించినప్పుడు, ప్రోగ్రెస్ గురించి మీకు అప్‌డేట్ చేయడానికి మీరు నోటిఫికేషన్‌లను పొందవచ్చు"</string>
 </resources>

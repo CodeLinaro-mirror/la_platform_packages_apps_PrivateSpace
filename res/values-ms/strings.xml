@@ -32,10 +32,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"Fail pilihan anda sedang disalin kepada ruang persendirian anda"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"Fail pilihan anda telah disalin kepada ruang persendirian anda"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"Fail pilihan anda telah dialihkan kepada ruang persendirian anda"</string>
-    <!-- no translation found for filetransfer_notification_action_label (3580418408308393674) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_name (5904517724807973216) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_description (6731093270622225619) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Tunjukkan fail"</string>
+    <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Pemberitahuan pemindahan fail"</string>
+    <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Apabila anda menyalin atau mengalihkan fail kepada ruang persendirian anda, anda boleh menerima pemberitahuan untuk memaklumi anda tentang kemajuan proses itu"</string>
 </resources>
