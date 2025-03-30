@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--  Copyright (C) 2025 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+ -->
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="private_space_app_label" msgid="4816454052314284927">"Espaço privado"</string>
+    <string name="shortcut_label_add_files" msgid="5537029952988156354">"Adicionar arquivos"</string>
+    <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Instalar apps"</string>
+    <string name="move_files_dialog_title" msgid="4288920082565374705">"Mover ou copiar arquivos?"</string>
+    <string name="move_files_dialog_summary" msgid="5669539681627056766">"Se você mover esses arquivos para seu Espaço Privado, eles serão removidos das pastas originais"</string>
+    <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Mover"</string>
+    <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Copiar"</string>
+    <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Cancelar"</string>
+    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"Copiando <xliff:g id="FILES">%1$d</xliff:g> arquivo(s)"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"Movendo <xliff:g id="FILES">%1$d</xliff:g> arquivo(s)"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"Arquivos copiados: <xliff:g id="FILES">%1$d</xliff:g>"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"Arquivos movidos: <xliff:g id="FILES">%1$d</xliff:g>"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"Os arquivos escolhidos estão sendo copiados para seu espaço privado"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"Os arquivos escolhidos estão sendo movidos para seu espaço privado"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"Os arquivos escolhidos foram copiados para seu espaço privado"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"Os arquivos escolhidos foram movidos para seu espaço privado"</string>
+    <string name="filetransfer_notification_action_label" msgid="246086497333748169">"Mostrar em arquivos"</string>
+    <string name="filetransfer_notification_channel_name" msgid="7594734885507774601">"Progresso das transferências de arquivos"</string>
+    <string name="filetransfer_notification_channel_description" msgid="9001002114688425095">"Notificações de progresso, conclusão e erro para transferências de arquivos"</string>
+</resources>
