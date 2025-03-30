@@ -18,19 +18,71 @@ package com.android.privatespace.filetransfer
 
 import android.app.Service
 import android.content.Intent
+import android.net.Uri
+import android.os.Environment
 import android.os.IBinder
+import android.util.Log
+import java.util.ArrayList
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
 
 /**
  * An object responsible for starting a foreground service to copy/move the user selected files into
  * private space.
  */
-class FileTransferService : Service() {
+class FileTransferService(
+    private val serviceScope: CoroutineScope = CoroutineScope(Dispatchers.IO)
+) : Service() {
+    companion object {
+        /**
+         * A boolean extra noting whether this transfer is a copy(true) or a move(false) operation.
+         */
+        const val KEEP_ORIGINAL_EXTRA: String = "keep_original_extra"
+        /** An array extra to get the uris of the file to transfer. */
+        const val SOURCE_URIS_EXTRA: String = "source_uris_extra"
+        /**
+         * Target relative path where the given file(s) should be saved. This path should be inline
+         * with guidelines for {@link MediaStore.MediaColumns.RELATIVE_PATH}
+         */
+        const val DESTINATION_PATH_EXTRA: String = "destination_path"
 
-    override fun onCreate() {
-        super.onCreate()
+        private const val TAG: String = "FileTransferService"
     }
 
     override fun onStartCommand(intent: Intent, flags: Int, startId: Int): Int {
+        val uris: ArrayList<Uri>? =
+            intent.getParcelableArrayListExtra(SOURCE_URIS_EXTRA, Uri::class.java)
+        val keepOriginal = intent.getBooleanExtra(KEEP_ORIGINAL_EXTRA, true)
+        val destinationPath =
+            intent.getStringExtra(DESTINATION_PATH_EXTRA) ?: Environment.DIRECTORY_DOWNLOADS
+
+        uris?.let {
+            val numberOfFiles = it.size
+            if (numberOfFiles == 0) {
+                Log.e(TAG, "No files to transfer")
+                return@let
+            }
+
+            val notificationsHelper = NotificationsHelper(applicationContext)
+            notificationsHelper.createNotificationChannel()
+
+            val fileTransferImpl = FileTransferManagerImpl(notificationsHelper, applicationContext)
+
+            serviceScope.launch {
+                startForeground(
+                    NotificationsHelper.NOTIFICATION_ID,
+                    notificationsHelper.buildProgressNotification(0, numberOfFiles, keepOriginal),
+                )
+                fileTransferImpl.transferFiles(it, keepOriginal, destinationPath)
+                stopForeground(STOP_FOREGROUND_DETACH)
+                stopSelf()
+            }
+        }
+            ?:
+            // TODO(b/401000421): Notify the user that we are unable to read the files
+            Log.e(TAG, "Unable to parse uris from the intent: $intent")
+
         return START_NOT_STICKY
     }
 
