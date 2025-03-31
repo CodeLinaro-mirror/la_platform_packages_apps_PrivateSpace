@@ -1,22 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-/**
- * Copyright (c) 2025, The Android Open Source Project
- *
- * Licensed under the Apache License, Version 2.0 (the "License");
- * you may not use this file except in compliance with the License.
- * You may obtain a copy of the License at
- *
- *     http://www.apache.org/licenses/LICENSE-2.0
- *
- * Unless required by applicable law or agreed to in writing, software
- * distributed under the License is distributed on an "AS IS" BASIS,
- * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
- * See the License for the specific language governing permissions and
- * limitations under the License.
- */
- -->
-<resources>
+<!-- Copyright (C) 2025 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <!-- TODO(b/398234821): update the description to note that the label under the app icon is different once it is implemented -->
     <!-- The name of the application as it appears under the main Launcher icon and in Settings apps stats -->
     <string name="private_space_app_label">Private Space</string>
@@ -34,4 +32,26 @@
     <string name="move_files_dialog_button_label_copy">Copy</string>
     <!-- Label for the move content dialog button to choose to cancel the operation. -->
     <string name="move_files_dialog_button_label_cancel">Cancel</string>
+    <!-- Copy in progress notification title with the total number of files-->
+    <string name="filetransfer_notification_copy_progress_title">Copying <xliff:g example="4" id="files">%1$d</xliff:g> file(s)</string>
+    <!-- Move in progress notification title with the total number of files-->
+    <string name="filetransfer_notification_move_progress_title">Moving <xliff:g example="4" id="files">%1$d</xliff:g> file(s)</string>
+    <!-- Copy complete notification title with the total number of files-->
+    <string name="filetransfer_notification_copy_complete_title"><xliff:g example="4" id="files">%1$d</xliff:g> file(s) copied</string>
+    <!-- Move complete notification title with the total number of files-->
+    <string name="filetransfer_notification_move_complete_title"><xliff:g example="4" id="files">%1$d</xliff:g> file(s) moved</string>
+    <!-- Copy files progress notification description-->
+    <string name="filetransfer_notification_copy_progress_text">Your chosen files are being copied to your private space</string>
+    <!-- Move files progress notification description-->
+    <string name="filetransfer_notification_move_progress_text">Your chosen files are being moved to your private space</string>
+    <!-- Copy files completion notification description-->
+    <string name="filetransfer_notification_copy_complete_text">Your chosen files were copied to your private space</string>
+    <!-- Move files completion notification description-->
+    <string name="filetransfer_notification_move_complete_text">Your chosen files were moved to your private space</string>
+    <!-- Label for the copy/move files notification action button-->
+    <string name="filetransfer_notification_action_label">Show files</string>
+    <!-- Move content notification channel name as it appears in the notification settings of the Private space app. [CHAR LIMIT=40]-->
+    <string name="filetransfer_notification_channel_name">File transfer notifications</string>
+    <!-- Move content notification channel description as it appears in the notification settings of the Private space app. [CHAR LIMIT=300]-->
+    <string name="filetransfer_notification_channel_description">"When you copy or move files to your private space, you can receive notifications to update you on the progress"</string>
 </resources>
