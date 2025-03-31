@@ -25,4 +25,5 @@
         android:label="Private Space Tests"
         android:targetPackage="com.android.privatespace.tests" />
 
+    <uses-sdk android:minSdkVersion="36" android:targetSdkVersion="36" />
 </manifest>
