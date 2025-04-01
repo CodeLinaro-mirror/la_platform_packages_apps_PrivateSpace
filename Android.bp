@@ -27,7 +27,9 @@ android_library {
     ],
     resource_dirs: ["res"],
     platform_apis: true,
-
+    flags_packages: [
+        "android.multiuser.flags-aconfig",
+    ],
 }
 
 android_app {
