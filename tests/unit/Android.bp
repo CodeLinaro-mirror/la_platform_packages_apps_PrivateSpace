@@ -14,6 +14,7 @@ android_test {
         "androidx.test.ext.junit",
         "androidx.test.ext.truth",
         "mockito-target-minus-junit4",
+        "mockito-kotlin2",
         "PrivateSpaceLibrary",
         "kotlinx_coroutines_test",
     ],

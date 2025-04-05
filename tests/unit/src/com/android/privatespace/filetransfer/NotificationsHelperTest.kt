@@ -93,73 +93,111 @@ class NotificationsHelperTest {
 
     @Test
     fun testUpdateCopyProgressNotification() {
-        val keepOriginal = true
-        notificationsHelper.updateProgressNotification(progress = 23, numberOfFiles, keepOriginal)
+        notificationsHelper.updateProgressNotification(
+            progress = 23,
+            numberOfFiles,
+            keepOriginal = true,
+        )
         val notificationCaptor = ArgumentCaptor.forClass(Notification::class.java)
         verify(notificationManager).notify(eq(NOTIFICATION_ID), notificationCaptor.capture())
-        verifyProgressNotification(notificationCaptor.value, keepOriginal, numberOfFiles)
+        verifyProgressNotification(notificationCaptor.value, keepOriginal = true, numberOfFiles)
     }
 
     @Test
     fun testUpdateMoveProgressNotification() {
-        val keepOriginal = false
-        notificationsHelper.updateProgressNotification(progress = 23, numberOfFiles, keepOriginal)
+        notificationsHelper.updateProgressNotification(
+            progress = 23,
+            numberOfFiles,
+            keepOriginal = false,
+        )
         val notificationCaptor = ArgumentCaptor.forClass(Notification::class.java)
         verify(notificationManager).notify(eq(NOTIFICATION_ID), notificationCaptor.capture())
-        verifyProgressNotification(notificationCaptor.value, keepOriginal, numberOfFiles)
+        verifyProgressNotification(notificationCaptor.value, keepOriginal = false, numberOfFiles)
     }
 
     @Test
     fun testNoProgressNotificationAfterCompletion() {
-        val keepOriginal = true
-        notificationsHelper.displayCompletionNotification(numberOfFiles, keepOriginal)
-        notificationsHelper.updateProgressNotification(progress = 90, numberOfFiles, keepOriginal)
+        notificationsHelper.displaySuccessfulCompletionNotification(
+            numberOfFiles,
+            keepOriginal = true,
+        )
+        notificationsHelper.updateProgressNotification(
+            progress = 90,
+            numberOfFiles,
+            keepOriginal = true,
+        )
         verify(notificationManager, atMostOnce()).notify(eq(NOTIFICATION_ID), any())
     }
 
     @Test
     fun testDisplayCopyCompletionNotification() {
-        val keepOriginal = true
-        notificationsHelper.displayCompletionNotification(numberOfFiles, keepOriginal)
+        notificationsHelper.displaySuccessfulCompletionNotification(
+            numberOfFiles,
+            keepOriginal = true,
+        )
         val notificationCaptor = ArgumentCaptor.forClass(Notification::class.java)
         verify(notificationManager).notify(eq(NOTIFICATION_ID), notificationCaptor.capture())
-        verifyCompletionNotification(notificationCaptor.value, keepOriginal, numberOfFiles)
+        verifySuccessfulCompletionNotification(
+            notificationCaptor.value,
+            keepOriginal = true,
+            numberOfFiles,
+        )
     }
 
     @Test
     fun testDisplayMoveCompletionNotification() {
-        val keepOriginal = false
-        notificationsHelper.displayCompletionNotification(numberOfFiles, keepOriginal)
+        notificationsHelper.displaySuccessfulCompletionNotification(
+            numberOfFiles,
+            keepOriginal = false,
+        )
         val notificationCaptor = ArgumentCaptor.forClass(Notification::class.java)
         verify(notificationManager).notify(eq(NOTIFICATION_ID), notificationCaptor.capture())
-        verifyCompletionNotification(notificationCaptor.value, keepOriginal, numberOfFiles)
+        verifySuccessfulCompletionNotification(
+            notificationCaptor.value,
+            keepOriginal = false,
+            numberOfFiles,
+        )
     }
 
     @Test
     fun testBuildCopyProgressNotification() {
-        val keepOriginal = true
         val notification =
             notificationsHelper.buildProgressNotification(
                 progress = 10,
                 numberOfFiles,
-                keepOriginal,
+                keepOriginal = true,
             )
-        verifyProgressNotification(notification, keepOriginal, numberOfFiles)
+        verifyProgressNotification(notification, keepOriginal = true, numberOfFiles)
     }
 
     @Test
     fun testBuildMoveProgressNotification() {
-        val keepOriginal = false
         val notification =
             notificationsHelper.buildProgressNotification(
                 progress = 10,
                 numberOfFiles,
-                keepOriginal,
+                keepOriginal = false,
             )
-        verifyProgressNotification(notification, keepOriginal, numberOfFiles)
+        verifyProgressNotification(notification, keepOriginal = false, numberOfFiles)
     }
 
-    private fun verifyCompletionNotification(
+    @Test
+    fun testDisplayPartialTransferErrorNotification() {
+        notificationsHelper.displayPartialTransferErrorNotification(keepOriginal = true)
+        val notificationCaptor = ArgumentCaptor.forClass(Notification::class.java)
+        verify(notificationManager).notify(eq(NOTIFICATION_ID), notificationCaptor.capture())
+        verifyPartialTransferErrorNotification(notificationCaptor.value, keepOriginal = true)
+    }
+
+    @Test
+    fun testPostNotEnoughStorageNotification() {
+        notificationsHelper.postNotEnoughStorageNotification(keepOriginal = true)
+        val notificationCaptor = ArgumentCaptor.forClass(Notification::class.java)
+        verify(notificationManager).notify(eq(NOTIFICATION_ID), notificationCaptor.capture())
+        verifyNotEnoughStorageNotification(notificationCaptor.value, keepOriginal = true)
+    }
+
+    private fun verifySuccessfulCompletionNotification(
         notification: Notification,
         keepOriginal: Boolean,
         numberOfFiles: Int,
@@ -203,17 +241,55 @@ class NotificationsHelperTest {
         assertThat(notification.actions.get(0).actionIntent).isNotNull()
     }
 
-    private fun mockContextProperties() {
-        whenever(mockContext.packageName).thenReturn(PACKAGE_NAME)
-        applicationInfo.targetSdkVersion = Build.VERSION_CODES.BAKLAVA
-        whenever(mockContext.applicationInfo).thenReturn(applicationInfo)
+    private fun verifyNotEnoughStorageNotification(
+        notification: Notification,
+        keepOriginal: Boolean,
+    ) {
+        assertThat(notification.channelId).isEqualTo(CHANNEL_ID)
+        compareStringWithResources(
+            notification.extras.getString(Notification.EXTRA_TITLE),
+            if (keepOriginal) R.string.filetransfer_notification_copy_error_title
+            else R.string.filetransfer_notification_move_error_title,
+        )
+        compareStringWithResources(
+            notification.extras.getString(Notification.EXTRA_TEXT),
+            R.string.filetransfer_notification_insufficient_storage_error_message,
+        )
+        assertThat(notification.actions.size).isEqualTo(1)
+        assertThat(notification.actions.get(0).actionIntent).isNotNull()
+    }
+
+    private fun verifyPartialTransferErrorNotification(
+        notification: Notification,
+        keepOriginal: Boolean,
+    ) {
+        assertThat(notification.channelId).isEqualTo(CHANNEL_ID)
+        compareStringWithResources(
+            notification.extras.getString(Notification.EXTRA_TITLE),
+            if (keepOriginal) R.string.filetransfer_notification_partial_copy_error_title
+            else R.string.filetransfer_notification_partial_move_error_title,
+            numberOfFiles,
+        )
+        compareStringWithResources(
+            notification.extras.getString(Notification.EXTRA_TEXT),
+            if (keepOriginal) R.string.filetransfer_generic_copy_error_message
+            else R.string.filetransfer_generic_move_error_message,
+            numberOfFiles,
+        )
+        assertThat(notification.actions).isNull()
     }
 
     private fun compareStringWithResources(
         actual: String?,
         expectedResId: Int,
-        numberOfFiles: Int,
+        numberOfFiles: Int = 0,
     ) {
         assertThat(actual).isEqualTo(realContext.resources.getString(expectedResId, numberOfFiles))
+    }
+
+    private fun mockContextProperties() {
+        whenever(mockContext.packageName).thenReturn(PACKAGE_NAME)
+        applicationInfo.targetSdkVersion = Build.VERSION_CODES.BAKLAVA
+        whenever(mockContext.applicationInfo).thenReturn(applicationInfo)
     }
 }
