@@ -20,15 +20,28 @@
     package="com.android.privatespace">
 
     <application
-        android:label="Private Space">
+        android:label="@string/private_space_app_label">
         <activity android:name=".PrivateSpaceActivity"
             android:exported="true"
-            android:theme="@style/Theme.Transparent">
+            android:theme="@style/Theme.TransparentActivity"
+            android:excludeFromRecents="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+            <meta-data android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
         </activity>
+        <service
+            android:name=".filetransfer.FileTransferService"
+            android:exported="false"
+            android:foregroundServiceType="mediaProcessing" />
+
     </application>
 
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROCESSING" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <uses-sdk android:minSdkVersion="36" android:targetSdkVersion="36" />
 </manifest>
