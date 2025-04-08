@@ -32,7 +32,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"Se están moviendo los archivos que elegiste en tu espacio privado"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"Se copiaron los archivos que elegiste en tu espacio privado"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"Se movieron los archivos que elegiste en tu espacio privado"</string>
-    <string name="filetransfer_notification_action_label" msgid="246086497333748169">"Mostrar en Archivos"</string>
-    <string name="filetransfer_notification_channel_name" msgid="7594734885507774601">"Progreso de la transferencia de archivos"</string>
-    <string name="filetransfer_notification_channel_description" msgid="9001002114688425095">"Notificaciones de progreso, finalización y error de la transferencia de archivos"</string>
+    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Mostrar archivos"</string>
+    <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Notificaciones de transferencia de archivos"</string>
+    <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Cuando copias o mueves archivos a tu espacio privado, puedes recibir notificaciones para conocer el progreso"</string>
 </resources>
