@@ -32,10 +32,45 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"Aukeratu dituzun fitxategiak eremu pribatura eramaten"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"Kopiatu dira aukeratu dituzun fitxategiak eremu pribatuan"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"Eraman dira aukeratu dituzun fitxategiak eremu pribatura"</string>
-    <!-- no translation found for filetransfer_notification_action_label (3580418408308393674) -->
+    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Erakutsi fitxategiak"</string>
+    <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Fitxategi-transferentziei buruzko jakinarazpenak"</string>
+    <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Fitxategiak zure eremu pribatuan kopiatzen edo hartara eramaten dituzunean, garapenari buruzko jakinarazpenak jasoko dituzu"</string>
+    <!-- no translation found for filetransfer_notification_partial_copy_error_title (1677347860559329792) -->
     <skip />
-    <!-- no translation found for filetransfer_notification_channel_name (5904517724807973216) -->
+    <!-- no translation found for filetransfer_notification_partial_move_error_title (876116969364070849) -->
     <skip />
-    <!-- no translation found for filetransfer_notification_channel_description (6731093270622225619) -->
+    <!-- no translation found for filetransfer_generic_copy_error_message (5632773012035808586) -->
+    <skip />
+    <!-- no translation found for filetransfer_generic_move_error_message (6148258308893327201) -->
+    <skip />
+    <!-- no translation found for filetransfer_space_closed_copy_error_message (3777342042041291106) -->
+    <skip />
+    <!-- no translation found for filetransfer_space_closed_move_error_message (4190340683878355956) -->
+    <skip />
+    <!-- no translation found for filetransfer_dialog_still_copying_error_title (5641360898141140186) -->
+    <skip />
+    <!-- no translation found for filetransfer_dialog_still_moving_error_title (5943530378894921491) -->
+    <skip />
+    <!-- no translation found for filetransfer_dialog_still_transferring_error_message (6497954259225540223) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_copy_error_title (3389760086373476260) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_error_title (8076458375024121497) -->
+    <skip />
+    <!-- no translation found for filetransfer_large_files_size_error_title (6423154416185732854) -->
+    <skip />
+    <!-- no translation found for filetransfer_large_files_size_error_message (2003755260732056369) -->
+    <skip />
+    <!-- no translation found for filetransfer_too_many_files_error_title (6511377405439734732) -->
+    <skip />
+    <!-- no translation found for filetransfer_too_many_files_error_message (7423256743455308539) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_transfer_error_title (8560198738417942070) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_insufficient_storage_error_message (1077849452734339820) -->
+    <skip />
+    <!-- no translation found for filetransfer_error_dialog_button (5066514769596768979) -->
+    <skip />
+    <!-- no translation found for not_enough_storage_error_action (6555865281545547772) -->
     <skip />
 </resources>
