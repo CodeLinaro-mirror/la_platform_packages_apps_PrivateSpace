@@ -24,26 +24,18 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"نقل الملفات"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"نسخ"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"إلغاء"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (2461931256956245376) -->
+    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"جارٍ نسخ <xliff:g id="FILES">%1$d</xliff:g> من الملفات"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"جارٍ نقل <xliff:g id="FILES">%1$d</xliff:g> من الملفات"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"تم نسخ <xliff:g id="FILES">%1$d</xliff:g> من الملفات"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"تم نقل <xliff:g id="FILES">%1$d</xliff:g> من الملفات"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"جارٍ نسخ الملفات المحدَّدة إلى مساحتك الخاصّة"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"جارٍ نقل الملفات المحدَّدة إلى مساحتك الخاصّة"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"تم نسخ الملفات المحدَّدة إلى مساحتك الخاصّة"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"تم نقل الملفات المحدَّدة إلى مساحتك الخاصّة"</string>
+    <!-- no translation found for filetransfer_notification_action_label (3580418408308393674) -->
     <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (5822981195498127235) -->
+    <!-- no translation found for filetransfer_notification_channel_name (5904517724807973216) -->
     <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (667008084900445279) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (2912472815860378028) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (3335832577999712410) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7414106168630442326) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (1851705090163843207) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (3869201560583963976) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_action_label (246086497333748169) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_name (7594734885507774601) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_description (9001002114688425095) -->
+    <!-- no translation found for filetransfer_notification_channel_description (6731093270622225619) -->
     <skip />
 </resources>

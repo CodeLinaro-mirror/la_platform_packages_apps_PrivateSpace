@@ -32,7 +32,10 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"Pasirinkti failai perkeliami į privačią erdvę"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"Pasirinkti failai nukopijuoti į privačią erdvę"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"Pasirinkti failai perkelti į privačią erdvę"</string>
-    <string name="filetransfer_notification_action_label" msgid="246086497333748169">"Rodyti failuose"</string>
-    <string name="filetransfer_notification_channel_name" msgid="7594734885507774601">"Failų perkėlimo eiga"</string>
-    <string name="filetransfer_notification_channel_description" msgid="9001002114688425095">"Failų perkėlimo eigos, užbaigimo ir klaidų pranešimai"</string>
+    <!-- no translation found for filetransfer_notification_action_label (3580418408308393674) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_channel_name (5904517724807973216) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_channel_description (6731093270622225619) -->
+    <skip />
 </resources>

@@ -51,12 +51,7 @@ fun ThreeButtonAlertDialog(
 ) {
     BasicAlertDialog(
         onDismissRequest = { onDismissRequest() },
-        properties =
-            DialogProperties(
-                dismissOnBackPress = true,
-                dismissOnClickOutside = true,
-                usePlatformDefaultWidth = false,
-            ),
+        properties = DialogProperties(usePlatformDefaultWidth = false),
     ) {
         Surface(
             shape = MaterialTheme.shapes.extraLarge,
