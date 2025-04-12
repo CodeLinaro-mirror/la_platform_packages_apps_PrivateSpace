@@ -32,10 +32,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"Poteka premikanje izbranih datotek v zasebni prostor"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"Izbrane datoteke so bile kopirane v zasebni prostor"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"Izbrane datoteke so bile premaknjene v zasebni prostor"</string>
-    <!-- no translation found for filetransfer_notification_action_label (3580418408308393674) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_name (5904517724807973216) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_description (6731093270622225619) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Pokaži datoteke"</string>
+    <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Obvestila o prenosu datotek"</string>
+    <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Ko kopirate ali premaknete datoteke v zasebni prostor, lahko prejmete obvestila o napredku"</string>
 </resources>

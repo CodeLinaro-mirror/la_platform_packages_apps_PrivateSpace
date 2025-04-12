@@ -32,10 +32,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"ឯកសារដែលអ្នកបានជ្រើសរើសកំពុងត្រូវបានផ្លាស់ទីទៅលំហឯកជនរបស់អ្នក"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"ឯកសារដែលអ្នកបានជ្រើសរើសត្រូវបានចម្លងទៅលំហឯកជនរបស់អ្នក"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"ឯកសារដែលអ្នកបានជ្រើសរើសត្រូវបានផ្លាស់ទីទៅលំហឯកជនរបស់អ្នក"</string>
-    <!-- no translation found for filetransfer_notification_action_label (3580418408308393674) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_name (5904517724807973216) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_description (6731093270622225619) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"បង្ហាញឯកសារ"</string>
+    <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ការ​ជូនដំណឹងអំពីការផ្ទេរឯកសារ"</string>
+    <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"នៅពេលអ្នកចម្លង ឬផ្លាស់ទីឯកសារទៅលំហឯកជនរបស់អ្នក អ្នកអាចទទួលបានការ​ជូនដំណឹង ដើម្បីផ្ដល់ព័ត៌មាន​ថ្មីៗ​ដល់​អ្នក​អំពីដំណើរការ"</string>
 </resources>

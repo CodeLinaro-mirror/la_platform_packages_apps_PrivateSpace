@@ -32,10 +32,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"ໄຟລ໌ທີ່ທ່ານເລືອກກຳລັງຖືກຍ້າຍໄປໃສ່ພື້ນທີ່ສ່ວນບຸກຄົນຂອງທ່ານ"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"ໄຟລ໌ທີ່ທ່ານເລືອກໄດ້ຖືກສຳເນົາໃສ່ພື້ນທີ່ສ່ວນບຸກຄົນຂອງທ່ານແລ້ວ"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"ໄດ້ຍ້າຍໄຟລ໌ທີ່ທ່ານເລືອກໃສ່ພື້ນທີ່ສ່ວນບຸກຄົນຂອງທ່ານແລ້ວ"</string>
-    <!-- no translation found for filetransfer_notification_action_label (3580418408308393674) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_name (5904517724807973216) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_description (6731093270622225619) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ສະແດງໄຟລ໌"</string>
+    <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ການແຈ້ງເຕືອນການໂອນໄຟລ໌"</string>
+    <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"ເມື່ອທ່ານສຳເນົາ ຫຼື ຍ້າຍໄຟລ໌ໄປໃສ່ພື້ນທີ່ສ່ວນບຸກຄົນຂອງທ່ານ, ທ່ານສາມາດໄດ້ຮັບການແຈ້ງເຕືອນເພື່ອອັບເດດໃຫ້ທ່ານຮູ້ເຖິງຄວາມຄືບໜ້າ"</string>
 </resources>

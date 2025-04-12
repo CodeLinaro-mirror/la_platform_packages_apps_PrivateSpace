@@ -32,10 +32,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"ನಿಮ್ಮ ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಮೂವ್ ಮಾಡಲಾಗುತ್ತಿದೆ"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"ನಿಮ್ಮ ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಕಾಪಿ ಮಾಡಲಾಗಿದೆ"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"ನಿಮ್ಮ ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಮೂವ್ ಮಾಡಲಾಗಿದೆ"</string>
-    <!-- no translation found for filetransfer_notification_action_label (3580418408308393674) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_name (5904517724807973216) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_description (6731093270622225619) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ಫೈಲ್‌ಗಳನ್ನು ತೋರಿಸಿ"</string>
+    <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ಫೈಲ್ ವರ್ಗಾವಣೆ ನೋಟಿಫಿಕೇಶನ್‌ಗಳು"</string>
+    <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"ನೀವು ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಕಾಪಿ ಮಾಡಿದಾಗ ಅಥವಾ ಸರಿಸಿದಾಗ, ಪ್ರಗತಿಯ ಕುರಿತು ನಿಮಗೆ ತಿಳಿಸಲು ನೀವು ನೋಟಿಫಿಕೇಶನ್‌ಗಳನ್ನು ಸ್ವೀಕರಿಸಬಹುದು"</string>
 </resources>

@@ -32,10 +32,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"ਤੁਹਾਡੀਆਂ ਚੁਣੀਆਂ ਗਈਆਂ ਫ਼ਾਈਲਾਂ ਤੁਹਾਡੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ ਵਿੱਚ ਲਿਜਾਈਆਂ ਜਾ ਰਹੀਆਂ ਹਨ"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"ਤੁਹਾਡੀਆਂ ਚੁਣੀਆਂ ਗਈਆਂ ਫ਼ਾਈਲਾਂ ਤੁਹਾਡੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ \'ਤੇ ਕਾਪੀ ਕਰ ਦਿੱਤੀਆਂ ਗਈਆਂ ਹਨ"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"ਤੁਹਾਡੀਆਂ ਚੁਣੀਆਂ ਗਈਆਂ ਫ਼ਾਈਲਾਂ ਤੁਹਾਡੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ ਵਿੱਚ ਲਿਜਾਈਆਂ ਗਈਆਂ ਹਨ"</string>
-    <!-- no translation found for filetransfer_notification_action_label (3580418408308393674) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_name (5904517724807973216) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_description (6731093270622225619) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ਫ਼ਾਈਲਾਂ ਦਿਖਾਓ"</string>
+    <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ਫ਼ਾਈਲ ਟ੍ਰਾਂਸਫ਼ਰ ਸੂਚਨਾਵਾਂ"</string>
+    <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"ਜਦੋਂ ਤੁਸੀਂ ਫ਼ਾਈਲਾਂ ਨੂੰ ਆਪਣੇ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ \'ਤੇ ਕਾਪੀ ਕਰਦੇ ਜਾਂ ਲਿਜਾਉਂਦੇ ਹੋ, ਤਾਂ ਤੁਸੀਂ ਸੂਚਨਾਵਾਂ ਪ੍ਰਾਪਤ ਕਰ ਸਕਦੇ ਹੋ, ਤਾਂ ਜੋ ਤੁਹਾਨੂੰ ਪ੍ਰਗਤੀ ਸੰਬੰਧੀ ਅੱਪਡੇਟ ਮਿਲ ਸਕੇ"</string>
 </resources>

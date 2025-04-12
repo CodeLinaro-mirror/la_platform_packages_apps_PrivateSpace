@@ -32,10 +32,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"तपाईंले छानेका फाइलहरू सारेर तपाईंको निजी स्पेसमा लगिँदै छ"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"तपाईंले छानेका फाइलहरू कपी गरेर तपाईंको निजी स्पेसमा पेस्ट गरिए"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"तपाईंले छानेका फाइलहरू सारेर तपाईंको निजी स्पेसमा लगिए"</string>
-    <!-- no translation found for filetransfer_notification_action_label (3580418408308393674) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_name (5904517724807973216) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_description (6731093270622225619) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"फाइलहरू देखाउनुहोस्"</string>
+    <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"फाइल ट्रान्स्फर गर्ने कार्यसम्बन्धी नोटिफिकेसन"</string>
+    <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"तपाईंले फाइलहरू कपी गरेर आफ्नो निजी स्पेस पेस्ट गर्दा वा फाइलहरू सारेर आफ्नो निजी स्पेसमा लैजाँदा तपाईं सो कार्य कति पूरा भयो भन्ने बारेमा नोटिफिकेसनहरू प्राप्त गर्न सक्नुहुन्छ"</string>
 </resources>

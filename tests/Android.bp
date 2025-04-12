@@ -6,17 +6,12 @@ package {
 android_test {
     name: "PrivateSpaceTests",
     certificate: "platform",
-    sdk_version: "system_current",
     srcs: [
         "src/**/*.kt",
     ],
     static_libs: [
         "androidx.test.runner",
         "androidx.test.ext.junit",
-        "androidx.test.ext.truth",
-        "mockito-target-minus-junit4",
-        "PrivateSpaceLibrary",
-        "kotlinx_coroutines_test",
     ],
     test_suites: [
         "general-tests",

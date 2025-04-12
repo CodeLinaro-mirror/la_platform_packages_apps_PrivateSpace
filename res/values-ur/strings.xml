@@ -32,10 +32,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"آپ کی منتخب فائلز کو آپ کی پرائیویٹ اسپیس میں منتقل کیا جا رہا ہے"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"آپ کی منتخب فائلز کو آپ کی پرائیویٹ اسپیس میں کاپی کیا گیا تھا"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"آپ کی منتخب فائلز کو آپ کی پرائیویٹ اسپیس میں منتقل کر دیا گیا تھا"</string>
-    <!-- no translation found for filetransfer_notification_action_label (3580418408308393674) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_name (5904517724807973216) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_description (6731093270622225619) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"فائلیں دکھائیں"</string>
+    <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"فائل منتقلی کی اطلاعات"</string>
+    <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"جب آپ فائلوں کو اپنی پرائیویٹ اسپیس میں کاپی یا منتقل کرتے ہیں تو آپ کو پیش رفت کے بارے میں اپ ڈیٹ کرنے کے لیے اطلاعات موصول ہو سکتی ہیں"</string>
 </resources>
