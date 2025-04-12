@@ -80,8 +80,8 @@ fun ThreeButtonAlertDialog(
 
                 FlowRow(
                     modifier = Modifier.fillMaxWidth(),
-                    verticalArrangement = Arrangement.spacedBy(10.dp),
-                    horizontalArrangement = Arrangement.End,
+                    verticalArrangement = Arrangement.spacedBy(8.dp),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp, alignment = Alignment.End),
                 ) {
                     dismissButton()
                     Spacer(modifier = Modifier.weight(1.0f))

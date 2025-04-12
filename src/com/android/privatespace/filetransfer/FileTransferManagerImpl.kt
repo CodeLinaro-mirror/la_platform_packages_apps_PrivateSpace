@@ -37,9 +37,11 @@ class FileTransferManagerImpl(
     context: Context,
 ) : IFileTransferManager {
     private val contentResolver = context.contentResolver
+    private var lastUpdatedTime: Long = 0L
+    private var totalCopiedBytes: Long = 0L
 
     companion object {
-        private const val TAG: String = "FileTransferImpl"
+        private const val TAG: String = "FileTransferManagerImpl"
         private const val DEFAULT_MIMETYPE = "application/octet-stream"
         private const val PROGRESS_NOTIFICATION_UPDATE_INTERVAL_MS: Long = 1000L
         private const val BUFFER_SIZE = 1024
@@ -52,7 +54,6 @@ class FileTransferManagerImpl(
     ) {
         val numberOfFiles: Int = uris.size
         var progress: Int = 0
-        var copiedBytes: Long = 0L
 
         val totalBytes =
             try {
@@ -64,6 +65,7 @@ class FileTransferManagerImpl(
             }
 
         // TODO(b/394024024) Files size and available storage checks
+        lastUpdatedTime = SystemClock.elapsedRealtime()
 
         // Copy/Move each individual file
         for (sourceUri in uris) {
@@ -85,7 +87,7 @@ class FileTransferManagerImpl(
             }
 
             // TODO(b/403206691): We should probably do this operation in parallel
-            copiedBytes +=
+            totalCopiedBytes +=
                 copySingleFile(sourceUri, newUri, totalBytes) { newProgress ->
                     if (newProgress - progress >= 1) {
                         progress = newProgress
@@ -156,30 +158,32 @@ class FileTransferManagerImpl(
         totalBytes: Long,
         onProgressUpdate: (Int) -> Unit,
     ): Long {
-        var copiedBytes = 0L
+        var currentFileCopiedBytes = 0L
 
         try {
             contentResolver.openInputStream(sourceUri)?.use { inputStream ->
                 contentResolver.openOutputStream(destinationUri)?.use { outputStream ->
                     val buffer = ByteArray(BUFFER_SIZE)
                     var length: Int
-                    var lastUpdated = SystemClock.elapsedRealtime()
 
                     while (inputStream.read(buffer).also { length = it } > 0) {
                         outputStream.write(buffer, 0, length)
-                        copiedBytes += length
+                        currentFileCopiedBytes += length
 
                         val newProgress =
                             if (totalBytes == 0L) {
                                 100
                             } else {
-                                ((copiedBytes * 100) / totalBytes).toInt()
+                                (((totalCopiedBytes + currentFileCopiedBytes) * 100) / totalBytes)
+                                    .toInt()
                             }
                         val currentTime = SystemClock.elapsedRealtime()
 
-                        if (currentTime - lastUpdated > PROGRESS_NOTIFICATION_UPDATE_INTERVAL_MS) {
+                        if (
+                            currentTime - lastUpdatedTime > PROGRESS_NOTIFICATION_UPDATE_INTERVAL_MS
+                        ) {
                             onProgressUpdate(newProgress)
-                            lastUpdated = currentTime
+                            lastUpdatedTime = currentTime
                         }
                     }
                 }
@@ -198,8 +202,7 @@ class FileTransferManagerImpl(
             // TODO(b/401000421): Maybe deliver a notification to the user about this failed file
             Log.e(TAG, "Error copying file: ${e.message}")
         }
-
-        return copiedBytes
+        return currentFileCopiedBytes
     }
 
     @Throws(FileNotFoundException::class)
