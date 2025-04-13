@@ -23,6 +23,7 @@ import android.app.NotificationManager
 import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
+import android.graphics.drawable.Icon
 import com.android.privatespace.R
 import java.util.concurrent.atomic.AtomicBoolean
 
@@ -100,7 +101,7 @@ class NotificationsHelper(private val context: Context) {
             .setContentIntent(pendingIntent)
             .addAction(
                 Notification.Action.Builder(
-                        R.drawable.ic_private_profile_badge,
+                        Icon.createWithResource(context, R.drawable.ic_private_profile_badge),
                         context.resources.getString(
                             R.string.filetransfer_notification_action_label
                         ),
@@ -144,7 +145,7 @@ class NotificationsHelper(private val context: Context) {
             .setAutoCancel(true)
             .addAction(
                 Notification.Action.Builder(
-                        R.drawable.ic_private_profile_badge,
+                        Icon.createWithResource(context, R.drawable.ic_private_profile_badge),
                         context.resources.getString(
                             R.string.filetransfer_notification_action_label
                         ),
