@@ -39,6 +39,8 @@ android_app {
     platform_apis: true,
     optimize: {
         enabled: true,
+        optimize: true,
+        shrink_resources: true,
     },
     static_libs: [
         "PrivateSpaceLibrary",
