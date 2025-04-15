@@ -24,26 +24,15 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"이동"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"복사"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"취소"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (2461931256956245376) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (5822981195498127235) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (667008084900445279) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (2912472815860378028) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (3335832577999712410) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7414106168630442326) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (1851705090163843207) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (3869201560583963976) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_action_label (246086497333748169) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_name (7594734885507774601) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_description (9001002114688425095) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"파일 <xliff:g id="FILES">%1$d</xliff:g>개 복사 중"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"파일 <xliff:g id="FILES">%1$d</xliff:g>개 이동 중"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"파일 <xliff:g id="FILES">%1$d</xliff:g>개 복사됨"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"파일 <xliff:g id="FILES">%1$d</xliff:g>개 이동됨"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"선택한 파일을 비공개 스페이스로 복사하는 중입니다."</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"선택한 파일을 비공개 스페이스로 이동 중입니다."</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"선택한 파일이 비공개 스페이스로 복사되었습니다."</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"선택한 파일이 비공개 스페이스로 이동되었습니다."</string>
+    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"파일 표시"</string>
+    <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"파일 전송 알림"</string>
+    <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"파일을 비공개 스페이스로 복사하거나 이동할 때 알림을 받아 진행 상황을 확인할 수 있습니다."</string>
 </resources>
