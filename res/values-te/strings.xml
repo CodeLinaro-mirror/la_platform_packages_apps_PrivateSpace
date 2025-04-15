@@ -35,42 +35,24 @@
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ఫైళ్లను చూపండి"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ఫైల్ బదిలీ నోటిఫికేషన్‌లు"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"మీరు ఫైళ్లను మీ ప్రైవేట్ స్పేస్‌కు తరలించినప్పుడు, ప్రోగ్రెస్ గురించి మీకు అప్‌డేట్ చేయడానికి మీరు నోటిఫికేషన్‌లను పొందవచ్చు"</string>
-    <!-- no translation found for filetransfer_notification_partial_copy_error_title (1677347860559329792) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_partial_move_error_title (876116969364070849) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_copy_error_message (5632773012035808586) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_move_error_message (6148258308893327201) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_copy_error_message (3777342042041291106) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_move_error_message (4190340683878355956) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_copying_error_title (5641360898141140186) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_moving_error_title (5943530378894921491) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_transferring_error_message (6497954259225540223) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_error_title (3389760086373476260) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_error_title (8076458375024121497) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_title (6423154416185732854) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_message (2003755260732056369) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_title (6511377405439734732) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_message (7423256743455308539) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_transfer_error_title (8560198738417942070) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_insufficient_storage_error_message (1077849452734339820) -->
-    <skip />
-    <!-- no translation found for filetransfer_error_dialog_button (5066514769596768979) -->
-    <skip />
-    <!-- no translation found for not_enough_storage_error_action (6555865281545547772) -->
-    <skip />
+    <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"కొన్ని ఫైల్స్‌ను కాపీ చేయడం సాధ్యం కాదు"</string>
+    <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"కొన్ని ఫైల్స్‌ను తరలించడం సాధ్యం కాదు"</string>
+    <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"మీ ఫైల్స్‌ను కాపీ చేయడానికి మీరు మళ్లీ ట్రై చేయవచ్చు"</string>
+    <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"మీ ఫైల్స్‌ను తరలించడానికి మీరు మళ్లీ ట్రై చేయవచ్చు"</string>
+    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"కాపీ చేస్తున్నప్పుడు మీ ప్రైవేట్ స్పేస్ మూసివేయబడింది"</string>
+    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"తరలిస్తున్నప్పుడు మీ ప్రైవేట్ స్పేస్ మూసివేయబడింది"</string>
+    <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"ఫైల్స్ ఇంకా కాపీ అవుతున్నాయి"</string>
+    <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"ఫైల్స్ ఇంకా తరలించబడుతున్నాయి"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"ఇది పూర్తయిన తర్వాత మీరు మరిన్ని ఫైల్స్‌ను కాపీ చేయవచ్చు లేదా తరలించవచ్చు"</string>
+    <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"ఫైల్స్‌ను కాపీ చేయడం సాధ్యం కాలేదు"</string>
+    <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"ఫైల్స్‌ను తరలించడం సాధ్యం కాలేదు"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"మొత్తం ఫైల్ సైజ్ మరీ పెద్దగా ఉంది"</string>
+    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"ఒకేసారి మీరు గరిష్ఠంగా 2 GBని మాత్రమే కాపీ చేయగలరు"</string>
+    <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"చాలా ఫైల్స్‌ను ఎంచుకున్నారు"</string>
+    <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"ఒకేసారి మీరు గరిష్ఠంగా 100 ఫైల్స్‌ను మాత్రమే కాపీ చేయగలరు లేదా తరలించగలరు"</string>
+    <string name="filetransfer_notification_transfer_error_title" msgid="8560198738417942070">"ఫైల్స్‌ను జోడించడం సాధ్యం కాదు"</string>
+    <string name="filetransfer_notification_insufficient_storage_error_message" msgid="1077849452734339820">"మీ వద్ద తగినంత పరికర స్టోరేజీ లేదు"</string>
+    <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"సరే"</string>
+    <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"స్పేస్‌ను ఖాళీ చేయండి"</string>
+    <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"ప్రైవేట్ స్పేస్ నుండి ఫైళ్లను కాపీ చేయడం లేదా తరలించడం సాధ్యం కాదు"</string>
 </resources>

@@ -35,42 +35,24 @@
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Mostrar ficheiros"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Notific. de transferência de ficheiros"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Quando copia ou move ficheiros para o seu espaço privado, pode receber notificações com atualizações sobre o progresso"</string>
-    <!-- no translation found for filetransfer_notification_partial_copy_error_title (1677347860559329792) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_partial_move_error_title (876116969364070849) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_copy_error_message (5632773012035808586) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_move_error_message (6148258308893327201) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_copy_error_message (3777342042041291106) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_move_error_message (4190340683878355956) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_copying_error_title (5641360898141140186) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_moving_error_title (5943530378894921491) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_transferring_error_message (6497954259225540223) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_error_title (3389760086373476260) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_error_title (8076458375024121497) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_title (6423154416185732854) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_message (2003755260732056369) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_title (6511377405439734732) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_message (7423256743455308539) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_transfer_error_title (8560198738417942070) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_insufficient_storage_error_message (1077849452734339820) -->
-    <skip />
-    <!-- no translation found for filetransfer_error_dialog_button (5066514769596768979) -->
-    <skip />
-    <!-- no translation found for not_enough_storage_error_action (6555865281545547772) -->
-    <skip />
+    <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Não é possível copiar alguns ficheiros"</string>
+    <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"Não é possível mover alguns ficheiros"</string>
+    <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"Pode tentar copiar os ficheiros novamente"</string>
+    <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"Pode tentar mover os ficheiros novamente"</string>
+    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"O seu espaço privado foi fechado durante a cópia"</string>
+    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"O seu espaço privado foi fechado durante a mudança"</string>
+    <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"Ainda a copiar ficheiros"</string>
+    <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"Ainda a mover ficheiros"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Pode copiar ou mover mais ficheiros assim que esta ação estiver concluída"</string>
+    <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"Não foi possível copiar os ficheiros"</string>
+    <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"Não foi possível mover os ficheiros"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"O tamanho total do ficheiro é demasiado grande"</string>
+    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"Só pode copiar ou mover até 2 GB de cada vez"</string>
+    <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"Demasiados ficheiros selecionados"</string>
+    <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"Só pode copiar ou mover até 100 ficheiros de uma vez"</string>
+    <string name="filetransfer_notification_transfer_error_title" msgid="8560198738417942070">"Não é possível adicionar ficheiros"</string>
+    <string name="filetransfer_notification_insufficient_storage_error_message" msgid="1077849452734339820">"Não tem armazenamento do dispositivo suficiente"</string>
+    <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"OK"</string>
+    <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"Libertar espaço"</string>
+    <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"Não é possível copiar ou mover ficheiros do espaço privado"</string>
 </resources>

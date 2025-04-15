@@ -35,42 +35,24 @@
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ஃபைல்களைக் காட்டு"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ஃபைல் பரிமாற்ற அறிவிப்புகள்"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"ரகசிய இடத்திற்கு ஃபைல்களை நகலெடுக்கும்போது அல்லது நகர்த்தும்போது, செயல்நிலை குறித்து உங்களுக்குத் தெரிவிக்க அறிவிப்புகளைப் பெறலாம்"</string>
-    <!-- no translation found for filetransfer_notification_partial_copy_error_title (1677347860559329792) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_partial_move_error_title (876116969364070849) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_copy_error_message (5632773012035808586) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_move_error_message (6148258308893327201) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_copy_error_message (3777342042041291106) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_move_error_message (4190340683878355956) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_copying_error_title (5641360898141140186) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_moving_error_title (5943530378894921491) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_transferring_error_message (6497954259225540223) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_error_title (3389760086373476260) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_error_title (8076458375024121497) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_title (6423154416185732854) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_message (2003755260732056369) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_title (6511377405439734732) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_message (7423256743455308539) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_transfer_error_title (8560198738417942070) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_insufficient_storage_error_message (1077849452734339820) -->
-    <skip />
-    <!-- no translation found for filetransfer_error_dialog_button (5066514769596768979) -->
-    <skip />
-    <!-- no translation found for not_enough_storage_error_action (6555865281545547772) -->
-    <skip />
+    <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"சில ஃபைல்களை நகலெடுக்க முடியவில்லை"</string>
+    <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"சில ஃபைல்களை நகர்த்த முடியவில்லை"</string>
+    <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"உங்கள் ஃபைல்களை மீண்டும் நகலெடுத்துப் பாருங்கள்"</string>
+    <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"உங்கள் ஃபைல்களை மீண்டும் நகர்த்திப் பாருங்கள்"</string>
+    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"நகலெடுக்கும்போது ரகசிய இடம் மூடியிருந்தது"</string>
+    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"நகர்த்தும்போது ரகசிய இடம் மூடியிருந்தது"</string>
+    <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"இன்னமும் ஃபைல்களைப் நகலெடுக்கிறது"</string>
+    <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"இன்னமும் ஃபைல்களை நகர்த்துகிறது"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"இது முடிந்ததும் அதிகமான ஃபைல்களை நகலெடுக்கலாம்/நகர்த்தலாம்"</string>
+    <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"ஃபைல்களை நகலெடுக்க முடியவில்லை"</string>
+    <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"ஃபைல்களை நகர்த்த முடியவில்லை"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"மொத்த ஃபைல் அளவு மிகவும் அதிகமாக உள்ளது"</string>
+    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"ஒரே நேரத்தில் 2 GB வரை மட்டுமே உங்களால் நகலெடுக்கவோ நகர்த்தவோ முடியும்"</string>
+    <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"நிறைய ஃபைல்கள் தேர்ந்தெடுக்கப்பட்டுள்ளன"</string>
+    <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"ஒரே நேரத்தில் 100 ஃபைல்கள் வரை மட்டுமே உங்களால் நகலெடுக்கவோ நகர்த்தவோ முடியும்"</string>
+    <string name="filetransfer_notification_transfer_error_title" msgid="8560198738417942070">"ஃபைல்களைச் சேர்க்க முடியவில்லை"</string>
+    <string name="filetransfer_notification_insufficient_storage_error_message" msgid="1077849452734339820">"உங்களிடம் போதுமான சாதனச் சேமிப்பகம் இல்லை"</string>
+    <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"சரி"</string>
+    <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"இடத்தைக் காலியாக்குங்கள்"</string>
+    <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"ரகசிய இடத்தில் இருந்து ஃபைல்களை நகலெடுக்கவோ நகர்த்தவோ முடியாது"</string>
 </resources>

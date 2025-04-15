@@ -35,42 +35,24 @@
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ફાઇલો બતાવો"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ફાઇલ ટ્રાન્સફરના નોટિફિકેશન"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"જ્યારે તમે ફાઇલોને તમારી ખાનગી સ્પેસમાં કૉપિ કરો છો અથવા ખસેડો છો, ત્યારે તમને પ્રગતિ વિશે અપડેટ કરવા માટે નોટિફિકેશન પ્રાપ્ત થઈ શકે છે"</string>
-    <!-- no translation found for filetransfer_notification_partial_copy_error_title (1677347860559329792) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_partial_move_error_title (876116969364070849) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_copy_error_message (5632773012035808586) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_move_error_message (6148258308893327201) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_copy_error_message (3777342042041291106) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_move_error_message (4190340683878355956) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_copying_error_title (5641360898141140186) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_moving_error_title (5943530378894921491) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_transferring_error_message (6497954259225540223) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_error_title (3389760086373476260) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_error_title (8076458375024121497) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_title (6423154416185732854) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_message (2003755260732056369) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_title (6511377405439734732) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_message (7423256743455308539) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_transfer_error_title (8560198738417942070) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_insufficient_storage_error_message (1077849452734339820) -->
-    <skip />
-    <!-- no translation found for filetransfer_error_dialog_button (5066514769596768979) -->
-    <skip />
-    <!-- no translation found for not_enough_storage_error_action (6555865281545547772) -->
-    <skip />
+    <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"કેટલીક ફાઇલો કૉપિ કરી શકાતી નથી"</string>
+    <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"કેટલીક ફાઇલો ખસેડી શકાતી નથી"</string>
+    <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"તમે તમારી ફાઇલોને ફરીથી કૉપિ કરવાનો પ્રયાસ કરી શકો છો"</string>
+    <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"તમે તમારી ફાઇલોને ફરીથી ખસેડવાનો પ્રયાસ કરી શકો છો"</string>
+    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"કૉપિ કરતી વખતે તમારી ખાનગી સ્પેસ બંધ હતી"</string>
+    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"ખસેડતી વખતે તમારી ખાનગી સ્પેસ બંધ હતી"</string>
+    <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"ફાઇલો હજુ પણ કૉપિ કરી રહ્યા છીએ"</string>
+    <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"ફાઇલો હજુ પણ ખસેડી રહ્યા છીએ"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"એકવાર આ થઈ જાય પછી તમે વધુ ફાઇલોને કૉપિ અથવા ખસેડી શકો છો"</string>
+    <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"ફાઇલો કૉપિ કરી શક્યાં નહીં"</string>
+    <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"ફાઇલો ખસેડી શકાઈ નથી"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"ફાઇલનું કુલ કદ ખૂબ મોટું છે"</string>
+    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"તમે એકવારમાં ફક્ત 2 GB સુધીની ફાઇલો કૉપિ અથવા ખસેડી શકો છો"</string>
+    <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"ઘણી બધી ફાઇલો પસંદ કરી"</string>
+    <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"તમે એકસાથે ફક્ત 100 ફાઇલો કૉપિ અથવા ખસેડી શકો છો"</string>
+    <string name="filetransfer_notification_transfer_error_title" msgid="8560198738417942070">"ફાઇલો ઉમેરી શકાતી નથી"</string>
+    <string name="filetransfer_notification_insufficient_storage_error_message" msgid="1077849452734339820">"તમારી પાસે પૂરતો ડિવાઇસ સ્ટોરેજ નથી"</string>
+    <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"ઓકે"</string>
+    <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"સ્પેસ ખાલી કરો"</string>
+    <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"ખાનગી સ્પેસમાંથી ફાઇલ કૉપિ કરી શકાતી કે ખસેડી શકાતી નથી"</string>
 </resources>
