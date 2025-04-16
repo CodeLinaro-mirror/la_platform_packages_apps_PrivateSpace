@@ -24,6 +24,7 @@ import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
 import android.graphics.drawable.Icon
+import android.provider.Settings
 import com.android.privatespace.R
 import java.util.concurrent.atomic.AtomicBoolean
 
@@ -52,7 +53,7 @@ class NotificationsHelper(private val context: Context) {
         notificationManager.createNotificationChannel(channel)
     }
 
-    fun displayCompletionNotification(numberOfFiles: Int, keepOriginal: Boolean) {
+    fun displaySuccessfulCompletionNotification(numberOfFiles: Int, keepOriginal: Boolean) {
         canUpdateProgressNotification.getAndSet(false)
         val notification = buildCompletionNotification(numberOfFiles, keepOriginal)
         notificationManager.notify(NOTIFICATION_ID, notification)
@@ -63,6 +64,59 @@ class NotificationsHelper(private val context: Context) {
         if (canUpdateProgressNotification.acquire) {
             notificationManager.notify(NOTIFICATION_ID, notification)
         }
+    }
+
+    fun displayPartialTransferErrorNotification(keepOriginal: Boolean) {
+        val notification =
+            baseNotificationBuilder(
+                    context.resources.getString(
+                        if (keepOriginal)
+                            R.string.filetransfer_notification_partial_copy_error_title
+                        else R.string.filetransfer_notification_partial_move_error_title
+                    ),
+                    context.resources.getString(
+                        if (keepOriginal) R.string.filetransfer_generic_copy_error_message
+                        else R.string.filetransfer_generic_move_error_message
+                    ),
+                    context,
+                )
+                .setOngoing(false)
+                .build()
+        notificationManager.notify(NOTIFICATION_ID, notification)
+    }
+
+    fun postNotEnoughStorageNotification(keepOriginal: Boolean) {
+        val openFileIntent = Intent(Settings.ACTION_INTERNAL_STORAGE_SETTINGS)
+        val pendingIntent =
+            PendingIntent.getActivity(
+                context,
+                0,
+                openFileIntent,
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+            )
+        val notification: Notification =
+            baseNotificationBuilder(
+                    context.resources.getString(
+                        if (keepOriginal) R.string.filetransfer_notification_copy_error_title
+                        else R.string.filetransfer_notification_move_error_title
+                    ),
+                    context.resources.getString(
+                        R.string.filetransfer_notification_insufficient_storage_error_message
+                    ),
+                    context,
+                )
+                .setOngoing(false)
+                .addAction(
+                    Notification.Action.Builder(
+                            Icon.createWithResource(context, R.drawable.ic_private_profile_badge),
+                            context.resources.getString(R.string.not_enough_storage_error_action),
+                            pendingIntent,
+                        )
+                        .build()
+                )
+                .build()
+
+        notificationManager.notify(NOTIFICATION_ID, notification)
     }
 
     fun buildProgressNotification(
@@ -142,7 +196,6 @@ class NotificationsHelper(private val context: Context) {
         return baseNotificationBuilder(notificationTitle, notificationText, context)
             .setOngoing(false)
             .setContentIntent(pendingIntent)
-            .setAutoCancel(true)
             .addAction(
                 Notification.Action.Builder(
                         Icon.createWithResource(context, R.drawable.ic_private_profile_badge),
@@ -166,5 +219,6 @@ class NotificationsHelper(private val context: Context) {
             .setContentText(contentText)
             .setSmallIcon(R.drawable.ic_private_profile_badge)
             .setOnlyAlertOnce(true)
+            .setAutoCancel(true)
     }
 }

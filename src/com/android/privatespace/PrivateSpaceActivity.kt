@@ -28,12 +28,20 @@ import androidx.activity.compose.setContent
 import androidx.activity.result.ActivityResultLauncher
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.window.DialogProperties
+import com.android.privatespace.filetransfer.FileTransferService.Companion.keepOriginal
 
 /**
  * The main activity for the Private Space system app.
@@ -81,7 +89,12 @@ class PrivateSpaceActivity : ComponentActivity() {
         Log.d(TAG, "handleIntent action: ${intent.action}")
 
         when (intent.action) {
-            ACTION_ADD_FILES -> openDocumentPicker()
+            ACTION_ADD_FILES -> {
+                if (viewModel.canStartNewTransfer()) {
+                    openDocumentPicker()
+                }
+            }
+
             ACTION_OPEN_MARKET_APP -> openMarketApp()
             else -> {
                 Log.d(TAG, "No known action specified")
@@ -151,14 +164,23 @@ class PrivateSpaceActivity : ComponentActivity() {
             }
             data.clipData?.let { clipData ->
                 for (i in 0 until clipData.itemCount) {
-                    val uri: Uri = clipData.getItemAt(i).uri
+                    val uri = clipData.getItemAt(i).uri
                     persistUriPermissions(uri)
                     add(uri)
                 }
             }
         }
 
-        viewModel.showMoveFilesDialog(uris)
+        if (viewModel.validateSelectedFilesSize(applicationContext, uris)) {
+            viewModel.showMoveFilesDialog(uris)
+        }
+    }
+
+    private fun persistUriPermissions(uri: Uri) {
+        applicationContext.contentResolver.takePersistableUriPermission(
+            uri,
+            Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION,
+        )
     }
 
     @Composable
@@ -189,16 +211,67 @@ class PrivateSpaceActivity : ComponentActivity() {
                     },
                 )
             }
+            PrivateSpaceUiState.SHOW_NOT_ENOUGH_SPACE_DIALOG -> {
+                buildErrorDialog(
+                    viewModel,
+                    stringResource(R.string.filetransfer_notification_transfer_error_title),
+                    stringResource(
+                        R.string.filetransfer_notification_insufficient_storage_error_message
+                    ),
+                )
+            }
+            PrivateSpaceUiState.SHOW_ABOVE_FILE_SIZE_LIMITS_DIALOG -> {
+                buildErrorDialog(
+                    viewModel,
+                    stringResource(R.string.filetransfer_large_files_size_error_title),
+                    stringResource(R.string.filetransfer_large_files_size_error_message),
+                )
+            }
+            PrivateSpaceUiState.SHOW_TOO_MANY_FILES_SELECTED_DIALOG -> {
+                buildErrorDialog(
+                    viewModel,
+                    stringResource(R.string.filetransfer_too_many_files_error_title),
+                    stringResource(R.string.filetransfer_too_many_files_error_message),
+                )
+            }
+            PrivateSpaceUiState.SHOW_TRANSFER_IN_PROGRESS_DIALOG -> {
+                buildErrorDialog(
+                    viewModel,
+                    stringResource(
+                        if (keepOriginal) R.string.filetransfer_dialog_still_copying_error_title
+                        else R.string.filetransfer_dialog_still_moving_error_title
+                    ),
+                    stringResource(R.string.filetransfer_dialog_still_transferring_error_message),
+                )
+            }
             PrivateSpaceUiState.FINISHED -> {
                 finish()
             }
         }
     }
 
-    private fun persistUriPermissions(uri: Uri) {
-        applicationContext.contentResolver.takePersistableUriPermission(
-            uri,
-            Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION,
+    @Composable
+    private fun buildErrorDialog(viewModel: PrivateSpaceViewModel, title: String, message: String) {
+        AlertDialog(
+            onDismissRequest = { viewModel.finishFlow() },
+            title = {
+                Text(text = title, modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center)
+            },
+            text = {
+                Text(
+                    text = message,
+                    modifier = Modifier.fillMaxWidth(),
+                    textAlign = TextAlign.Center,
+                )
+            },
+            confirmButton = {},
+            dismissButton = {
+                Button(onClick = { viewModel.finishFlow() }) {
+                    Text(stringResource(R.string.filetransfer_error_dialog_button))
+                }
+            },
+            properties = DialogProperties(usePlatformDefaultWidth = false),
+            modifier = Modifier.padding(horizontal = 24.dp),
         )
     }
 }

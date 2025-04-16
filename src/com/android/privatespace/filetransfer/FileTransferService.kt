@@ -46,14 +46,17 @@ class FileTransferService(
          * with guidelines for {@link MediaStore.MediaColumns.RELATIVE_PATH}
          */
         const val DESTINATION_PATH_EXTRA: String = "destination_path"
-
+        /** Indicates whether this file transfer service is running or not */
+        var isServiceRunning: Boolean = false
+        var keepOriginal: Boolean = true
         private const val TAG: String = "FileTransferService"
     }
 
     override fun onStartCommand(intent: Intent, flags: Int, startId: Int): Int {
+        isServiceRunning = true
         val uris: ArrayList<Uri>? =
             intent.getParcelableArrayListExtra(SOURCE_URIS_EXTRA, Uri::class.java)
-        val keepOriginal = intent.getBooleanExtra(KEEP_ORIGINAL_EXTRA, true)
+        keepOriginal = intent.getBooleanExtra(KEEP_ORIGINAL_EXTRA, true)
         val destinationPath =
             intent.getStringExtra(DESTINATION_PATH_EXTRA) ?: Environment.DIRECTORY_DOWNLOADS
 
@@ -88,5 +91,9 @@ class FileTransferService(
 
     override fun onBind(intent: Intent?): IBinder? {
         return null
+    }
+
+    override fun onDestroy() {
+        isServiceRunning = false
     }
 }

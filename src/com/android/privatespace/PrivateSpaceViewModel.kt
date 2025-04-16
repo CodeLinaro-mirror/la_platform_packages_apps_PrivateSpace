@@ -19,6 +19,7 @@ import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.os.Environment
+import android.util.Log
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
@@ -27,10 +28,18 @@ import com.android.privatespace.filetransfer.FileTransferService
 import com.android.privatespace.filetransfer.FileTransferService.Companion.DESTINATION_PATH_EXTRA
 import com.android.privatespace.filetransfer.FileTransferService.Companion.KEEP_ORIGINAL_EXTRA
 import com.android.privatespace.filetransfer.FileTransferService.Companion.SOURCE_URIS_EXTRA
+import com.android.privatespace.filetransfer.FileTransferService.Companion.isServiceRunning
 import java.util.ArrayList
 
 /** A ViewModel for the PrivateSpaceActivity move files feature and its dialog. */
-class PrivateSpaceViewModel : ViewModel() {
+class PrivateSpaceViewModel(private val storageHelper: StorageHelper = StorageHelperImpl) :
+    ViewModel() {
+    companion object {
+        private const val TAG = "PrivateSpaceViewModel"
+        private const val MAXIMUM_TRANSFER_BYTES_ALLOWED: Long = 2_000_000_000L
+        private const val MAXIMUM_NUMBER_OF_FILES_ALLOWED: Int = 100
+    }
+
     var uiState by mutableStateOf(PrivateSpaceUiState.STARTED)
         private set
 
@@ -44,6 +53,15 @@ class PrivateSpaceViewModel : ViewModel() {
             // Finish if no URIs are selected.
             finishFlow()
         }
+    }
+
+    fun canStartNewTransfer(): Boolean {
+        if (isServiceRunning) {
+            uiState = PrivateSpaceUiState.SHOW_TRANSFER_IN_PROGRESS_DIALOG
+            Log.e(TAG, "New transfer invoked while another transfer already in progress")
+            return false
+        }
+        return true
     }
 
     fun moveFiles(context: Context) {
@@ -62,6 +80,49 @@ class PrivateSpaceViewModel : ViewModel() {
 
     fun finishFlow() {
         uiState = PrivateSpaceUiState.FINISHED
+    }
+
+    fun validateSelectedFilesSize(context: Context, uris: List<Uri>): Boolean {
+        val numberOfFiles = uris.size
+        val totalBytes =
+            storageHelper.calculateTotalSize(
+                context,
+                uris,
+                { uri, e ->
+                    Log.e(
+                        TAG,
+                        "calculateTotalSize: Unable to get the file size for the uri $uri",
+                        e,
+                    )
+                },
+            )
+
+        val availableDeviceStorage = storageHelper.getAvailableDeviceStorage()
+        if (totalBytes > MAXIMUM_TRANSFER_BYTES_ALLOWED) {
+            uiState = PrivateSpaceUiState.SHOW_ABOVE_FILE_SIZE_LIMITS_DIALOG
+            Log.w(
+                TAG,
+                "Total files size is above the $MAXIMUM_TRANSFER_BYTES_ALLOWED maximum transfer bytes",
+            )
+            return false
+        }
+        if (totalBytes > availableDeviceStorage) {
+            uiState = PrivateSpaceUiState.SHOW_NOT_ENOUGH_SPACE_DIALOG
+            Log.w(
+                TAG,
+                "Total files size is above the $availableDeviceStorage available device storage",
+            )
+            return false
+        }
+        if (numberOfFiles > MAXIMUM_NUMBER_OF_FILES_ALLOWED) {
+            uiState = PrivateSpaceUiState.SHOW_TOO_MANY_FILES_SELECTED_DIALOG
+            Log.w(
+                TAG,
+                "$numberOfFiles files selected which is above $MAXIMUM_NUMBER_OF_FILES_ALLOWED allowed number of files to transfer at once.",
+            )
+            return false
+        }
+        return true
     }
 
     private fun getServiceIntent(context: Context): Intent {

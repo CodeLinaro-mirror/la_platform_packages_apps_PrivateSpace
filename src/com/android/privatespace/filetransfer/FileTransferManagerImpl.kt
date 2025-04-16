@@ -23,6 +23,8 @@ import android.os.SystemClock
 import android.provider.DocumentsContract
 import android.provider.MediaStore
 import android.util.Log
+import com.android.privatespace.StorageHelper
+import com.android.privatespace.StorageHelperImpl
 import java.io.FileNotFoundException
 import java.io.IOException
 
@@ -34,11 +36,13 @@ import java.io.IOException
  */
 class FileTransferManagerImpl(
     private var notificationsHelper: NotificationsHelper,
-    context: Context,
+    private var context: Context,
+    private var storageHelper: StorageHelper = StorageHelperImpl,
 ) : IFileTransferManager {
     private val contentResolver = context.contentResolver
     private var lastUpdatedTime: Long = 0L
     private var totalCopiedBytes: Long = 0L
+    var failedToTransferSomeFiles = false
 
     companion object {
         private const val TAG: String = "FileTransferManagerImpl"
@@ -56,23 +60,35 @@ class FileTransferManagerImpl(
         var progress: Int = 0
 
         val totalBytes =
-            try {
-                calculateTotalSize(uris)
-            } catch (e: FileNotFoundException) {
-                // TODO(b/394024024) Notify user that the transfer could not be completed
-                Log.e(TAG, "transferFiles: Unable to get the total size of the files. ", e)
-                return
-            }
+            storageHelper.calculateTotalSize(
+                context,
+                uris,
+                { uri, e ->
+                    logAndMarkError(
+                        logMessage =
+                            "calculateTotalSize: Unable to get the file size for the uri $uri",
+                        exception = e,
+                    )
+                },
+            )
 
-        // TODO(b/394024024) Files size and available storage checks
         lastUpdatedTime = SystemClock.elapsedRealtime()
+
+        val availableDeviceStorage = storageHelper.getAvailableDeviceStorage()
+        if (totalBytes > availableDeviceStorage) {
+            notificationsHelper.postNotEnoughStorageNotification(keepOriginal)
+            logAllFilesFailedTransfer(
+                logMessage =
+                    "Total files size is above the $availableDeviceStorage available device storage"
+            )
+            return
+        }
 
         // Copy/Move each individual file
         for (sourceUri in uris) {
             val metadata = getFileMetadata(sourceUri)
             if (metadata == null) {
-                // TODO(b/401000421): Deliver a notification to the user about this failed file
-                Log.e(TAG, "Unable to get metadata for uri: $sourceUri")
+                logAndMarkError(logMessage = "Unable to get metadata for uri: $sourceUri")
                 continue
             }
 
@@ -81,8 +97,7 @@ class FileTransferManagerImpl(
 
             val newUri = createNewMediaEntry(displayName, mimeType, destinationPath)
             if (newUri == null) {
-                // TODO(b/401000421): Deliver a notification to the user about this failed file
-                Log.e(TAG, "Failed to create new media entry for: $displayName")
+                logAndMarkError(logMessage = "Failed to create new media entry for: $displayName")
                 continue
             }
 
@@ -101,7 +116,7 @@ class FileTransferManagerImpl(
 
             removeFileIfRequired(sourceUri, keepOriginal)
         }
-        notificationsHelper.displayCompletionNotification(numberOfFiles, keepOriginal)
+        postEndOfTransferNotification(numberOfFiles, keepOriginal)
     }
 
     /** Retrieves file metadata such as display name and MIME type. */
@@ -124,10 +139,13 @@ class FileTransferManagerImpl(
                     val mimeType: String = contentResolver.getType(uri) ?: DEFAULT_MIMETYPE
                     return FileMetadata(displayName, mimeType)
                 } catch (e: IllegalArgumentException) {
-                    Log.e(TAG, "getFileMetadata: Could not retrieve the file name ", e)
+                    logAndMarkError(
+                        logMessage = "getFileMetadata: Could not retrieve the file name ",
+                        e,
+                    )
                 }
             }
-        } ?: Log.e(TAG, "Failed to query URI: $uri")
+        } ?: { logAndMarkError(logMessage = "Failed to query URI: $uri") }
         return null
     }
 
@@ -188,30 +206,15 @@ class FileTransferManagerImpl(
                     }
                 }
                     ?: {
-                        // TODO(b/401000421): Maybe deliver a notification to the user about this
-                        // failed file
-                        Log.e(TAG, "Failed to open output stream for URI: $destinationUri")
+                        logAndMarkError(
+                            logMessage = "Failed to open output stream for URI: $destinationUri"
+                        )
                     }
-            }
-                ?: {
-                    // TODO(b/401000421): Maybe deliver a notification to the user about this failed
-                    // file
-                    Log.e(TAG, "Failed to open input stream for URI: $sourceUri")
-                }
+            } ?: { logAndMarkError(logMessage = "Failed to open input stream for URI: $sourceUri") }
         } catch (e: IOException) {
-            // TODO(b/401000421): Maybe deliver a notification to the user about this failed file
-            Log.e(TAG, "Error copying file: ${e.message}")
+            logAndMarkError(logMessage = "Error copying file: ${e.message}")
         }
         return currentFileCopiedBytes
-    }
-
-    @Throws(FileNotFoundException::class)
-    private fun calculateTotalSize(uris: List<Uri>): Long {
-        var totalBytes: Long = 0
-        for (fileUri in uris) {
-            totalBytes += contentResolver.openFileDescriptor(fileUri, "r")?.statSize ?: 0L
-        }
-        return totalBytes
     }
 
     private fun removeFileIfRequired(sourceUri: Uri, keepOriginal: Boolean) {
@@ -219,9 +222,30 @@ class FileTransferManagerImpl(
             try {
                 DocumentsContract.deleteDocument(contentResolver, sourceUri)
             } catch (e: FileNotFoundException) {
-                // TODO(b/394024024) Handle this gracefully
-                Log.e(TAG, "Unable to remove the original file: ${e.message}")
+                logAndMarkError(logMessage = "Unable to remove the original file:", e)
             }
         }
+    }
+
+    private fun logAndMarkError(logMessage: String) {
+        failedToTransferSomeFiles = true
+        Log.e(TAG, logMessage)
+    }
+
+    private fun logAndMarkError(logMessage: String, exception: Exception) {
+        failedToTransferSomeFiles = true
+        Log.e(TAG, logMessage, exception)
+    }
+
+    private fun logAllFilesFailedTransfer(logMessage: String) {
+        Log.e(TAG, logMessage)
+    }
+
+    private fun postEndOfTransferNotification(numberOfFiles: Int, keepOriginal: Boolean) {
+        if (failedToTransferSomeFiles) {
+            notificationsHelper.displayPartialTransferErrorNotification(keepOriginal)
+            return
+        }
+        notificationsHelper.displaySuccessfulCompletionNotification(numberOfFiles, keepOriginal)
     }
 }
