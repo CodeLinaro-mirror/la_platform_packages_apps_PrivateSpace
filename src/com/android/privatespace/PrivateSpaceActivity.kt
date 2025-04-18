@@ -18,6 +18,7 @@ package com.android.privatespace
 import android.app.ActivityOptions
 import android.content.ActivityNotFoundException
 import android.content.Intent
+import android.content.IntentSender
 import android.content.IntentSender.SendIntentException
 import android.content.pm.LauncherApps
 import android.net.Uri
@@ -42,6 +43,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.DialogProperties
 import com.android.privatespace.filetransfer.FileTransferService.Companion.keepOriginal
+import java.util.function.Supplier
 
 /**
  * The main activity for the Private Space system app.
@@ -96,11 +98,7 @@ class PrivateSpaceActivity : ComponentActivity() {
             }
 
             ACTION_OPEN_MARKET_APP -> openMarketApp()
-            else -> {
-                Log.d(TAG, "No known action specified")
-                // TODO(b/397383858): default to the Private Space settings screen
-                viewModel.finishFlow()
-            }
+            else -> openPrivateSpaceSettings()
         }
     }
 
@@ -115,44 +113,59 @@ class PrivateSpaceActivity : ComponentActivity() {
     }
 
     private fun openMarketApp() {
-        val launcherApps =
-            applicationContext.getSystemService(LauncherApps::class.java)
-                ?: run {
-                    Log.e(TAG, "Failed to get LauncherApps service")
-                    viewModel.finishFlow()
-                    return
-                }
-
-        try {
-            val intentSender =
-                launcherApps.getAppMarketActivityIntent(
+        handleLauncherAppsIntentSender {
+            getLauncherApps()
+                ?.getAppMarketActivityIntent(
                     applicationContext.packageName,
                     applicationContext.user,
                 )
-            intentSender?.let {
-                // Satisfy BAL restrictions.
-                val fillInIntent = Intent()
-                val options =
-                    ActivityOptions.makeBasic()
-                        .setPendingIntentBackgroundActivityStartMode(
-                            ActivityOptions.MODE_BACKGROUND_ACTIVITY_START_ALLOW_IF_VISIBLE
-                        )
-                        .toBundle()
-                startIntentSender(it, fillInIntent, 0, 0, 0, options)
-            } ?: run { Log.e(TAG, "Failed to open market app.") }
-        } catch (e: Exception) {
-            when (e) {
-                is NullPointerException,
-                is ActivityNotFoundException,
-                is SecurityException,
-                is SendIntentException -> {
-                    Log.e(TAG, "Private Space could not start the market app", e)
-                }
-                else -> throw e
-            }
-        } finally {
-            viewModel.finishFlow()
         }
+    }
+
+    private fun openPrivateSpaceSettings() {
+        handleLauncherAppsIntentSender { getLauncherApps()?.privateSpaceSettingsIntent }
+        viewModel.finishFlow()
+    }
+
+    private fun getLauncherApps(): LauncherApps? {
+        return (applicationContext.getSystemService(LauncherApps::class.java)
+            ?: run {
+                Log.e(TAG, "Failed to get LauncherApps service")
+                viewModel.finishFlow()
+                null
+            })
+    }
+
+    private fun launchIntentSenderWithBal(intentSender: IntentSender) {
+        val fillInIntent = Intent()
+        val options =
+            ActivityOptions.makeBasic()
+                .setPendingIntentBackgroundActivityStartMode(
+                    ActivityOptions.MODE_BACKGROUND_ACTIVITY_START_ALLOW_IF_VISIBLE
+                )
+                .toBundle()
+        startIntentSender(intentSender, fillInIntent, 0, 0, 0, options)
+    }
+
+    private fun handleLauncherAppsIntentSender(intentSenderSupplier: Supplier<IntentSender?>) {
+        val intentSender = intentSenderSupplier.get()
+        intentSender?.let {
+            try {
+                launchIntentSenderWithBal(it)
+            } catch (e: Exception) {
+                when (e) {
+                    is NullPointerException,
+                    is ActivityNotFoundException,
+                    is SecurityException,
+                    is SendIntentException -> {
+                        Log.e(TAG, "Private Space could not start the intended activity", e)
+                    }
+                    else -> throw e
+                }
+            } finally {
+                viewModel.finishFlow()
+            }
+        } ?: run { Log.e(TAG, "Failed to get IntentSender") }
     }
 
     private fun handleDocumentSelection(data: Intent) {
