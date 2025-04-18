@@ -24,6 +24,7 @@ import android.content.pm.LauncherApps
 import android.net.Uri
 import android.os.Bundle
 import android.util.Log
+import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.result.ActivityResultLauncher
@@ -172,12 +173,20 @@ class PrivateSpaceActivity : ComponentActivity() {
         val uris = buildList {
             // Single URI is passed in data, multiple URIs are passed in clipData
             data.data?.let {
+                if (isUriFromSameUser(it)) {
+                    showCannotTransferFromSameUserToast()
+                    return@let
+                }
                 persistUriPermissions(it)
                 add(it)
             }
             data.clipData?.let { clipData ->
                 for (i in 0 until clipData.itemCount) {
                     val uri = clipData.getItemAt(i).uri
+                    if (isUriFromSameUser(uri)) {
+                        showCannotTransferFromSameUserToast()
+                        return@let
+                    }
                     persistUriPermissions(uri)
                     add(uri)
                 }
@@ -286,5 +295,23 @@ class PrivateSpaceActivity : ComponentActivity() {
             properties = DialogProperties(usePlatformDefaultWidth = false),
             modifier = Modifier.padding(horizontal = 24.dp),
         )
+    }
+
+    private fun isUriFromSameUser(uri: Uri): Boolean {
+        // DocumentsUI uris contain a user id as part of the authority if the file is from a
+        // different user than the current user. If the user is null, the file is from the current
+        // user.
+        return uri.userInfo == null
+    }
+
+    private fun showCannotTransferFromSameUserToast() {
+        Toast.makeText(
+                applicationContext,
+                applicationContext.resources.getString(
+                    R.string.filetransfer_error_toast_cannot_transfer_from_same_user
+                ),
+                Toast.LENGTH_SHORT,
+            )
+            .show()
     }
 }
