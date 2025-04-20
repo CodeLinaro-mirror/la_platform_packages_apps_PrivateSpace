@@ -30,6 +30,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.result.ActivityResultLauncher
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
+import androidx.annotation.VisibleForTesting
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.AlertDialog
@@ -64,8 +65,9 @@ class PrivateSpaceActivity : ComponentActivity() {
 
     companion object {
         private const val TAG = "PrivateSpaceActivity"
-        private const val ACTION_ADD_FILES = "com.android.privatespace.action.ADD_FILES"
-        private const val ACTION_OPEN_MARKET_APP = "com.android.privatespace.action.OPEN_MARKET_APP"
+        @VisibleForTesting const val ACTION_ADD_FILES = "com.android.privatespace.action.ADD_FILES"
+        @VisibleForTesting
+        const val ACTION_OPEN_MARKET_APP = "com.android.privatespace.action.OPEN_MARKET_APP"
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
