@@ -109,7 +109,9 @@ class NotificationsHelper(private val context: Context) {
                 .addAction(
                     Notification.Action.Builder(
                             Icon.createWithResource(context, R.drawable.ic_private_profile_badge),
-                            context.resources.getString(R.string.not_enough_storage_error_action),
+                            context.resources.getString(
+                                R.string.filetransfer_notification_not_enough_storage_error_action
+                            ),
                             pendingIntent,
                         )
                         .build()

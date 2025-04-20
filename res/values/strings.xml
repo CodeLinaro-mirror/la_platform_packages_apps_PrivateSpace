@@ -91,5 +91,7 @@
     <!-- Dialog button shown in case fo a move content error -->
     <string name="filetransfer_error_dialog_button">"OK"</string>
     <!-- Free up space notification action -->
-    <string name="not_enough_storage_error_action">Free up space</string>
+    <string name="filetransfer_notification_not_enough_storage_error_action">"Free up space"</string>
+    <!-- String used to power the error toast when the user tries to copy or move files from the private space itself -->
+    <string name="filetransfer_error_toast_cannot_transfer_from_same_user">"Can't copy or move files from Private Space"</string>
 </resources>
