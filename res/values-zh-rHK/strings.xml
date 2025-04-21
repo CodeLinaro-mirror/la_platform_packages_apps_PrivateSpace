@@ -43,7 +43,7 @@
     <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"私人空間在移動期間已關閉"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"仍在複製檔案"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"仍在移動檔案"</string>
-    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"完成轉移後，你可以複雜或移動更多檔案"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"完成轉移後，你可以複製或移動更多檔案"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"無法複製檔案"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"無法移動檔案"</string>
     <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"檔案總大小超過上限"</string>
