@@ -35,42 +35,24 @@
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ഫയലുകൾ കാണിക്കുക"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ഫയൽ കൈമാറ്റം സംബന്ധിച്ച അറിയിപ്പുകൾ"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"ഈ ഫയലുകൾ നിങ്ങളുടെ സ്വകാര്യ സ്പേസിലേക്ക് പകർത്തുകയോ നീക്കുകയോ ചെയ്‌താൽ, പുരോഗതി അറിയിച്ചുകൊണ്ടുള്ള അറിയിപ്പുകൾ നിങ്ങൾക്ക് സ്വീകരിക്കാം"</string>
-    <!-- no translation found for filetransfer_notification_partial_copy_error_title (1677347860559329792) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_partial_move_error_title (876116969364070849) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_copy_error_message (5632773012035808586) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_move_error_message (6148258308893327201) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_copy_error_message (3777342042041291106) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_move_error_message (4190340683878355956) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_copying_error_title (5641360898141140186) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_moving_error_title (5943530378894921491) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_transferring_error_message (6497954259225540223) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_error_title (3389760086373476260) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_error_title (8076458375024121497) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_title (6423154416185732854) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_message (2003755260732056369) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_title (6511377405439734732) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_message (7423256743455308539) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_transfer_error_title (8560198738417942070) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_insufficient_storage_error_message (1077849452734339820) -->
-    <skip />
-    <!-- no translation found for filetransfer_error_dialog_button (5066514769596768979) -->
-    <skip />
-    <!-- no translation found for not_enough_storage_error_action (6555865281545547772) -->
-    <skip />
+    <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"ചില ഫയലുകൾ പകർത്താനാകുന്നില്ല"</string>
+    <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"ചില ഫയലുകൾ നീക്കാനാകുന്നില്ല"</string>
+    <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"നിങ്ങളുടെ ഫയലുകൾ വീണ്ടും പകർത്താൻ ശ്രമിക്കാം"</string>
+    <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"നിങ്ങളുടെ ഫയലുകൾ വീണ്ടും നീക്കാൻ ശ്രമിക്കാം"</string>
+    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"പകർത്തുന്നതിനിടെ, നിങ്ങളുടെ സ്വകാര്യ സ്പേസ് അടച്ചു"</string>
+    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"നീക്കുന്നതിനിടെ, നിങ്ങളുടെ സ്വകാര്യ സ്പേസ് അടച്ചു"</string>
+    <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"ഇപ്പോഴും ഫയലുകൾ പകർത്തുന്നു"</string>
+    <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"ഇപ്പോഴും ഫയലുകൾ നീക്കുന്നു"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"ഇത് ചെയ്തുകഴിഞ്ഞാൽ, നിങ്ങൾക്ക് കൂടുതൽ ഫയലുകൾ പകർത്താനോ നീക്കാനോ കഴിയും"</string>
+    <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"ഫയലുകൾ പകർത്താനായില്ല"</string>
+    <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"ഫയലുകൾ നീക്കാനായില്ല"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"മൊത്തം ഫയലിന്റെ വലുപ്പം വളരെ കൂടുതലാണ്"</string>
+    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"ഒരേസമയം 2 GB വരെ മാത്രമേ നിങ്ങൾക്ക് പകർത്താനോ നീക്കാനോ കഴിയൂ"</string>
+    <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"നിരവധി ഫയലുകൾ തിരഞ്ഞെടുത്തു"</string>
+    <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"ഒരേസമയം 100 ഫയലുകൾ വരെ മാത്രമേ നിങ്ങൾക്ക് പകർത്താനോ നീക്കാനോ കഴിയൂ"</string>
+    <string name="filetransfer_notification_transfer_error_title" msgid="8560198738417942070">"ഫയലുകൾ ചേർക്കാനാകുന്നില്ല"</string>
+    <string name="filetransfer_notification_insufficient_storage_error_message" msgid="1077849452734339820">"നിങ്ങൾക്ക് മതിയായ ഉപകരണ സ്റ്റോറേജ് ഇല്ല"</string>
+    <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"ശരി"</string>
+    <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"ഇടം സൃഷ്ടിക്കുക"</string>
+    <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"സ്വകാര്യ സ്‌പേസിൽ നിന്ന് ഫയലുകൾ പകർത്താനോ നീക്കാനോ കഴിയില്ല"</string>
 </resources>

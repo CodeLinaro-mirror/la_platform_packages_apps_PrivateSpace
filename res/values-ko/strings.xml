@@ -35,42 +35,24 @@
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"파일 표시"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"파일 전송 알림"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"파일을 비공개 스페이스로 복사하거나 이동할 때 알림을 받아 진행 상황을 확인할 수 있습니다."</string>
-    <!-- no translation found for filetransfer_notification_partial_copy_error_title (1677347860559329792) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_partial_move_error_title (876116969364070849) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_copy_error_message (5632773012035808586) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_move_error_message (6148258308893327201) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_copy_error_message (3777342042041291106) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_move_error_message (4190340683878355956) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_copying_error_title (5641360898141140186) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_moving_error_title (5943530378894921491) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_transferring_error_message (6497954259225540223) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_error_title (3389760086373476260) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_error_title (8076458375024121497) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_title (6423154416185732854) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_message (2003755260732056369) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_title (6511377405439734732) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_message (7423256743455308539) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_transfer_error_title (8560198738417942070) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_insufficient_storage_error_message (1077849452734339820) -->
-    <skip />
-    <!-- no translation found for filetransfer_error_dialog_button (5066514769596768979) -->
-    <skip />
-    <!-- no translation found for not_enough_storage_error_action (6555865281545547772) -->
-    <skip />
+    <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"일부 파일을 복사할 수 없습니다"</string>
+    <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"일부 파일을 이동할 수 없습니다"</string>
+    <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"파일을 다시 복사해 보세요."</string>
+    <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"파일을 다시 이동해 보세요."</string>
+    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"복사하는 동안 비공개 스페이스가 닫혔습니다."</string>
+    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"이동하는 동안 비공개 스페이스가 닫혔습니다."</string>
+    <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"아직 파일 복사 중"</string>
+    <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"아직 파일 이동 중"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"이 작업이 완료되면 더 많은 파일을 복사하거나 이동할 수 있습니다."</string>
+    <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"파일을 복사할 수 없습니다"</string>
+    <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"파일을 이동할 수 없습니다"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"총 파일 크기가 너무 큽니다"</string>
+    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"한 번에 최대 2GB까지만 복사하거나 이동할 수 있습니다."</string>
+    <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"선택된 파일이 너무 많습니다"</string>
+    <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"한 번에 최대 100개의 파일만 복사하거나 이동할 수 있습니다."</string>
+    <string name="filetransfer_notification_transfer_error_title" msgid="8560198738417942070">"파일을 추가할 수 없습니다"</string>
+    <string name="filetransfer_notification_insufficient_storage_error_message" msgid="1077849452734339820">"기기 저장용량이 충분하지 않습니다."</string>
+    <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"확인"</string>
+    <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"여유 공간 확보"</string>
+    <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"비공개 스페이스에서 파일을 복사하거나 이동할 수 없음"</string>
 </resources>

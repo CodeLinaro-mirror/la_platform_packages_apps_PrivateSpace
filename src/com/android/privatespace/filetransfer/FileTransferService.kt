@@ -78,8 +78,9 @@ class FileTransferService(
                     notificationsHelper.buildProgressNotification(0, numberOfFiles, keepOriginal),
                 )
                 fileTransferImpl.transferFiles(it, keepOriginal, destinationPath)
-                stopForeground(STOP_FOREGROUND_DETACH)
+                stopForeground(STOP_FOREGROUND_REMOVE)
                 stopSelf()
+                fileTransferImpl.postEndOfTransferNotification(numberOfFiles, keepOriginal)
             }
         }
             ?:

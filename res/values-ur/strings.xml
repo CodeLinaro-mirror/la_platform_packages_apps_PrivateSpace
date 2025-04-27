@@ -35,42 +35,24 @@
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"فائلیں دکھائیں"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"فائل منتقلی کی اطلاعات"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"جب آپ فائلوں کو اپنی پرائیویٹ اسپیس میں کاپی یا منتقل کرتے ہیں تو آپ کو پیش رفت کے بارے میں اپ ڈیٹ کرنے کے لیے اطلاعات موصول ہو سکتی ہیں"</string>
-    <!-- no translation found for filetransfer_notification_partial_copy_error_title (1677347860559329792) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_partial_move_error_title (876116969364070849) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_copy_error_message (5632773012035808586) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_move_error_message (6148258308893327201) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_copy_error_message (3777342042041291106) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_move_error_message (4190340683878355956) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_copying_error_title (5641360898141140186) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_moving_error_title (5943530378894921491) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_transferring_error_message (6497954259225540223) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_error_title (3389760086373476260) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_error_title (8076458375024121497) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_title (6423154416185732854) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_message (2003755260732056369) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_title (6511377405439734732) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_message (7423256743455308539) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_transfer_error_title (8560198738417942070) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_insufficient_storage_error_message (1077849452734339820) -->
-    <skip />
-    <!-- no translation found for filetransfer_error_dialog_button (5066514769596768979) -->
-    <skip />
-    <!-- no translation found for not_enough_storage_error_action (6555865281545547772) -->
-    <skip />
+    <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"کچھ فائلز کو کاپی نہیں کیا جا سکتا"</string>
+    <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"کچھ فائلز کو منتقل نہیں کیا جا سکتا"</string>
+    <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"آپ اپنی فائلز کو دوبارہ کاپی کرنے کی کوشش کر سکتے ہیں"</string>
+    <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"آپ اپنی فائلز کو دوبارہ منتقل کرنے کی کوشش کر سکتے ہیں"</string>
+    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"کاپی کرتے وقت آپ کی پرائیویٹ اسپیس بند تھی"</string>
+    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"منتقل کرتے وقت آپ کی پرائیویٹ اسپیس بند تھی"</string>
+    <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"فائلز اب بھی کاپی ہو رہی ہیں"</string>
+    <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"فائلز اب بھی منتقل ہو رہی ہیں"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"اس کے مکمل ہونے کے بعد آپ مزید فائلز کو کاپی یا منتقل کر سکتے ہیں"</string>
+    <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"فائلز کو کاپی نہیں کیا جا سکا"</string>
+    <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"فائلز کو منتقل نہیں کیا جا سکا"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"فائل کا کل سائز بہت بڑا ہے"</string>
+    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"‏آپ ایک بار میں صرف ‎2 GB تک کاپی یا منتقل کر سکتے ہیں"</string>
+    <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"بہت زیادہ فائلز منتخب کی گئی ہیں"</string>
+    <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"آپ ایک بار میں صرف 100 فائلز تک کاپی یا منتقل کر سکتے ہیں"</string>
+    <string name="filetransfer_notification_transfer_error_title" msgid="8560198738417942070">"فائلز کو شامل نہیں کیا جا سکتا"</string>
+    <string name="filetransfer_notification_insufficient_storage_error_message" msgid="1077849452734339820">"آپ کے پاس کافی آلے کی اسٹوریج نہیں ہے"</string>
+    <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"ٹھیک ہے"</string>
+    <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"جگہ خالی کریں"</string>
+    <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"پرائیویٹ اسپیس سے فائلز کو کاپی یا منتقل نہیں کیا جا سکتا"</string>
 </resources>

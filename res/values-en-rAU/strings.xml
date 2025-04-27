@@ -35,42 +35,24 @@
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Show files"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"File transfer notifications"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"When you copy or move files to your private space, you can receive notifications to update you on the progress"</string>
-    <!-- no translation found for filetransfer_notification_partial_copy_error_title (1677347860559329792) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_partial_move_error_title (876116969364070849) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_copy_error_message (5632773012035808586) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_move_error_message (6148258308893327201) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_copy_error_message (3777342042041291106) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_move_error_message (4190340683878355956) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_copying_error_title (5641360898141140186) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_moving_error_title (5943530378894921491) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_transferring_error_message (6497954259225540223) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_error_title (3389760086373476260) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_error_title (8076458375024121497) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_title (6423154416185732854) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_message (2003755260732056369) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_title (6511377405439734732) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_message (7423256743455308539) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_transfer_error_title (8560198738417942070) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_insufficient_storage_error_message (1077849452734339820) -->
-    <skip />
-    <!-- no translation found for filetransfer_error_dialog_button (5066514769596768979) -->
-    <skip />
-    <!-- no translation found for not_enough_storage_error_action (6555865281545547772) -->
-    <skip />
+    <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Can\'t copy some files"</string>
+    <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"Can\'t move some files"</string>
+    <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"You can try to copy your files again"</string>
+    <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"You can try to move your files again"</string>
+    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"Your private space was closed while copying"</string>
+    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"Your private space was closed while moving"</string>
+    <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"Still copying files"</string>
+    <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"Still moving files"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"You can copy or move more files once this is finished"</string>
+    <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"Couldn\'t copy files"</string>
+    <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"Couldn\'t move files"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Total file size is too large"</string>
+    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"You can only copy or move up to 2 GB at once"</string>
+    <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"Too many files selected"</string>
+    <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"You can only copy or move up to 100 files at once"</string>
+    <string name="filetransfer_notification_transfer_error_title" msgid="8560198738417942070">"Can\'t add files"</string>
+    <string name="filetransfer_notification_insufficient_storage_error_message" msgid="1077849452734339820">"You don\'t have enough device storage"</string>
+    <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"OK"</string>
+    <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"Free up space"</string>
+    <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"Can\'t copy or move files from private space"</string>
 </resources>
