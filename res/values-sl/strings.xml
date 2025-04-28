@@ -35,42 +35,24 @@
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Pokaži datoteke"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Obvestila o prenosu datotek"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Ko kopirate ali premaknete datoteke v zasebni prostor, lahko prejmete obvestila o napredku"</string>
-    <!-- no translation found for filetransfer_notification_partial_copy_error_title (1677347860559329792) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_partial_move_error_title (876116969364070849) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_copy_error_message (5632773012035808586) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_move_error_message (6148258308893327201) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_copy_error_message (3777342042041291106) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_move_error_message (4190340683878355956) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_copying_error_title (5641360898141140186) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_moving_error_title (5943530378894921491) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_transferring_error_message (6497954259225540223) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_error_title (3389760086373476260) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_error_title (8076458375024121497) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_title (6423154416185732854) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_message (2003755260732056369) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_title (6511377405439734732) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_message (7423256743455308539) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_transfer_error_title (8560198738417942070) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_insufficient_storage_error_message (1077849452734339820) -->
-    <skip />
-    <!-- no translation found for filetransfer_error_dialog_button (5066514769596768979) -->
-    <skip />
-    <!-- no translation found for not_enough_storage_error_action (6555865281545547772) -->
-    <skip />
+    <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Nekaterih datotek ni mogoče kopirati"</string>
+    <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"Nekaterih datotek ni mogoče premakniti"</string>
+    <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"Znova lahko poskusite kopirati datoteke"</string>
+    <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"Znova lahko poskusite premakniti datoteke"</string>
+    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"Zasebni prostor je bil zaprt med kopiranjem"</string>
+    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"Zasebni prostor je bil zaprt med premikanjem"</string>
+    <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"Kopiranje datotek še vedno poteka"</string>
+    <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"Premikanje datotek še vedno poteka"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Ko bo to končano, boste lahko kopirali ali premaknili še več datotek"</string>
+    <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"Datotek ni bilo mogoče kopirati"</string>
+    <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"Datotek ni bilo mogoče premakniti"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Skupna velikost datoteke je prevelika"</string>
+    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"Hkrati lahko kopirate ali premaknete največ 2 GB"</string>
+    <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"Izbranih je preveč datotek"</string>
+    <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"Hkrati lahko kopirate ali premaknete največ 100 datotek"</string>
+    <string name="filetransfer_notification_transfer_error_title" msgid="8560198738417942070">"Datotek ni mogoče dodati"</string>
+    <string name="filetransfer_notification_insufficient_storage_error_message" msgid="1077849452734339820">"V napravi ni dovolj prostora za shranjevanje"</string>
+    <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"V redu"</string>
+    <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"Sprostite prostor"</string>
+    <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"Datotek ni mogoče kopirati ali premakniti iz zasebnega prostora"</string>
 </resources>

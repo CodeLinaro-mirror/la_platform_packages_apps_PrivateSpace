@@ -116,7 +116,19 @@ class FileTransferManagerImpl(
 
             removeFileIfRequired(sourceUri, keepOriginal)
         }
-        postEndOfTransferNotification(numberOfFiles, keepOriginal)
+    }
+
+    /**
+     * Display the end of transfer notification. If there are some files that failed to transfer, a
+     * partial transfer notification will be displayed. Otherwise a successful transfer completion
+     * notification will be shown.
+     */
+    fun postEndOfTransferNotification(numberOfFiles: Int, keepOriginal: Boolean) {
+        if (failedToTransferSomeFiles) {
+            notificationsHelper.displayPartialTransferErrorNotification(keepOriginal)
+            return
+        }
+        notificationsHelper.displaySuccessfulCompletionNotification(numberOfFiles, keepOriginal)
     }
 
     /** Retrieves file metadata such as display name and MIME type. */
@@ -239,13 +251,5 @@ class FileTransferManagerImpl(
 
     private fun logAllFilesFailedTransfer(logMessage: String) {
         Log.e(TAG, logMessage)
-    }
-
-    private fun postEndOfTransferNotification(numberOfFiles: Int, keepOriginal: Boolean) {
-        if (failedToTransferSomeFiles) {
-            notificationsHelper.displayPartialTransferErrorNotification(keepOriginal)
-            return
-        }
-        notificationsHelper.displaySuccessfulCompletionNotification(numberOfFiles, keepOriginal)
     }
 }

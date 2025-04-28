@@ -35,42 +35,24 @@
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ಫೈಲ್‌ಗಳನ್ನು ತೋರಿಸಿ"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ಫೈಲ್ ವರ್ಗಾವಣೆ ನೋಟಿಫಿಕೇಶನ್‌ಗಳು"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"ನೀವು ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಕಾಪಿ ಮಾಡಿದಾಗ ಅಥವಾ ಸರಿಸಿದಾಗ, ಪ್ರಗತಿಯ ಕುರಿತು ನಿಮಗೆ ತಿಳಿಸಲು ನೀವು ನೋಟಿಫಿಕೇಶನ್‌ಗಳನ್ನು ಸ್ವೀಕರಿಸಬಹುದು"</string>
-    <!-- no translation found for filetransfer_notification_partial_copy_error_title (1677347860559329792) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_partial_move_error_title (876116969364070849) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_copy_error_message (5632773012035808586) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_move_error_message (6148258308893327201) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_copy_error_message (3777342042041291106) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_move_error_message (4190340683878355956) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_copying_error_title (5641360898141140186) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_moving_error_title (5943530378894921491) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_transferring_error_message (6497954259225540223) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_error_title (3389760086373476260) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_error_title (8076458375024121497) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_title (6423154416185732854) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_message (2003755260732056369) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_title (6511377405439734732) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_message (7423256743455308539) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_transfer_error_title (8560198738417942070) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_insufficient_storage_error_message (1077849452734339820) -->
-    <skip />
-    <!-- no translation found for filetransfer_error_dialog_button (5066514769596768979) -->
-    <skip />
-    <!-- no translation found for not_enough_storage_error_action (6555865281545547772) -->
-    <skip />
+    <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"ಕೆಲವು ಫೈಲ್‌ಗಳನ್ನು ಕಾಪಿ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ"</string>
+    <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"ಕೆಲವು ಫೈಲ್‌ಗಳನ್ನು ಸರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ"</string>
+    <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"ನಿಮ್ಮ ಫೈಲ್‌ಗಳನ್ನು ಮತ್ತೊಮ್ಮೆ ಕಾಪಿ ಮಾಡಲು ನೀವು ಪ್ರಯತ್ನಿಸಬಹುದು"</string>
+    <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"ನಿಮ್ಮ ಫೈಲ್‌ಗಳನ್ನು ಮತ್ತೆ ಸರಿಸಲು ನೀವು ಪ್ರಯತ್ನಿಸಬಹುದು"</string>
+    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"ಕಾಪಿ ಮಾಡವಾಗ ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್ ಅನ್ನು ಮುಚ್ಚಲಾಗಿದೆ"</string>
+    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"ಸ್ಥಳಾಂತರಗೊಳ್ಳುವಾಗ ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್ ಅನ್ನು ಮುಚ್ಚಲಾಗಿತ್ತು"</string>
+    <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"ಇನ್ನೂ ಫೈಲ್‌ಗಳನ್ನು ಕಾಪಿ ಮಾಡಲಾಗುತ್ತಿದೆ"</string>
+    <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"ಇನ್ನೂ ಫೈಲ್‌ಗಳು ಚಲಿಸುತ್ತಿವೆ"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"ಇದು ಮುಗಿದ ನಂತರ ನೀವು ಹೆಚ್ಚಿನ ಫೈಲ್‌ಗಳನ್ನು ಕಾಪಿ ಮಾಡಬಹುದು ಅಥವಾ ಸರಿಸಬಹುದು"</string>
+    <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"ಫೈಲ್‌ಗಳನ್ನು ಕಾಪಿ ಮಾಡುಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ"</string>
+    <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"ಫೈಲ್‌ಗಳನ್ನು ಸರಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"ಒಟ್ಟು ಫೈಲ್ ಗಾತ್ರವು ತುಂಬಾ ದೊಡ್ಡದಾಗಿದೆ."</string>
+    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"ನೀವು ಒಮ್ಮೆಗೆ 2 GB ವರೆಗೆ ಮಾತ್ರ ಕಾಪಿ ಮಾಡಬಹುದು ಅಥವಾ ಸರಿಸಬಹುದು"</string>
+    <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"ಹಲವಾರು ಫೈಲ್‌ಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಲಾಗಿದೆ"</string>
+    <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"ನೀವು ಒಮ್ಮೆಗೆ 100 ಫೈಲ್‌ಗಳನ್ನು ಮಾತ್ರ ಕಾಪಿ ಮಾಡಬಹುದು ಅಥವಾ ಸರಿಸಬಹುದು"</string>
+    <string name="filetransfer_notification_transfer_error_title" msgid="8560198738417942070">"ಫೈಲ್‌ಗಳನ್ನು ಸೇರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ"</string>
+    <string name="filetransfer_notification_insufficient_storage_error_message" msgid="1077849452734339820">"ನೀವು ಸಾಕಾಗುವಷ್ಟು ಸಾಧನದ ಸ್ಟೋರೇಜ್ ಅನ್ನು ಹೊಂದಿಲ್ಲ"</string>
+    <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"ಸರಿ"</string>
+    <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"ಸ್ಥಳಾವಕಾಶವನ್ನು ತೆರವುಗೊಳಿಸಿ"</string>
+    <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ನಿಂದ ಫೈಲ್‌ಗಳನ್ನು ಕಾಪಿ ಮಾಡಲು ಅಥವಾ ಸರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ"</string>
 </resources>

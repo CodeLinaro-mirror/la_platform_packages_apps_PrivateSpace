@@ -35,42 +35,24 @@
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Sýna skrár"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Tilkynningar um skráarflutning"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Þegar þú afritar að flytur skrár yfir í leynirýmið geturðu fengið tilkynningar sem uppfæra þig um framvinduna"</string>
-    <!-- no translation found for filetransfer_notification_partial_copy_error_title (1677347860559329792) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_partial_move_error_title (876116969364070849) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_copy_error_message (5632773012035808586) -->
-    <skip />
-    <!-- no translation found for filetransfer_generic_move_error_message (6148258308893327201) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_copy_error_message (3777342042041291106) -->
-    <skip />
-    <!-- no translation found for filetransfer_space_closed_move_error_message (4190340683878355956) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_copying_error_title (5641360898141140186) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_moving_error_title (5943530378894921491) -->
-    <skip />
-    <!-- no translation found for filetransfer_dialog_still_transferring_error_message (6497954259225540223) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_error_title (3389760086373476260) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_error_title (8076458375024121497) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_title (6423154416185732854) -->
-    <skip />
-    <!-- no translation found for filetransfer_large_files_size_error_message (2003755260732056369) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_title (6511377405439734732) -->
-    <skip />
-    <!-- no translation found for filetransfer_too_many_files_error_message (7423256743455308539) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_transfer_error_title (8560198738417942070) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_insufficient_storage_error_message (1077849452734339820) -->
-    <skip />
-    <!-- no translation found for filetransfer_error_dialog_button (5066514769596768979) -->
-    <skip />
-    <!-- no translation found for not_enough_storage_error_action (6555865281545547772) -->
-    <skip />
+    <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Ekki tókst að afrita sumar skrárnar"</string>
+    <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"Ekki tókst að flytja sumar skrárnar"</string>
+    <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"Þú getur prófað að afrita skrárnar þínar aftur"</string>
+    <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"Þú getur prófað að flytja skrárnar þínar aftur"</string>
+    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"Leynirýmið þitt var lokað á meðan á afritun stóð"</string>
+    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"Leynirýmið þitt var lokað á meðan á flutningi stóð"</string>
+    <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"Afritun skráa er enn í gangi"</string>
+    <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"Flutningur skráa er enn í gangi"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Þú getur afritað eða flutt fleiri skrár þegar því er lokið"</string>
+    <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"Ekki tókst að afrita skrár"</string>
+    <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"Ekki tókst að flytja skrár"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Heildarstærð skráa fer umfram hámarkið"</string>
+    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"Þú getur afritað eða flutt að hámarki 2 GB í einu"</string>
+    <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"Of margar skrár valdar"</string>
+    <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"Þú getur afritað eða flutt að hámarki 100 skrár í einu"</string>
+    <string name="filetransfer_notification_transfer_error_title" msgid="8560198738417942070">"Ekki tókst að bæta skrám við"</string>
+    <string name="filetransfer_notification_insufficient_storage_error_message" msgid="1077849452734339820">"Þú ert ekki með nægt geymslurými í tækinu"</string>
+    <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"Í lagi"</string>
+    <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"Losa geymslupláss"</string>
+    <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"Ekki er hægt að afrita eða flytja skrár úr leynirými"</string>
 </resources>

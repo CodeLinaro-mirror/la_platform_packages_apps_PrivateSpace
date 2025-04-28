@@ -53,5 +53,6 @@
     <string name="filetransfer_notification_transfer_error_title" msgid="8560198738417942070">"Can\'t add files"</string>
     <string name="filetransfer_notification_insufficient_storage_error_message" msgid="1077849452734339820">"You don’t have enough device storage"</string>
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"OK"</string>
-    <string name="not_enough_storage_error_action" msgid="6555865281545547772">"Free up space"</string>
+    <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"Free up space"</string>
+    <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"Can\'t copy or move files from Private Space"</string>
 </resources>
