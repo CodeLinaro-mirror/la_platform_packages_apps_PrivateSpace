@@ -40,7 +40,7 @@
     <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"Þú getur prófað að afrita skrárnar þínar aftur"</string>
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"Þú getur prófað að flytja skrárnar þínar aftur"</string>
     <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"Leynirýmið þitt var lokað á meðan á afritun stóð"</string>
-    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"Leynirýmið þitt var lokað á meðan á flutningi stóð"</string>
+    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"Leynirýmið þitt var lokað meðan á flutningi stóð"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"Afritun skráa er enn í gangi"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"Flutningur skráa er enn í gangi"</string>
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Þú getur afritað eða flutt fleiri skrár þegar því er lokið"</string>
