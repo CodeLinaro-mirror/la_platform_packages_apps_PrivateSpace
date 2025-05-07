@@ -40,12 +40,21 @@
             android:foregroundServiceType="mediaProcessing"
             android:featureFlag="android.multiuser.enable_moving_content_into_private_space"/>
 
+        <receiver android:name=".BootCompletedBroadcastReceiver"
+            android:exported="false"
+            android:featureFlag="android.multiuser.enable_moving_content_into_private_space">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
     </application>
 
     <uses-permission android:name="android.permission.ACCESS_HIDDEN_PROFILES_FULL" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROCESSING" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
 
     <uses-sdk android:minSdkVersion="36" android:targetSdkVersion="36" />
 </manifest>
