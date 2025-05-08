@@ -70,6 +70,8 @@ class NotificationsHelperTest {
         whenever(mockContext.getSystemServiceName(eq(NotificationManager::class.java)))
             .thenReturn(Context.NOTIFICATION_SERVICE)
         whenever(mockContext.resources).thenReturn(realContext.resources)
+        whenever(mockContext.user).thenReturn(realContext.user)
+        whenever(mockContext.userId).thenReturn(realContext.userId)
         notificationsHelper = NotificationsHelper(mockContext)
         mockContextProperties()
     }
