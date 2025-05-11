@@ -15,8 +15,9 @@
 -->
 
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <!-- TODO(b/398234821): update the description to note that the label under the app icon is different once it is implemented -->
-    <!-- The name of the application as it appears under the main Launcher icon and in Settings apps stats -->
+    <!-- The name of the application as it appears in Settings apps stats. Note that this is not the
+          the label displayed under the plus button in the Private Space container, where it is
+          the "Add" label. -->
     <string name="private_space_app_label">Private Space</string>
     <!-- Label for the app shortcut to start the workflow for moving files into Private Space. [CHAR LIMIT=25] -->
     <string name="shortcut_label_add_files">Add files</string>
