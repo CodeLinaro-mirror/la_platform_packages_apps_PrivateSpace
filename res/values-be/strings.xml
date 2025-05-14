@@ -39,8 +39,6 @@
     <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"Не ўдаецца перамясціць некаторыя файлы"</string>
     <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"Можаце зноў паспрабаваць скапіраваць файлы"</string>
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"Можаце зноў паспрабаваць перамясціць файлы"</string>
-    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"Падчас капіравання прыватная прастора была закрыта"</string>
-    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"Падчас перамяшчэння прыватная прастора была закрыта"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"Файлы яшчэ капіруюцца"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"Файлы яшчэ перамяшчаюцца"</string>
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Пасля завяршэння можна будзе скапіраваць ці перамясціць іншыя файлы"</string>
@@ -55,4 +53,8 @@
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"ОК"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"Вызваліце месца"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"Не ўдаецца скапіраваць ці перамясціць файлы з прыватнай прасторы"</string>
+    <string name="filetransfer_notification_incomplete_copy_transfer_title" msgid="1761733378089621286">"Не ўдалося скапіраваць некаторыя файлы"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_title" msgid="8689393501629819076">"Не ўдалося перамясціць некаторыя файлы"</string>
+    <string name="filetransfer_notification_incomplete_copy_transfer_message" msgid="6664772162662622245">"Падчас капіравання прыватная прастора была закрыта"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_message" msgid="8930132651559792918">"Падчас перамяшчэння прыватная прастора была закрыта"</string>
 </resources>

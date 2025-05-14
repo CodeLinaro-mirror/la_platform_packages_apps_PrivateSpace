@@ -39,8 +39,6 @@
     <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"Kan sommige lêers nie skuif nie"</string>
     <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"Jy kan weer probeer om jou lêers te kopieer"</string>
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"Jy kan weer probeer om jou lêers te skuif"</string>
-    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"Jou privaat ruimte is toegemaak tydens kopiëring"</string>
-    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"Jou privaat ruimte is toegemaak tydens skuiwing"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"Koppel steeds lêers"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"Skuif steeds lêers"</string>
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Jy kan nog lêers kopieer of skuif wanneer dit klaar is"</string>
@@ -55,4 +53,12 @@
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"OK"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"Maak spasie beskikbaar"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"Kan nie lêers van privaat ruimte af kopieer of skuif nie"</string>
+    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_title (1761733378089621286) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_title (8689393501629819076) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_message (6664772162662622245) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_message (8930132651559792918) -->
+    <skip />
 </resources>
