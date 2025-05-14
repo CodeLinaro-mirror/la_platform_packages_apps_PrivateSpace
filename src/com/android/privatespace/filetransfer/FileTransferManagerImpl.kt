@@ -27,6 +27,8 @@ import com.android.privatespace.StorageHelper
 import com.android.privatespace.StorageHelperImpl
 import java.io.FileNotFoundException
 import java.io.IOException
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.launch
 
 /**
  * An object responsible for transferring selected files to the current and removing the original
@@ -37,6 +39,8 @@ import java.io.IOException
 class FileTransferManagerImpl(
     private var notificationsHelper: NotificationsHelper,
     private var context: Context,
+    private var fileTransferStateRepository: IFileTransferStateRepository,
+    private val scope: CoroutineScope,
     private var storageHelper: StorageHelper = StorageHelperImpl,
 ) : IFileTransferManager {
     private val contentResolver = context.contentResolver
@@ -56,6 +60,7 @@ class FileTransferManagerImpl(
         keepOriginal: Boolean,
         destinationPath: String,
     ) {
+        updateTransferState(keepOriginal, transferInProgress = true)
         val numberOfFiles: Int = uris.size
         var progress: Int = 0
 
@@ -69,6 +74,7 @@ class FileTransferManagerImpl(
                             "calculateTotalSize: Unable to get the file size for the uri $uri",
                         exception = e,
                     )
+                    scope.launch { updateTransferState(keepOriginal, transferInProgress = false) }
                 },
             )
 
@@ -123,7 +129,7 @@ class FileTransferManagerImpl(
      * partial transfer notification will be displayed. Otherwise a successful transfer completion
      * notification will be shown.
      */
-    fun postEndOfTransferNotification(numberOfFiles: Int, keepOriginal: Boolean) {
+    suspend fun postEndOfTransferNotification(numberOfFiles: Int, keepOriginal: Boolean) {
         if (failedToTransferSomeFiles) {
             notificationsHelper.displayPartialTransferErrorNotification(keepOriginal)
             return
@@ -251,5 +257,9 @@ class FileTransferManagerImpl(
 
     private fun logAllFilesFailedTransfer(logMessage: String) {
         Log.e(TAG, logMessage)
+    }
+
+    private suspend fun updateTransferState(keepOriginal: Boolean, transferInProgress: Boolean) {
+        fileTransferStateRepository.saveState(context, keepOriginal, transferInProgress)
     }
 }

@@ -54,45 +54,49 @@
     <!-- Move content notification channel name as it appears in the notification settings of the Private space app. [CHAR LIMIT=40]-->
     <string name="filetransfer_notification_channel_name">File transfer notifications</string>
     <!-- Move content notification channel description as it appears in the notification settings of the Private space app. [CHAR LIMIT=300]-->
-    <string name="filetransfer_notification_channel_description">"When you copy or move files to your private space, you can receive notifications to update you on the progress"</string>
+    <string name="filetransfer_notification_channel_description">When you copy or move files to your private space, you can receive notifications to update you on the progress</string>
     <!-- Unable to copy some files notification title-->
     <string name="filetransfer_notification_partial_copy_error_title">"Can't copy some files"</string>
     <!-- Unable to move some files notification title-->
     <string name="filetransfer_notification_partial_move_error_title">"Can't move some files"</string>
     <!-- Unable to copy some files error dialog/notification message -->
-    <string name="filetransfer_generic_copy_error_message">"You can try to copy your files again"</string>
+    <string name="filetransfer_generic_copy_error_message">You can try to copy your files again</string>
     <!-- Unable to move some files error dialog/notification message -->
-    <string name="filetransfer_generic_move_error_message">"You can try to move your files again"</string>
-    <!-- Private space locked or device rebooted while copying files error message -->
-    <string name="filetransfer_space_closed_copy_error_message">"Your private space was closed while copying"</string>
-    <!-- Private space locked or device rebooted while moving files error message -->
-    <string name="filetransfer_space_closed_move_error_message">"Your private space was closed while moving"</string>
+    <string name="filetransfer_generic_move_error_message">You can try to move your files again</string>
     <!-- Another copy operation still in progress dialog error title-->
-    <string name="filetransfer_dialog_still_copying_error_title">"Still copying files"</string>
+    <string name="filetransfer_dialog_still_copying_error_title">Still copying files</string>
     <!-- Another move operation still in progress dialog error title-->
-    <string name="filetransfer_dialog_still_moving_error_title">"Still moving files"</string>
+    <string name="filetransfer_dialog_still_moving_error_title">Still moving files</string>
     <!-- Transfer still in progress dialog error message-->
-    <string name="filetransfer_dialog_still_transferring_error_message">"You can copy or move more files once this is done"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message">You can copy or move more files once this is done</string>
     <!-- Unable to copy all the files notification title-->
     <string name="filetransfer_notification_copy_error_title">"Couldn't copy files"</string>
     <!-- Unable to move all the files notification title-->
     <string name="filetransfer_notification_move_error_title">"Couldn't move files"</string>
     <!-- Total files size of the selected more that the 2GB copy/move limit dialog error title -->
-    <string name="filetransfer_large_files_size_error_title">"Total file size is too large"</string>
+    <string name="filetransfer_large_files_size_error_title">Total file size is too large</string>
     <!-- Total files size of the selected more that the 2GB copy/move limit dialog error message -->
-    <string name="filetransfer_large_files_size_error_message">"You can only copy or move up to 2 GB at once"</string>
+    <string name="filetransfer_large_files_size_error_message">You can only copy or move up to 2 GB at once</string>
     <!-- Total files selected more that 100 copy/move limit dialog error title -->
-    <string name="filetransfer_too_many_files_error_title">"Too many files selected"</string>
+    <string name="filetransfer_too_many_files_error_title">Too many files selected</string>
     <!-- Total files selected more that 100 copy/move limit dialog error message -->
-    <string name="filetransfer_too_many_files_error_message">"You can only copy or move up to 100 files at once"</string>
+    <string name="filetransfer_too_many_files_error_message">You can only copy or move up to 100 files at once</string>
     <!-- Unable to copy or move all the files notification title-->
     <string name="filetransfer_notification_transfer_error_title">"Can't add files"</string>
     <!-- Not enough storage available on device to complete the copy -->
     <string name="filetransfer_notification_insufficient_storage_error_message">"You don’t have enough device storage"</string>
     <!-- Dialog button shown in case fo a move content error -->
-    <string name="filetransfer_error_dialog_button">"OK"</string>
+    <string name="filetransfer_error_dialog_button">OK</string>
     <!-- Free up space notification action -->
-    <string name="filetransfer_notification_not_enough_storage_error_action">"Free up space"</string>
+    <string name="filetransfer_notification_not_enough_storage_error_action">Free up space</string>
     <!-- String used to power the error toast when the user tries to copy or move files from the private space itself -->
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user">"Can't copy or move files from Private Space"</string>
+    <!-- Title of the notification diplayed after private space is unlocked, if the transfer was interrupted, for example private space locked or device rebooted while copying files -->
+    <string name="filetransfer_notification_incomplete_copy_transfer_title">"Couldn't copy some files"</string>
+    <!-- Title of the notification diplayed after private space is unlocked, if the transfer was interrupted, for example private space locked or device rebooted while moving files -->
+    <string name="filetransfer_notification_incomplete_move_transfer_title">"Couldn't move some files"</string>
+    <!-- The description of the notification diplayed after private space is unlocked, if the transfer was interrupted, for example private space locked or device rebooted while copying files -->
+    <string name="filetransfer_notification_incomplete_copy_transfer_message">Your private space was closed while copying</string>
+    <!-- The description of the notification diplayed after private space is unlocked, if the transfer was interrupted, for example private space locked or device rebooted while moving files -->
+    <string name="filetransfer_notification_incomplete_move_transfer_message">Your private space was closed while moving</string>
 </resources>

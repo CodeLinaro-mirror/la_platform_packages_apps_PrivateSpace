@@ -21,7 +21,9 @@ import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.content.Context
 import android.content.pm.ApplicationInfo
+import android.multiuser.Flags
 import android.os.Build
+import android.platform.test.annotations.RequiresFlagsEnabled
 import android.privatespace.TestUtils.Companion.getTestUris
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
@@ -41,6 +43,7 @@ import org.mockito.Mockito.verify
 import org.mockito.Mockito.`when` as whenever
 import org.mockito.MockitoAnnotations
 
+@RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
 @RunWith(AndroidJUnit4::class)
 class NotificationsHelperTest {
     private lateinit var notificationsHelper: NotificationsHelper
@@ -199,6 +202,14 @@ class NotificationsHelperTest {
         verifyNotEnoughStorageNotification(notificationCaptor.value, keepOriginal = true)
     }
 
+    @Test
+    fun testDisplayInterruptedTransferNotification() {
+        notificationsHelper.displayInterruptedTransferNotification(keepOriginal = true)
+        val notificationCaptor = ArgumentCaptor.forClass(Notification::class.java)
+        verify(notificationManager).notify(eq(NOTIFICATION_ID), notificationCaptor.capture())
+        verifyInterruptedTransferNotification(notificationCaptor.value, keepOriginal = true)
+    }
+
     private fun verifySuccessfulCompletionNotification(
         notification: Notification,
         keepOriginal: Boolean,
@@ -259,6 +270,23 @@ class NotificationsHelperTest {
         )
         assertThat(notification.actions.size).isEqualTo(1)
         assertThat(notification.actions.get(0).actionIntent).isNotNull()
+    }
+
+    private fun verifyInterruptedTransferNotification(
+        notification: Notification,
+        keepOriginal: Boolean,
+    ) {
+        assertThat(notification.channelId).isEqualTo(CHANNEL_ID)
+        compareStringWithResources(
+            notification.extras.getString(Notification.EXTRA_TITLE),
+            if (keepOriginal) R.string.filetransfer_notification_incomplete_copy_transfer_title
+            else R.string.filetransfer_notification_incomplete_move_transfer_title,
+        )
+        compareStringWithResources(
+            notification.extras.getString(Notification.EXTRA_TEXT),
+            if (keepOriginal) R.string.filetransfer_notification_incomplete_copy_transfer_message
+            else R.string.filetransfer_notification_incomplete_move_transfer_message,
+        )
     }
 
     private fun verifyPartialTransferErrorNotification(

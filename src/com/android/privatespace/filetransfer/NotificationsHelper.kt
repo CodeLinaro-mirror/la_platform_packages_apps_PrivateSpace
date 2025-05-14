@@ -25,11 +25,13 @@ import android.content.Context
 import android.content.Intent
 import android.graphics.drawable.Icon
 import android.provider.Settings
+import androidx.annotation.OpenForTesting
 import com.android.privatespace.R
 import java.util.concurrent.atomic.AtomicBoolean
 
 /** A helper class to send file transfer progress and completion notifications to the user */
-class NotificationsHelper(private val context: Context) {
+@OpenForTesting
+open class NotificationsHelper(val context: Context) {
 
     companion object {
         private val NOTIFICATION_CHANNEL_ID: String = "FileTransferProgress"
@@ -41,7 +43,8 @@ class NotificationsHelper(private val context: Context) {
     private var notificationManager: NotificationManager =
         context.getSystemService(NotificationManager::class.java)
 
-    fun createNotificationChannel() {
+    @OpenForTesting
+    open fun createNotificationChannel() {
         val channel =
             NotificationChannel(
                 NOTIFICATION_CHANNEL_ID,
@@ -64,6 +67,26 @@ class NotificationsHelper(private val context: Context) {
         if (canUpdateProgressNotification.acquire) {
             notificationManager.notify(NOTIFICATION_ID, notification)
         }
+    }
+
+    @OpenForTesting
+    open fun displayInterruptedTransferNotification(keepOriginal: Boolean) {
+        val notification =
+            baseNotificationBuilder(
+                    context.resources.getString(
+                        if (keepOriginal)
+                            R.string.filetransfer_notification_incomplete_copy_transfer_title
+                        else R.string.filetransfer_notification_incomplete_move_transfer_title
+                    ),
+                    context.resources.getString(
+                        if (keepOriginal)
+                            R.string.filetransfer_notification_incomplete_copy_transfer_message
+                        else R.string.filetransfer_notification_incomplete_move_transfer_message
+                    ),
+                    context,
+                )
+                .build()
+        notificationManager.notify(NOTIFICATION_ID, notification)
     }
 
     fun displayPartialTransferErrorNotification(keepOriginal: Boolean) {
