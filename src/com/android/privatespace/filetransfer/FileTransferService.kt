@@ -70,7 +70,13 @@ class FileTransferService(
             val notificationsHelper = NotificationsHelper(applicationContext)
             notificationsHelper.createNotificationChannel()
 
-            val fileTransferImpl = FileTransferManagerImpl(notificationsHelper, applicationContext)
+            val fileTransferImpl =
+                FileTransferManagerImpl(
+                    notificationsHelper,
+                    applicationContext,
+                    FileTransferStateRepository,
+                    serviceScope,
+                )
 
             serviceScope.launch {
                 startForeground(
@@ -81,6 +87,11 @@ class FileTransferService(
                 stopForeground(STOP_FOREGROUND_REMOVE)
                 stopSelf()
                 fileTransferImpl.postEndOfTransferNotification(numberOfFiles, keepOriginal)
+                FileTransferStateRepository.saveState(
+                    applicationContext,
+                    keepOriginal,
+                    transferInProgress = false,
+                )
             }
         }
             ?:

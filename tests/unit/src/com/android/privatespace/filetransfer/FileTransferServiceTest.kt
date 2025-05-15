@@ -18,8 +18,10 @@ package com.android.privatespace.filetransfer
 
 import android.app.Service
 import android.content.Intent
+import android.multiuser.Flags
 import android.net.Uri
 import android.os.Environment
+import android.platform.test.annotations.RequiresFlagsEnabled
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.privatespace.filetransfer.FileTransferService.Companion.DESTINATION_PATH_EXTRA
 import com.android.privatespace.filetransfer.FileTransferService.Companion.KEEP_ORIGINAL_EXTRA
@@ -40,6 +42,7 @@ import org.mockito.Mockito.`when` as whenever
 import org.mockito.MockitoAnnotations
 
 @RunWith(AndroidJUnit4::class)
+@RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
 class FileTransferServiceTest {
     private lateinit var fileTransferService: FileTransferService
     @Mock private lateinit var mockFileTransferManager: IFileTransferManager

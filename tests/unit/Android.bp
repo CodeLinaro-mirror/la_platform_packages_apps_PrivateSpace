@@ -23,6 +23,9 @@ android_test {
         "platform-test-annotations",
         "PrivateSpaceLibrary",
     ],
+    associates: [
+        "PrivateSpaceLibrary",
+    ],
     test_suites: [
         "general-tests",
     ],
