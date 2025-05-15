@@ -10,6 +10,9 @@ android_test {
         "src/**/*.kt",
     ],
     static_libs: [
+        "androidx.compose.ui_ui-test-junit4",
+        "androidx.compose.ui_ui-test-manifest",
+        "androidx.compose.runtime_runtime",
         "androidx.test.core",
         "androidx.test.espresso.intents",
         "androidx.test.ext.junit",

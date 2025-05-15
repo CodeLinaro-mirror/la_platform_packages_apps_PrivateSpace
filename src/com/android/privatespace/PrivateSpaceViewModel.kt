@@ -20,6 +20,7 @@ import android.content.Intent
 import android.net.Uri
 import android.os.Environment
 import android.util.Log
+import androidx.annotation.OpenForTesting
 import androidx.annotation.VisibleForTesting
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -30,10 +31,12 @@ import com.android.privatespace.filetransfer.FileTransferService.Companion.DESTI
 import com.android.privatespace.filetransfer.FileTransferService.Companion.KEEP_ORIGINAL_EXTRA
 import com.android.privatespace.filetransfer.FileTransferService.Companion.SOURCE_URIS_EXTRA
 import com.android.privatespace.filetransfer.FileTransferService.Companion.isServiceRunning
+import com.android.privatespace.filetransfer.FileTransferService.Companion.keepOriginal
 import java.util.ArrayList
 
 /** A ViewModel for the PrivateSpaceActivity move files feature and its dialog. */
-class PrivateSpaceViewModel(private val storageHelper: StorageHelper = StorageHelperImpl) :
+@OpenForTesting
+open class PrivateSpaceViewModel(private val storageHelper: StorageHelper = StorageHelperImpl) :
     ViewModel() {
     companion object {
         private const val TAG = "PrivateSpaceViewModel"
@@ -41,7 +44,7 @@ class PrivateSpaceViewModel(private val storageHelper: StorageHelper = StorageHe
         private const val MAXIMUM_NUMBER_OF_FILES_ALLOWED: Int = 100
     }
 
-    var uiState by mutableStateOf(PrivateSpaceUiState.STARTED)
+    open var uiState by mutableStateOf(PrivateSpaceUiState.STARTED)
         private set
 
     @VisibleForTesting internal var fileUris: ArrayList<Uri> = ArrayList()
@@ -65,21 +68,30 @@ class PrivateSpaceViewModel(private val storageHelper: StorageHelper = StorageHe
         return true
     }
 
-    fun moveFiles(context: Context) {
+    @OpenForTesting
+    open fun isCopyOperationForErrorDialog(): Boolean {
+        // TODO (b/417257944): use FileTransferStateRepository
+        return keepOriginal
+    }
+
+    @OpenForTesting
+    open fun moveFiles(context: Context) {
         val serviceIntent = getServiceIntent(context)
         serviceIntent.putExtra(KEEP_ORIGINAL_EXTRA, false)
         context.startForegroundService(serviceIntent)
         finishFlow()
     }
 
-    fun copyFiles(context: Context) {
+    @OpenForTesting
+    open fun copyFiles(context: Context) {
         val serviceIntent = getServiceIntent(context)
         serviceIntent.putExtra(KEEP_ORIGINAL_EXTRA, true)
         context.startForegroundService(serviceIntent)
         finishFlow()
     }
 
-    fun finishFlow() {
+    @OpenForTesting
+    open fun finishFlow() {
         uiState = PrivateSpaceUiState.FINISHED
     }
 
