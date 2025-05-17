@@ -78,6 +78,7 @@ open class PrivateSpaceViewModel(private val storageHelper: StorageHelper = Stor
     open fun moveFiles(context: Context) {
         val serviceIntent = getServiceIntent(context)
         serviceIntent.putExtra(KEEP_ORIGINAL_EXTRA, false)
+        persistUriPermissions(context)
         context.startForegroundService(serviceIntent)
         finishFlow()
     }
@@ -86,6 +87,7 @@ open class PrivateSpaceViewModel(private val storageHelper: StorageHelper = Stor
     open fun copyFiles(context: Context) {
         val serviceIntent = getServiceIntent(context)
         serviceIntent.putExtra(KEEP_ORIGINAL_EXTRA, true)
+        persistUriPermissions(context)
         context.startForegroundService(serviceIntent)
         finishFlow()
     }
@@ -143,5 +145,14 @@ open class PrivateSpaceViewModel(private val storageHelper: StorageHelper = Stor
         intent.putParcelableArrayListExtra(SOURCE_URIS_EXTRA, fileUris)
         intent.putExtra(DESTINATION_PATH_EXTRA, Environment.DIRECTORY_DOWNLOADS)
         return intent
+    }
+
+    private fun persistUriPermissions(context: Context) {
+        fileUris.forEach { uri ->
+            context.contentResolver.takePersistableUriPermission(
+                uri,
+                Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION,
+            )
+        }
     }
 }
