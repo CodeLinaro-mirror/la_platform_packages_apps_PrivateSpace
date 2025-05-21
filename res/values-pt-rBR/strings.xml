@@ -24,14 +24,22 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Mover"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Copiar"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Cancelar"</string>
-    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"Copiando <xliff:g id="FILES">%1$d</xliff:g> arquivo(s)"</string>
-    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"Movendo <xliff:g id="FILES">%1$d</xliff:g> arquivo(s)"</string>
-    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"Arquivos copiados: <xliff:g id="FILES">%1$d</xliff:g>"</string>
-    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"Arquivos movidos: <xliff:g id="FILES">%1$d</xliff:g>"</string>
-    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"Os arquivos escolhidos estão sendo copiados para seu espaço privado"</string>
-    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"Os arquivos escolhidos estão sendo movidos para seu espaço privado"</string>
-    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"Os arquivos escolhidos foram copiados para seu espaço privado"</string>
-    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"Os arquivos escolhidos foram movidos para seu espaço privado"</string>
+    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
+    <skip />
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Mostrar arquivos"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Notificações de transferência de arquivo"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Quando você copia ou move arquivos para o espaço privado, pode receber notificações com atualizações sobre o progresso"</string>

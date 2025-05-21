@@ -24,14 +24,22 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"ផ្លាស់ទី"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"ចម្លង"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"បោះបង់"</string>
-    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"កំពុងចម្លងឯកសារ <xliff:g id="FILES">%1$d</xliff:g>"</string>
-    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"កំពុងផ្លាស់ទីឯកសារ <xliff:g id="FILES">%1$d</xliff:g>"</string>
-    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"បានចម្លងឯកសារ <xliff:g id="FILES">%1$d</xliff:g>"</string>
-    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"បាន​ផ្លាស់ទី​ឯកសារ <xliff:g id="FILES">%1$d</xliff:g>"</string>
-    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"ឯកសារដែលអ្នកបានជ្រើសរើសកំពុងត្រូវបានចម្លងទៅលំហឯកជនរបស់អ្នក"</string>
-    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"ឯកសារដែលអ្នកបានជ្រើសរើសកំពុងត្រូវបានផ្លាស់ទីទៅលំហឯកជនរបស់អ្នក"</string>
-    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"ឯកសារដែលអ្នកបានជ្រើសរើសត្រូវបានចម្លងទៅលំហឯកជនរបស់អ្នក"</string>
-    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"ឯកសារដែលអ្នកបានជ្រើសរើសត្រូវបានផ្លាស់ទីទៅលំហឯកជនរបស់អ្នក"</string>
+    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
+    <skip />
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"បង្ហាញឯកសារ"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ការ​ជូនដំណឹងអំពីការផ្ទេរឯកសារ"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"នៅពេលអ្នកចម្លង ឬផ្លាស់ទីឯកសារទៅលំហឯកជនរបស់អ្នក អ្នកអាចទទួលបានការ​ជូនដំណឹង ដើម្បីផ្ដល់ព័ត៌មាន​ថ្មីៗ​ដល់​អ្នក​អំពីដំណើរការ"</string>

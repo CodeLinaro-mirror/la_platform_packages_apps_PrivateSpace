@@ -24,14 +24,22 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"ရွှေ့ရန်"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"မိတ္တူကူးရန်"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"မလုပ်တော့"</string>
-    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"ဖိုင် <xliff:g id="FILES">%1$d</xliff:g> ခုကို မိတ္တူကူးနေသည်"</string>
-    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"ဖိုင် <xliff:g id="FILES">%1$d</xliff:g> ခုကို ရွှေ့နေသည်"</string>
-    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"ဖိုင် <xliff:g id="FILES">%1$d</xliff:g> ခုကို မိတ္တူကူးပြီးပါပြီ"</string>
-    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"ဖိုင် <xliff:g id="FILES">%1$d</xliff:g> ခုကို ရွှေ့ပြီးပါပြီ"</string>
-    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"ရွေးထားသောဖိုင်များကို သင်၏သီးသန့်နေရာသို့ မိတ္တူကူးနေသည်"</string>
-    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"ရွေးထားသောဖိုင်များကို သင်၏သီးသန့်နေရာသို့ ရွှေ့နေသည်"</string>
-    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"ရွေးထားသောဖိုင်များကို သင်၏သီးသန့်နေရာသို့ မိတ္တူကူးထားသည်"</string>
-    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"ရွေးထားသောဖိုင်များကို သင်၏သီးသန့်နေရာသို့ ရွှေ့ထားသည်"</string>
+    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
+    <skip />
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ဖိုင်များပြပါ"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ဖိုင်လွှဲပြောင်းခြင်း အကြောင်းကြားချက်"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"ဖိုင်များကို သီးသန့်နေရာသို့ မိတ္တူကူး (သို့) ရွှေ့ပါက လုပ်ဆောင်ချက်အတွက် သင့်အားအပ်ဒိတ်လုပ်ရန် အကြောင်းကြားချက်များ ပို့မည်"</string>
@@ -53,12 +61,8 @@
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"OK"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"နေရာလွတ် ပြုလုပ်ရန်"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"‘သီးသန့်နေရာ’ မှ ဖိုင်များကို မိတ္တူကူး၍ (သို့) ရွှေ့၍ မရပါ"</string>
-    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_title (1761733378089621286) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_title (8689393501629819076) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_message (6664772162662622245) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_message (8930132651559792918) -->
-    <skip />
+    <string name="filetransfer_notification_incomplete_copy_transfer_title" msgid="1761733378089621286">"ဖိုင်အချို့ကို မိတ္တူကူး၍မရလိုက်ပါ"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_title" msgid="8689393501629819076">"ဖိုင်အချို့ကို ရွှေ့၍မရလိုက်ပါ"</string>
+    <string name="filetransfer_notification_incomplete_copy_transfer_message" msgid="6664772162662622245">"မိတ္တူကူးနေစဉ် သင့်သီးသန့်နေရာကို ပိတ်ထားသည်"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_message" msgid="8930132651559792918">"ရွှေ့နေစဉ် သင့်သီးသန့်နေရာကို ပိတ်ထားသည်"</string>
 </resources>

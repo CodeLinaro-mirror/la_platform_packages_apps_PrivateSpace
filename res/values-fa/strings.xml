@@ -24,14 +24,22 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"انتقال"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"کپی"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"لغو"</string>
-    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"درحال کپی کردن <xliff:g id="FILES">%1$d</xliff:g> فایل"</string>
-    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"درحال انتقال <xliff:g id="FILES">%1$d</xliff:g> فایل"</string>
-    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"‫<xliff:g id="FILES">%1$d</xliff:g> فایل کپی شد"</string>
-    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"‫<xliff:g id="FILES">%1$d</xliff:g> فایل منتقل شد"</string>
-    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"فایل‌هایی که انتخاب کرده‌اید درحال کپی شدن در فضای خصوصی‌تان هستند"</string>
-    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"فایل‌هایی که انتخاب کرده‌اید درحال انتقال به فضای خصوصی‌تان هستند"</string>
-    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"فایل‌هایی که انتخاب کرده‌اید در فضای خصوصی‌تان کپی می‌شوند"</string>
-    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"فایل‌هایی که انتخاب کرده‌اید به فضای خصوصی‌تان منتقل شدند"</string>
+    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
+    <skip />
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"نشان دادن فایل‌ها"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"اعلان‌های انتقال فایل"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"وقتی فایل‌ها را به فضای خصوصی‌تان منتقل یا در آن کپی می‌کنید، می‌توانید اعلان‌هایی دریافت کنید که پیشرفت را به شما اطلاع می‌دهند"</string>

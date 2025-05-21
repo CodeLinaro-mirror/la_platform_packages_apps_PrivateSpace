@@ -24,14 +24,22 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"നീക്കുക"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"പകർത്തുക"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"റദ്ദാക്കുക"</string>
-    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"<xliff:g id="FILES">%1$d</xliff:g> ഫയൽ(കൾ) പകർത്തുന്നു"</string>
-    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"<xliff:g id="FILES">%1$d</xliff:g> ഫയൽ(കൾ) നീക്കുന്നു"</string>
-    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"<xliff:g id="FILES">%1$d</xliff:g> ഫയൽ(കൾ) പകർത്തി"</string>
-    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"<xliff:g id="FILES">%1$d</xliff:g> ഫയൽ(കൾ) നീക്കി"</string>
-    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"തിരഞ്ഞെടുത്ത ഫയലുകൾ നിങ്ങളുടെ സ്വകാര്യ സ്പേ‌സിലേക്ക് പകർത്തുകയാണ്"</string>
-    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"തിരഞ്ഞെടുത്ത ഫയലുകൾ നിങ്ങളുടെ സ്വകാര്യ സ്പേ‌സിലേക്ക് നീക്കുകയാണ്"</string>
-    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"തിരഞ്ഞെടുത്ത ഫയലുകൾ നിങ്ങളുടെ സ്വകാര്യ സ്പേ‌സിലേക്ക് പകർത്തി"</string>
-    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"തിരഞ്ഞെടുത്ത ഫയലുകൾ നിങ്ങളുടെ സ്വകാര്യ സ്പേ‌സിലേക്ക് നീക്കി"</string>
+    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
+    <skip />
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ഫയലുകൾ കാണിക്കുക"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ഫയൽ കൈമാറ്റം സംബന്ധിച്ച അറിയിപ്പുകൾ"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"ഈ ഫയലുകൾ നിങ്ങളുടെ സ്വകാര്യ സ്പേസിലേക്ക് പകർത്തുകയോ നീക്കുകയോ ചെയ്‌താൽ, പുരോഗതി അറിയിച്ചുകൊണ്ടുള്ള അറിയിപ്പുകൾ നിങ്ങൾക്ക് സ്വീകരിക്കാം"</string>
