@@ -24,22 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"نقل الملفات"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"نسخ"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"إلغاء"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{جارٍ نسخ ملف واحد}zero{جارٍ نسخ # ملف}two{جارٍ نسخ ملفَين}few{جارٍ نسخ # ملفات}many{جارٍ نسخ # ملفًا}other{جارٍ نسخ # ملف}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{جارٍ نقل ملف واحد}zero{جارٍ نقل # ملف}two{جارٍ نقل ملفَين}few{جارٍ نقل # ملفات}many{جارٍ نقل # ملفًا}other{جارٍ نقل # ملف}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{تم نسخ ملف واحد}zero{تم نسخ # ملف}two{تم نسخ ملفَين}few{تم نسخ # ملفات}many{تم نسخ # ملفًا}other{تم نسخ # ملف}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{تم نقل ملف واحد}zero{تم نقل # ملف}two{تم نقل ملفًين}few{تم نقل # ملفات}many{تم نقل # ملفًا}other{تم نقل # ملف}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{جارٍ نسخ الملف المحدَّد إلى مساحتك الخاصّة}zero{جارٍ نسخ الملفات المحدَّدة إلى مساحتك الخاصّة}two{جارٍ نسخ الملفَين المحدَّدَين إلى مساحتك الخاصّة}few{جارٍ نسخ الملفات المحدَّدة إلى مساحتك الخاصّة}many{جارٍ نسخ الملفات المحدَّدة إلى مساحتك الخاصّة}other{جارٍ نسخ الملفات المحدَّدة إلى مساحتك الخاصّة}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{جارٍ نقل الملف المحدَّد إلى مساحتك الخاصّة}zero{جارٍ نقل الملفات المحدَّدة إلى مساحتك الخاصّة}two{جارٍ نقل الملفَين المحدَّدَين إلى مساحتك الخاصّة}few{جارٍ نقل الملفات المحدَّدة إلى مساحتك الخاصّة}many{جارٍ نقل الملفات المحدَّدة إلى مساحتك الخاصّة}other{جارٍ نقل الملفات المحدَّدة إلى مساحتك الخاصّة}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{تم نسخ الملف المحدَّد إلى مساحتك الخاصّة}zero{تم نسخ الملفات المحدَّدة إلى مساحتك الخاصّة}two{تم نسخ الملفَين المحدَّدَين إلى مساحتك الخاصّة}few{تم نسخ الملفات المحدَّدة إلى مساحتك الخاصّة}many{تم نسخ الملفات المحدَّدة إلى مساحتك الخاصّة}other{تم نسخ الملفات المحدَّدة إلى مساحتك الخاصّة}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{تم نقل الملف المحدَّد إلى مساحتك الخاصّة}zero{تم نقل الملفات المحدَّدة إلى مساحتك الخاصّة}two{تم نقل الملفَين المحدَّدَين إلى مساحتك الخاصّة}few{تم نقل الملفات المحدَّدة إلى مساحتك الخاصّة}many{تم نقل الملفات المحدَّدة إلى مساحتك الخاصّة}other{تم نقل الملفات المحدَّدة إلى مساحتك الخاصّة}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"عرض الملفات"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"إشعارات نقل الملفات"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"عند نسخ الملفات أو نقلها إلى مساحتك الخاصّة، يمكنك تلقّي إشعارات لإطلاعك على مستوى التقدّم"</string>

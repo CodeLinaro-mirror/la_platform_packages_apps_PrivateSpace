@@ -24,22 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Köçürün"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Kopiyalayın"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Ləğv edin"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{# fayl kopiyalanır}other{# fayl kopiyalanır}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{# fayl köçürülür}other{# fayl köçürülür}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# fayl kopiyalandı}other{# fayl kopiyalandı}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# fayl köçürüldü}other{# fayl köçürüldü}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Seçilmiş faylınız şəxsi sahənizə kopiyalanır}other{Seçilmiş faylınız şəxsi sahənizə kopiyalanır}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Seçilmiş faylınız şəxsi sahənizə köçürülür}other{Seçilmiş faylınız şəxsi sahənizə köçürülür}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Seçilmiş faylınız şəxsi sahənizə kopiyalanıb}other{Seçilmiş faylınız şəxsi sahənizə kopiyalanıb}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Seçilmiş faylınız şəxsi sahənizə köçürülüb}other{Seçilmiş faylınız şəxsi sahənizə köçürülüb}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Faylları göstərin"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Fayl ötürmə bildirişləri"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Faylları şəxsi sahənizə kopiyaladıqda və ya köçürdükdə gedişat barədə məlumat almaq üçün bildirişlər qəbul edə bilərsiniz"</string>

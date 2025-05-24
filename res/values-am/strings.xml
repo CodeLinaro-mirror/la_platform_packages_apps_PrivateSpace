@@ -24,22 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"አንቀሳቅስ"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"ቅዳ"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"ይቅር"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{# ፋይል በመቅዳት ላይ}one{# ፋይል በመቅዳት ላይ}other{# ፋይሎችን በመቅዳት ላይ}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{# ፋይል በማንቀሳቀስ ላይ}one{# ፋይል በማንቀሳቀስ ላይ}other{# ፋይሎች በማንቀሳቀስ ላይ}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# ፋይል ተቀድቷል}one{# ፋይል ተቀድቷል}other{# ፋይሎች ተቀድተዋል}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# ፋይል ተንቀሳቅሷል}one{# ፋይል ተንቀሳቅሷል}other{# ፋይሎች ተንቀሳቅሰዋል}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{የተመረጠ ፋይልዎ ወደ የእርስዎ የግል ቦታ እየተቀዳ ነው}one{የተመረጠ ፋይልዎ ወደ የእርስዎ የግል ቦታ እየተቀዳ ነው}other{የተመረጡ ፋይሎችዎ ወደ የእርስዎ የግል ቦታ እየተቀዱ ነው}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{የተመረጠ ፋይልዎ ወደ የእርስዎ የግል ቦታ እየተንቀሳቀሰ ነው}one{የተመረጠ ፋይልዎ ወደ የእርስዎ የግል ቦታ እየተንቀሳቀሰ ነው}other{የተመረጡ ፋይሎችዎ ወደ የእርስዎ የግል ቦታ እየተንቀሳቀሱ ነው}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{የተመረጠ ፋይልዎ ወደ የእርስዎ የግል ቦታ ተቀድቷል}one{የተመረጠ ፋይልዎ ወደ የእርስዎ የግል ቦታ ተቀድቷል}other{የተመረጡ ፋይሎችዎ ወደ የእርስዎ የግል ቦታ ተቀድተዋል}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{የተመረጠ ፋይልዎ ወደ የእርስዎ የግል ቦታ ተንቀሳቅሷል}one{የተመረጠ ፋይልዎ ወደ የእርስዎ የግል ቦታ ተንቀሳቅሷል}other{የተመረጡ ፋይሎችዎ ወደ የእርስዎ የግል ቦታ ተንቀሳቅሰዋል}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ፋይሎችን አሳይ"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"የፋይል ማስተላለፍ ማሳወቂያዎች"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"ወደ የግል ቦታዎ ፋይሎችን ሲቀዱ ወይም ሲያንቀሳቅሱ በሂደቱ ላይ ለእርስዎ ዝማኔ ለመስጠት ማሳወቂያዎች ይደርሱዎታል"</string>

@@ -24,22 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Premesti"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Kopiraj"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Otkaži"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Kopira se # fajl}one{Kopira se # fajl}few{Kopiraju se # fajla}other{Kopira se # fajlova}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Premešta se # fajl}one{Premešta se # fajl}few{Premeštaju se # fajla}other{Premešta se # fajlova}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# fajl je kopiran}one{# fajl je kopiran}few{# fajla su kopirana}other{# fajlova je kopirano}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# fajl je premešten}one{# fajl je premešten}few{# fajla su premeštena}other{# fajlova je premešteno}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Odabrani fajl se kopira u privatan prostor}one{Odabrani fajlovi se kopiraju u privatan prostor}few{Odabrani fajlovi se kopiraju u privatan prostor}other{Odabrani fajlovi se kopiraju u privatan prostor}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Odabrani fajl se premešta u privatan prostor}one{Odabrani fajlovi se premeštaju u privatan prostor}few{Odabrani fajlovi se premeštaju u privatan prostor}other{Odabrani fajlovi se premeštaju u privatan prostor}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Odabrani fajl je kopiran u privatan prostor}one{Odabrani fajlovi su kopirani u privatan prostor}few{Odabrani fajlovi su kopirani u privatan prostor}other{Odabrani fajlovi su kopirani u privatan prostor}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Odabrani fajl je premešten u privatan prostor}one{Odabrani fajlovi su premešteni u privatan prostor}few{Odabrani fajlovi su premešteni u privatan prostor}other{Odabrani fajlovi su premešteni u privatan prostor}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Prikaži fajlove"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Obaveštenja o prenosu fajlova"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Kada kopirate ili premeštate fajlove u privatan prostor, možete da dobijate obaveštenja o napretku"</string>

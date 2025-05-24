@@ -24,22 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Verplaatsen"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Kopiëren"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Annuleren"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{# bestand kopiëren}other{# bestanden kopiëren}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{# bestand verplaatst}other{# bestanden verplaatsen}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# bestand gekopieerd}other{# bestanden gekopieerd}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# bestand verplaatst}other{# bestanden verplaatst}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Het gekozen bestand wordt gekopieerd naar je privégedeelte}other{De gekozen bestanden worden gekopieerd naar je privégedeelte}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Het gekozen bestand wordt verplaatst naar je privégedeelte}other{De gekozen bestanden worden verplaatst naar je privégedeelte}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Het gekozen bestand is gekopieerd naar je privégedeelte}other{De gekozen bestanden zijn gekopieerd naar je privégedeelte}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Het gekozen bestand is verplaatst naar je privégedeelte}other{De gekozen bestanden zijn verplaatst naar je privégedeelte}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Bestanden tonen"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Meldingen over bestandsoverdracht"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Als je bestanden naar je privégedeelte kopieert of verplaatst, kun je meldingen krijgen over de voortgang"</string>

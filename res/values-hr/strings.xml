@@ -24,22 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Premjesti"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Kopiraj"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Odustani"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Kopira se # datoteka}one{Kopira se # datoteka}few{Kopiraju se # datoteke}other{Kopira se # datoteka}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Premješta se # datoteka}one{Premješta se # datoteka}few{Premještaju se # datoteke}other{Premješta se # datoteka}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{Broj kopiranih datoteka: #}one{Broj kopiranih datoteka: #}few{Broj kopiranih datoteka: #}other{Broj kopiranih datoteka: #}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{Premještena je # datoteka}one{Premještena je # datoteka}few{Premještene su # datoteke}other{Premješteno je # datoteka}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Odabrana datoteka kopira se u vaš privatni prostor}one{Odabrana datoteka kopira se u vaš privatni prostor}few{Odabrane datoteke kopiraju se u vaš privatni prostor}other{Odabranih datoteka kopira se u vaš privatni prostor}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Odabrana datoteka premješta se u vaš privatni prostor}one{Odabrana datoteka premješta se u vaš privatni prostor}few{Odabrane datoteke premještaju se u vaš privatni prostor}other{Odabrane datoteke premještaju se u vaš privatni prostor}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Odabrana datoteka kopirana je u vaš privatni prostor}one{Odabrana datoteka kopirana je u vaš privatni prostor}few{Odabrane datoteke kopirane su u vaš privatni prostor}other{Odabranih datoteka kopirano je u vaš privatni prostor}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Odabrana datoteka premještena je u vaš privatni prostor}one{Odabrana datoteka premještena je u vaš privatni prostor}few{Odabrane datoteke premještene su u vaš privatni prostor}other{Odabranih datoteka premješteno je u vaš privatni prostor}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Prikaži datoteke"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Obavijesti o prijenosu datoteka"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Kad kopirate ili premjestite datoteke u privatni prostor, možete primati obavijesti o napretku"</string>

@@ -24,22 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Жылжыту"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Көшіру"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Бас тарту"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{# файл көшіріліп жатыр}other{# файл көшіріліп жатыр}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{# файл тасымалданып жатыр}other{# файл тасымалданып жатыр}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# файл көшірілді}other{# файл көшірілді}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# файл тасымалданды}other{# файл тасымалданды}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Таңдалған файл құпия кеңістігіңізге көшіріліп жатыр.}other{Таңдалған файлдар құпия кеңістігіңізге көшіріліп жатыр.}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Таңдалған файл құпия кеңістігіңізге тасымалданып жатыр.}other{Таңдалған файлдар құпия кеңістігіңізге тасымалданып жатыр.}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Таңдалған файл құпия кеңістігіңізге көшірілді.}other{Таңдалған файлдар құпия кеңістігіңізге көшірілді.}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Таңдалған файл құпия кеңістігіңізге тасымалданды.}other{Таңдалған файлдар құпия кеңістігіңізге тасымалданды.}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Файлдарды көрсету"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Файлды тасымалдау туралы хабарландырулар"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Файлдарды құпия кеңістікке көшірген немесе жылжытқан кезде, орындалу барысын жаңарту туралы хабарландырулар шығуы мүмкін."</string>

@@ -24,22 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Flyt"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Kopiér"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Annuller"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Kopierer # fil}one{Kopierer # fil}other{Kopierer # filer}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Flytter # fil}one{Flytter # fil}other{Flytter # filer}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# fil blev kopieret}one{# fil blev kopieret}other{# filer blev kopieret}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# fil blev flyttet}one{# fil blev flyttet}other{# filer blev flyttet}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Din valgte fil kopieres til dit private område}one{Din valgte fil kopieres til dit private område}other{Dine valgte filer kopieres til dit private område}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Din valgte fil flyttes til dit private område}one{Din valgte fil flyttes til dit private område}other{Dine valgte filer flyttes til dit private område}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Din valgte fil blev kopieret til dit private område}one{Din valgte fil blev kopieret til dit private område}other{Dine valgte filer blev kopieret til dit private område}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Din valgte fil blev flyttet til dit private område}one{Din valgte fil blev flyttet til dit private område}other{Dine valgte filer blev flyttet til dit private område}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Vis filer"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Notifikationer om filoverførsel"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Når du kopierer filer eller flytter dem til dit private område, kan du få notifikationer med statusopdateringer"</string>

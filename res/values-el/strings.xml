@@ -24,22 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Μετακίνηση"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Αντιγραφή"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Ακύρωση"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Γίνεται αντιγραφή # αρχείου}other{Γίνεται αντιγραφή # αρχείων}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Γίνεται μεταφορά # αρχείου}other{Γίνεται μεταφορά # αρχείων}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{Αντιγράφηκε # αρχείο}other{Αντιγράφηκαν # αρχεία}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{Μεταφέρθηκε # αρχείο}other{Μεταφέρθηκαν # αρχεία}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Γίνεται αντιγραφή του επιλεγμένου αρχείου στον ιδιωτικό χώρο}other{Γίνεται αντιγραφή των επιλεγμένων αρχείων στον ιδιωτικό χώρο}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Γίνεται μεταφορά του επιλεγμένου αρχείου στον ιδιωτικό χώρο}other{Γίνεται μεταφορά των επιλεγμένων αρχείων στον ιδιωτικό χώρο}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Το επιλεγμένο αρχείο αντιγράφηκε στον ιδιωτικό χώρο}other{Τα επιλεγμένα αρχεία αντιγράφηκαν στον ιδιωτικό χώρο}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Το επιλεγμένο αρχείο μεταφέρθηκε στον ιδιωτικό χώρο}other{Τα επιλεγμένα αρχεία μεταφέρθηκαν στον ιδιωτικό χώρο}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Εμφάνιση αρχείων"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Ειδοποιήσεις μεταφοράς αρχείων"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Όταν αντιγράφετε ή μετακινείτε αρχεία στον ιδιωτικό χώρο, μπορείτε να λαμβάνετε ειδοποιήσεις για την πρόοδο"</string>

@@ -24,22 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Presunúť"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Skopírovať"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Zrušiť"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Kopíruje sa # súbor}few{Kopírujú sa # súbory}many{Copying # files}other{Kopíruje sa # súborov}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Presúva sa # súbor}few{Presúvajú sa # súbory}many{Moving # files}other{Presúva sa # súborov}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{Bol skopírovaný # súbor}few{Boli skopírované # súbory}many{# files copied}other{Bolo skopírovaných # súborov}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{Bol presunutý # súbor}few{Boli presunuté # súbory}many{# files moved}other{Bolo presunutých # súborov}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Vybraný súbor sa kopíruje do vášho súkromného priestoru}few{Vybrané súbory sa kopírujú do vášho súkromného priestoru}many{Vybrané súbory sa kopírujú do vášho súkromného priestoru}other{Vybrané súbory sa kopírujú do vášho súkromného priestoru}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Vybraný súbor sa presúva do vášho súkromného priestoru}few{Vybrané súbory sa presúvajú do vášho súkromného priestoru}many{Vybrané súbory sa presúvajú do vášho súkromného priestoru}other{Vybrané súbory sa presúvajú do vášho súkromného priestoru}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Vybraný súbor bol skopírovaný do vášho súkromného priestoru}few{Vybrané súbory boli skopírované do vášho súkromného priestoru}many{Vybrané súbory boli skopírované do vášho súkromného priestoru}other{Vybrané súbory boli skopírované do vášho súkromného priestoru}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Vybraný súbor bol presunutý do vášho súkromného priestoru}few{Vybrané súbory boli presunuté do vášho súkromného priestoru}many{Vybrané súbory boli presunuté do vášho súkromného priestoru}other{Vybrané súbory boli presunuté do vášho súkromného priestoru}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Zobraziť súbory"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Upozornenia na prenos súborov"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Keď kopírujete alebo presúvate súbory do svojho súkromného priestoru, môžete dostávať upozornenia s informáciami o priebehu"</string>

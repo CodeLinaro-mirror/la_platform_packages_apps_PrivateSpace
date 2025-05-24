@@ -24,22 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"이동"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"복사"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"취소"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{파일 #개 복사 중…}other{파일 #개 복사 중}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{파일 #개 이동 중}other{파일 #개 이동 중}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{파일 #개 복사됨}other{파일 #개 복사됨}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{파일 #개 이동됨}other{파일 #개 이동됨}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{선택한 파일을 비공개 스페이스로 복사하는 중입니다.}other{선택한 파일을 비공개 스페이스로 복사하는 중입니다.}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{선택한 파일을 비공개 스페이스로 이동 중입니다.}other{선택한 파일을 비공개 스페이스로 이동 중입니다.}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{선택한 파일이 비공개 스페이스로 복사되었습니다.}other{선택한 파일이 비공개 스페이스로 복사되었습니다.}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{선택한 파일이 비공개 스페이스로 이동되었습니다.}other{선택한 파일이 비공개 스페이스로 이동되었습니다.}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"파일 표시"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"파일 전송 알림"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"파일을 비공개 스페이스로 복사하거나 이동할 때 알림을 받아 진행 상황을 확인할 수 있습니다."</string>

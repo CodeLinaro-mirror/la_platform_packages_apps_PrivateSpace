@@ -24,22 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Déplacer"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Copier"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Annuler"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Copie de # fichier en cours…}one{Copie de # fichier en cours…}many{Copie de # de fichiers en cours…}other{Copie de # fichiers en cours…}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Déplacement de # fichier en cours…}one{Déplacement de # fichier en cours…}many{Déplacement de # de fichiers en cours…}other{Déplacement de # fichiers en cours…}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# fichier copié}one{# fichier copié}many{# de fichiers copiés}other{# fichiers copiés}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# fichier déplacé}one{# fichier déplacé}many{# de fichiers déplacés}other{# fichiers déplacés}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Votre fichier choisi est copié dans votre espace privé}one{Votre fichier choisi est copié dans votre espace privé}many{Vos fichiers choisis sont copiés dans votre espace privé}other{Vos fichiers choisis sont copiés dans votre espace privé}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Votre fichier choisi est déplacé vers votre espace privé}one{Votre fichier choisi est déplacé vers votre espace privé}many{Vos fichiers choisis sont déplacés vers votre espace privé}other{Vos fichiers choisis sont déplacés vers votre espace privé}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Votre fichier choisi a été copié dans votre espace privé}one{Votre fichier choisi a été copié dans votre espace privé}many{Vos fichiers choisis ont été copiés dans votre espace privé}other{Vos fichiers choisis ont été copiés dans votre espace privé}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Votre fichier choisi a été déplacé vers votre espace privé}one{Votre fichier choisi a été déplacé vers votre espace privé}many{Vos fichiers choisis ont été déplacés vers votre espace privé}other{Vos fichiers choisis ont été déplacés vers votre espace privé}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Afficher les fichiers"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Notifications de transfert de fichiers"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Lorsque vous copiez ou déplacez des fichiers vers votre espace privé, vous pouvez recevoir des notifications vous informant de la progression de l\'opération"</string>

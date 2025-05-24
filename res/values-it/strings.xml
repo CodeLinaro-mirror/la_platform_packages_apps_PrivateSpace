@@ -24,22 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Sposta"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Copia"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Annulla"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Copia di # file in corso…}many{Copia di # di file in corso…}other{Copia di # file in corso…}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Spostamento di # file in corso…}many{Spostamento di # di file in corso…}other{Spostamento di # file in corso…}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# file copiato}many{# di file copiati}other{# file copiati}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# file spostato}many{# di file spostati}other{# file spostati}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{È in corso la copia del file che hai scelto nel tuo spazio privato}many{È in corso la copia dei file che hai scelto nel tuo spazio privato}other{È in corso la copia dei file che hai scelto nel tuo spazio privato}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{È in corso lo spostamento del file che hai scelto nel tuo spazio privato}many{È in corso lo spostamento dei file che hai scelto nel tuo spazio privato}other{È in corso lo spostamento dei file che hai scelto nel tuo spazio privato}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Il file che hai scelto è stato copiato nel tuo spazio privato}many{I file che hai scelto sono stati copiati nel tuo spazio privato}other{I file che hai scelto sono stati copiati nel tuo spazio privato}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Il file che hai scelto è stato spostato nel tuo spazio privato}many{I file che hai scelto sono stati spostati nel tuo spazio privato}other{I file che hai scelto sono stati spostati nel tuo spazio privato}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Mostra file"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Notifiche di trasferimento file"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Quando copi o sposti file nel tuo spazio privato, puoi ricevere notifiche sull\'avanzamento"</string>

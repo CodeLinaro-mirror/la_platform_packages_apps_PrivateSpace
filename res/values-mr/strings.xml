@@ -24,22 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"हलवा"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"कॉपी करा"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"रद्द करा"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{# फाइल कॉपी करत आहे}other{# फाइल कॉपी करत आहे}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{# फाइल हलवत आहे}other{# फाइल हलवत आहे}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# फाइल कॉपी केली आहे}other{# फाइल कॉपी केल्या आहेत}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# फाइल हलवली आहे}other{# फाइल हलवल्या आहेत}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{तुमची निवडलेली फाइल तुमच्या खाजगी स्पेसमध्ये कॉपी केली जात आहे}other{तुमच्या निवडलेल्या फाइल तुमच्या खाजगी स्पेसमध्ये कॉपी केल्या जात आहेत}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{तुमची निवडलेली फाइल तुमच्या खाजगी स्पेसमध्ये हलवली जात आहे}other{तुमच्या निवडलेल्या फाइल तुमच्या खाजगी स्पेसमध्ये हलवल्या जात आहेत}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{तुमची निवडलेली फाइल तुमच्या खाजगी स्पेसमध्ये कॉपी केली आहे}other{तुमच्या निवडलेल्या फाइल तुमच्या खाजगी स्पेसमध्ये कॉपी केल्या आहेत}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{तुमची निवडलेली फाइल तुमच्या खाजगी स्पेसमध्ये हलवली आहे}other{तुमच्या निवडलेल्या फाइल तुमच्या खाजगी स्पेसमध्ये हलवल्या आहेत}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"फाइल दाखवा"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"फाइल ट्रान्सफरसंबंधित नोटिफिकेशन"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"तुम्ही तुमच्या खाजगी स्पेसमध्ये फाइल कॉपी केल्यास किंवा हलवल्यास, प्रगतीबाबत अपडेट मिळवण्यासाठी तुम्ही नोटिफिकेशन मिळवू शकता"</string>

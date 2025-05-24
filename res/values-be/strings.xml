@@ -24,22 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Перамясціць"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Капіраваць"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Скасаваць"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Капіруецца # файл}one{Капіруецца # файл}few{Капіруюцца # файлы}many{Капіруюцца # файлаў}other{Капіруюцца # файла}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Перамяшчаецца # файл}one{Перамяшчаецца # файл}few{Перамяшчаюцца # файлы}many{Перамяшчаюцца # файлаў}other{Перамяшчаюцца # файла}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{Скапіраваны # файл}one{Скапіраваны # файл}few{Скапіраваны # файлы}many{Скапіраваны # файлаў}other{Скапіраваны # файла}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{Перамешчаны # файл}one{Перамешчаны # файл}few{Перамешчаны # файлы}many{Перамешчаны # файлаў}other{Перамешчаны # файла}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Выбраны файл капіруецца ў прыватную прастору}one{Выбраныя файлы капіруюцца ў прыватную прастору}few{Выбраныя файлы капіруюцца ў прыватную прастору}many{Выбраныя файлы капіруюцца ў прыватную прастору}other{Выбраныя файлы капіруюцца ў прыватную прастору}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Выбраны файл перамяшчаецца ў прыватную прастору}one{Выбраныя файлы перамяшчаюцца ў прыватную прастору}few{Выбраныя файлы перамяшчаюцца ў прыватную прастору}many{Выбраныя файлы перамяшчаюцца ў прыватную прастору}other{Выбраныя файлы перамяшчаюцца ў прыватную прастору}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Выбраны файл быў скапіраваны ў прыватную прастору}one{Выбраныя файлы былі скапіраваны ў прыватную прастору}few{Выбраныя файлы былі скапіраваны ў прыватную прастору}many{Выбраныя файлы былі скапіраваны ў прыватную прастору}other{Выбраныя файлы былі скапіраваны ў прыватную прастору}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Выбраны файл быў перамешчаны ў прыватную прастору}one{Выбраныя файлы былі перамешчаны ў прыватную прастору}few{Выбраныя файлы былі перамешчаны ў прыватную прастору}many{Выбраныя файлы былі перамешчаны ў прыватную прастору}other{Выбраныя файлы былі перамешчаны ў прыватную прастору}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Паказаць файлы"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Апавяшчэнні аб пераносе файлаў"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Калі вы капіруеце ці перамяшчаеце файлы ў прыватную прастору, то можаце атрымліваць апавяшчэнні аб ходзе выканання"</string>

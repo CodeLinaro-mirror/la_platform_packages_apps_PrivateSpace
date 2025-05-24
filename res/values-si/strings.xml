@@ -24,22 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"ගෙන යන්න"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"පිටපත් කරන්න"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"අවලංගු කරන්න"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{# ගොනුවක් පිටපත් කරමින්}one{ගොනු #ක් පිටපත් කරමින්}other{ගොනු #ක් පිටපත් කරමින්}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{# ගොනුවක් ගෙන යමින්}one{ගොනු #ක් ගෙන යමින්}other{ගොනු #ක් ගෙන යමින්}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# ගොනුවක් පිටපත් කර ඇත}one{ගොනු #ක් පිටපත් කර ඇත}other{ගොනු #ක් පිටපත් කර ඇත}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# ගොනුවක් ගෙන යන ලදි}one{ගොනු #ක් ගෙන යන ලදි}other{ගොනු #ක් ගෙන යන ලදි}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{ඔබ තෝරාගත් ගොනුව ඔබේ රහසිගත අවකාශයට පිටපත් කරමින් පවතී}one{ඔබ තෝරාගත් ගොනු ඔබේ රහසිගත අවකාශයට පිටපත් කරමින් පවතී}other{ඔබ තෝරාගත් ගොනු ඔබේ රහසිගත අවකාශයට පිටපත් කරමින් පවතී}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{ඔබ තෝරාගත් ගොනුව ඔබේ රහසිගත අවකාශයට ගෙන යමින් පවතී}one{ඔබ තෝරාගත් ගොනු ඔබේ රහසිගත අවකාශයට ගෙන යමින් පවතී}other{ඔබ තෝරාගත් ගොනු ඔබේ රහසිගත අවකාශයට ගෙන යමින් පවතී}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{ඔබ තෝරාගත් ගොනුව ඔබේ රහසිගත අවකාශයට පිටපත් කරන ලදි}one{ඔබ තෝරාගත් ගොනු ඔබේ රහසිගත අවකාශයට පිටපත් කරන ලදි}other{ඔබ තෝරාගත් ගොනු ඔබේ රහසිගත අවකාශයට පිටපත් කරන ලදි}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{ඔබ තෝරාගත් ගොනුව ඔබේ රහසිගත අවකාශයට ගෙන යන ලදි}one{ඔබ තෝරාගත් ගොනු ඔබේ රහසිගත අවකාශයට ගෙන යන ලදි}other{ඔබ තෝරාගත් ගොනු ඔබේ රහසිගත අවකාශයට ගෙන යන ලදි}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ගොනු පෙන්වන්න"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ගොනු මාරු කිරීමේ දැනුම්දීම්"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"ඔබ ඔබේ රහසිගත අවකාශයට ගොනු පිටපත් කරන විට හෝ ගෙන යන විට, ප්‍රගතිය පිළිබඳව ඔබව යාවත්කාලීන කිරීමට ඔබට දැනුම්දීම් ලැබිය හැක"</string>

@@ -24,22 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"ຍ້າຍ"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"ສຳເນົາ"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"ຍົກເລີກ"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{ກຳລັງສຳເນົາ # ໄຟລ໌}other{ກຳລັງສຳເນົາ # ໄຟລ໌}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{ກຳລັງຍ້າຍ # ໄຟລ໌}other{ກຳລັງຍ້າຍ # ໄຟລ໌}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{ສຳເນົາ # ໄຟລ໌ແລ້ວ}other{ສຳເນົາ # ໄຟລ໌ແລ້ວ}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{ຍ້າຍແລ້ວ # ໄຟລ໌}other{ຍ້າຍແລ້ວ # ໄຟລ໌}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{ກຳລັງສຳເນົາໄຟລ໌ທີ່ທ່ານເລືອກໄປໃສ່ພື້ນທີ່ສ່ວນບຸກຄົນຂອງທ່ານ}other{ກຳລັງສຳເນົາໄຟລ໌ທີ່ທ່ານເລືອກໄປໃສ່ພື້ນທີ່ສ່ວນບຸກຄົນຂອງທ່ານ}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{ກຳລັງຍ້າຍໄຟລ໌ທີ່ທ່ານເລືອກໄປໃສ່ພື້ນທີ່ສ່ວນບຸກຄົນຂອງທ່ານ}other{ກຳລັງຍ້າຍໄຟລ໌ທີ່ທ່ານເລືອກໄປໃສ່ພື້ນທີ່ສ່ວນບຸກຄົນຂອງທ່ານ}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{ສຳເນົາໄຟລ໌ທີ່ທ່ານເລືອກໄປໃສ່ພື້ນທີ່ສ່ວນບຸກຄົນຂອງທ່ານແລ້ວ}other{ສຳເນົາໄຟລ໌ທີ່ທ່ານເລືອກໄປໃສ່ພື້ນທີ່ສ່ວນບຸກຄົນຂອງທ່ານແລ້ວ}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{ຍ້າຍໄຟລ໌ທີ່ທ່ານເລືອກໄປໃສ່ພື້ນທີ່ສ່ວນບຸກຄົນຂອງທ່ານແລ້ວ}other{ຍ້າຍໄຟລ໌ທີ່ທ່ານເລືອກໄປໃສ່ພື້ນທີ່ສ່ວນບຸກຄົນຂອງທ່ານແລ້ວ}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ສະແດງໄຟລ໌"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ການແຈ້ງເຕືອນການໂອນໄຟລ໌"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"ເມື່ອທ່ານສຳເນົາ ຫຼື ຍ້າຍໄຟລ໌ໄປໃສ່ພື້ນທີ່ສ່ວນບຸກຄົນຂອງທ່ານ, ທ່ານສາມາດໄດ້ຮັບການແຈ້ງເຕືອນເພື່ອອັບເດດໃຫ້ທ່ານຮູ້ເຖິງຄວາມຄືບໜ້າ"</string>
