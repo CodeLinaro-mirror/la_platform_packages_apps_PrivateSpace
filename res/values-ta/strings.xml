@@ -39,8 +39,6 @@
     <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"சில ஃபைல்களை நகர்த்த முடியவில்லை"</string>
     <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"உங்கள் ஃபைல்களை மீண்டும் நகலெடுத்துப் பாருங்கள்"</string>
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"உங்கள் ஃபைல்களை மீண்டும் நகர்த்திப் பாருங்கள்"</string>
-    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"நகலெடுக்கும்போது ரகசிய இடம் மூடியிருந்தது"</string>
-    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"நகர்த்தும்போது ரகசிய இடம் மூடியிருந்தது"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"இன்னமும் ஃபைல்களைப் நகலெடுக்கிறது"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"இன்னமும் ஃபைல்களை நகர்த்துகிறது"</string>
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"இது முடிந்ததும் அதிகமான ஃபைல்களை நகலெடுக்கலாம்/நகர்த்தலாம்"</string>
@@ -55,4 +53,12 @@
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"சரி"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"இடத்தைக் காலியாக்குங்கள்"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"ரகசிய இடத்தில் இருந்து ஃபைல்களை நகலெடுக்கவோ நகர்த்தவோ முடியாது"</string>
+    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_title (1761733378089621286) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_title (8689393501629819076) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_message (6664772162662622245) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_message (8930132651559792918) -->
+    <skip />
 </resources>

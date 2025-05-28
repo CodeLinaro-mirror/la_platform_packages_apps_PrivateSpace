@@ -39,8 +39,6 @@
     <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"មិនអាចផ្លាស់ទីឯកសារមួយចំនួនបានទេ"</string>
     <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"អ្នកអាចព្យាយាមចម្លងឯកសាររបស់អ្នកម្ដងទៀត"</string>
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"អ្នកអាចព្យាយាមផ្លាស់ទីឯកសាររបស់អ្នកម្ដងទៀត"</string>
-    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"លំហឯកជនរបស់អ្នកត្រូវបានបិទ ពេលចម្លង"</string>
-    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"លំហឯកជនរបស់អ្នកត្រូវបានបិទ ពេលផ្លាស់ទី"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"កំពុងចម្លងឯកសារនៅឡើយ"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"កំពុងផ្លាស់ទីឯកសារនៅឡើយ"</string>
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"អ្នកអាចចម្លង ឬផ្លាស់ទីឯកសារច្រើនទៀត ពេលដំណើរការនេះចប់"</string>
@@ -55,4 +53,8 @@
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"យល់ព្រម"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"សម្អាតឱ្យសល់​ទំហំផ្ទុក​ទំនេរ"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"មិនអាចចម្លង ឬផ្លាស់ទីឯកសារពីលំហឯកជនបានទេ"</string>
+    <string name="filetransfer_notification_incomplete_copy_transfer_title" msgid="1761733378089621286">"មិនអាចចម្លងឯកសារមួយចំនួនបានទេ"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_title" msgid="8689393501629819076">"មិនអាចផ្លាស់ទីឯកសារមួយចំនួនបានទេ"</string>
+    <string name="filetransfer_notification_incomplete_copy_transfer_message" msgid="6664772162662622245">"លំហឯកជនរបស់អ្នកត្រូវបានបិទ ពេលចម្លង"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_message" msgid="8930132651559792918">"លំហឯកជនរបស់អ្នកត្រូវបានបិទ ពេលផ្លាស់ទី"</string>
 </resources>

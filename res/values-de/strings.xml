@@ -39,8 +39,6 @@
     <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"Einige Dateien können nicht verschoben werden"</string>
     <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"Du kannst noch einmal versuchen, deine Dateien zu kopieren"</string>
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"Du kannst noch einmal versuchen, deine Dateien zu verschieben"</string>
-    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"Dein vertrauliches Profil wurde während des Kopierens geschlossen"</string>
-    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"Dein vertrauliches Profil wurde während des Verschiebens geschlossen"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"Dateien werden noch kopiert"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"Dateien werden noch verschoben"</string>
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Sobald dies abgeschlossen ist, kannst du weitere Dateien kopieren oder verschieben"</string>
@@ -55,4 +53,12 @@
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"Ok"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"Speicherplatz freigeben"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"Es ist nicht möglich, Dateien aus einem vertraulichen Profil zu kopieren oder zu verschieben"</string>
+    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_title (1761733378089621286) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_title (8689393501629819076) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_message (6664772162662622245) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_message (8930132651559792918) -->
+    <skip />
 </resources>
