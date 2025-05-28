@@ -31,20 +31,6 @@ import androidx.activity.result.ActivityResultLauncher
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
 import androidx.annotation.VisibleForTesting
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Button
-import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
-import androidx.compose.runtime.Composable
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.unit.dp
-import androidx.compose.ui.window.DialogProperties
-import com.android.privatespace.filetransfer.FileTransferService.Companion.keepOriginal
 import java.util.function.Supplier
 
 /**
@@ -88,7 +74,15 @@ class PrivateSpaceActivity : ComponentActivity() {
                 }
             }
 
-        setContent { PrivateSpaceAppTheme { PrivateSpaceActivityScreen(viewModel = viewModel) } }
+        setContent {
+            PrivateSpaceAppTheme {
+                PrivateSpaceActivityScreen(
+                    viewModel = viewModel,
+                    context = applicationContext,
+                    onFinished = this::finish,
+                )
+            }
+        }
         handleIntent(intent)
     }
 
@@ -210,98 +204,6 @@ class PrivateSpaceActivity : ComponentActivity() {
         applicationContext.contentResolver.takePersistableUriPermission(
             uri,
             Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION,
-        )
-    }
-
-    @Composable
-    fun PrivateSpaceActivityScreen(viewModel: PrivateSpaceViewModel) {
-        when (viewModel.uiState) {
-            PrivateSpaceUiState.STARTED -> {
-                // Show nothing, wait for the results of the document picker.
-            }
-            PrivateSpaceUiState.SHOW_MOVE_FILES_DIALOG -> {
-                ThreeButtonAlertDialog(
-                    onDismissRequest = viewModel::finishFlow,
-                    title = stringResource(R.string.move_files_dialog_title),
-                    message = stringResource(R.string.move_files_dialog_summary),
-                    primaryButton = {
-                        Button(onClick = { viewModel.moveFiles(applicationContext) }) {
-                            Text(stringResource(R.string.move_files_dialog_button_label_move))
-                        }
-                    },
-                    secondaryButton = {
-                        OutlinedButton(onClick = { viewModel.copyFiles(applicationContext) }) {
-                            Text(stringResource(R.string.move_files_dialog_button_label_copy))
-                        }
-                    },
-                    dismissButton = {
-                        TextButton(onClick = viewModel::finishFlow) {
-                            Text(stringResource(R.string.move_files_dialog_button_label_cancel))
-                        }
-                    },
-                )
-            }
-            PrivateSpaceUiState.SHOW_NOT_ENOUGH_SPACE_DIALOG -> {
-                buildErrorDialog(
-                    viewModel,
-                    stringResource(R.string.filetransfer_notification_transfer_error_title),
-                    stringResource(
-                        R.string.filetransfer_notification_insufficient_storage_error_message
-                    ),
-                )
-            }
-            PrivateSpaceUiState.SHOW_ABOVE_FILE_SIZE_LIMITS_DIALOG -> {
-                buildErrorDialog(
-                    viewModel,
-                    stringResource(R.string.filetransfer_large_files_size_error_title),
-                    stringResource(R.string.filetransfer_large_files_size_error_message),
-                )
-            }
-            PrivateSpaceUiState.SHOW_TOO_MANY_FILES_SELECTED_DIALOG -> {
-                buildErrorDialog(
-                    viewModel,
-                    stringResource(R.string.filetransfer_too_many_files_error_title),
-                    stringResource(R.string.filetransfer_too_many_files_error_message),
-                )
-            }
-            PrivateSpaceUiState.SHOW_TRANSFER_IN_PROGRESS_DIALOG -> {
-                buildErrorDialog(
-                    viewModel,
-                    stringResource(
-                        if (keepOriginal) R.string.filetransfer_dialog_still_copying_error_title
-                        else R.string.filetransfer_dialog_still_moving_error_title
-                    ),
-                    stringResource(R.string.filetransfer_dialog_still_transferring_error_message),
-                )
-            }
-            PrivateSpaceUiState.FINISHED -> {
-                finish()
-            }
-        }
-    }
-
-    @Composable
-    private fun buildErrorDialog(viewModel: PrivateSpaceViewModel, title: String, message: String) {
-        AlertDialog(
-            onDismissRequest = { viewModel.finishFlow() },
-            title = {
-                Text(text = title, modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center)
-            },
-            text = {
-                Text(
-                    text = message,
-                    modifier = Modifier.fillMaxWidth(),
-                    textAlign = TextAlign.Center,
-                )
-            },
-            confirmButton = {},
-            dismissButton = {
-                Button(onClick = { viewModel.finishFlow() }) {
-                    Text(stringResource(R.string.filetransfer_error_dialog_button))
-                }
-            },
-            properties = DialogProperties(usePlatformDefaultWidth = false),
-            modifier = Modifier.padding(horizontal = 24.dp),
         )
     }
 
