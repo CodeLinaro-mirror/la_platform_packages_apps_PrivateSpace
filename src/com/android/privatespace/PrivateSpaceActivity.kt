@@ -181,7 +181,6 @@ class PrivateSpaceActivity : ComponentActivity() {
                 showCannotTransferFromSameUserToast()
                 return arrayListOf()
             }
-            persistUriPermissions(it)
             return arrayListOf(it)
         }
         data.clipData?.let { clipData ->
@@ -192,19 +191,11 @@ class PrivateSpaceActivity : ComponentActivity() {
                     showCannotTransferFromSameUserToast()
                     return arrayListOf()
                 }
-                persistUriPermissions(uri)
                 uriList.add(uri)
             }
             return uriList
         }
         return arrayListOf()
-    }
-
-    private fun persistUriPermissions(uri: Uri) {
-        applicationContext.contentResolver.takePersistableUriPermission(
-            uri,
-            Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION,
-        )
     }
 
     private fun isUriFromSameUser(uri: Uri): Boolean {

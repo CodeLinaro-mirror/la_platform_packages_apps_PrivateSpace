@@ -19,6 +19,7 @@ android_test {
         "androidx.test.ext.truth",
         "androidx.test.rules",
         "androidx.test.runner",
+        "Harrier",
         "flag-junit",
         "kotlinx_coroutines_test",
         "mockito-target-minus-junit4",

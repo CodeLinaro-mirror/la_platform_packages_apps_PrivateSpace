@@ -16,6 +16,7 @@
 
 package com.android.privatespace
 
+import android.content.ContentResolver
 import android.content.Context
 import android.content.Intent
 import android.multiuser.Flags
@@ -42,6 +43,7 @@ import org.mockito.kotlin.verify
 class PrivateSpaceViewModelTest {
     private lateinit var privateSpaceViewModel: PrivateSpaceViewModel
     @Mock private lateinit var mockContext: Context
+    @Mock private lateinit var mockContentResolver: ContentResolver
     @Mock private lateinit var storageHelper: StorageHelper
 
     private var closeable: AutoCloseable? = null
@@ -51,6 +53,7 @@ class PrivateSpaceViewModelTest {
         closeable = MockitoAnnotations.openMocks(this)
         whenever(storageHelper.getAvailableDeviceStorage()).thenReturn(Long.MAX_VALUE)
         whenever(storageHelper.calculateTotalSize(any(), any(), any())).thenReturn(1)
+        whenever(mockContext.contentResolver).thenReturn(mockContentResolver)
         privateSpaceViewModel = PrivateSpaceViewModel(storageHelper)
         updateFileTransferServiceState(false)
     }
@@ -172,6 +175,11 @@ class PrivateSpaceViewModelTest {
             uris = arrayListOf(uri),
         )
         assertThat(privateSpaceViewModel.uiState).isEqualTo(PrivateSpaceUiState.FINISHED)
+        verify(mockContentResolver)
+            .takePersistableUriPermission(
+                uri,
+                Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION,
+            )
     }
 
     @Test
@@ -186,6 +194,13 @@ class PrivateSpaceViewModelTest {
         verify(mockContext).startForegroundService(intentCaptor.capture())
         assertServiceIntent(intent = intentCaptor.firstValue, keepOriginal = false, uris = uris)
         assertThat(privateSpaceViewModel.uiState).isEqualTo(PrivateSpaceUiState.FINISHED)
+        uris.forEach { uri ->
+            verify(mockContentResolver)
+                .takePersistableUriPermission(
+                    uri,
+                    Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION,
+                )
+        }
     }
 
     @Test
@@ -202,6 +217,11 @@ class PrivateSpaceViewModelTest {
             uris = arrayListOf(uri),
         )
         assertThat(privateSpaceViewModel.uiState).isEqualTo(PrivateSpaceUiState.FINISHED)
+        verify(mockContentResolver)
+            .takePersistableUriPermission(
+                uri,
+                Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION,
+            )
     }
 
     @Test
@@ -216,6 +236,13 @@ class PrivateSpaceViewModelTest {
         verify(mockContext).startForegroundService(intentCaptor.capture())
         assertServiceIntent(intent = intentCaptor.firstValue, keepOriginal = true, uris = uris)
         assertThat(privateSpaceViewModel.uiState).isEqualTo(PrivateSpaceUiState.FINISHED)
+        uris.forEach { uri ->
+            verify(mockContentResolver)
+                .takePersistableUriPermission(
+                    uri,
+                    Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION,
+                )
+        }
     }
 
     private fun assertServiceIntent(intent: Intent, keepOriginal: Boolean, uris: ArrayList<Uri>) {

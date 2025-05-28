@@ -3,5 +3,10 @@
     {
       "name": "PrivateSpaceTests"
     }
+  ],
+  "postsubmit": [
+    {
+      "name": "PrivateSpaceIntegrationTests"
+    }
   ]
 }
