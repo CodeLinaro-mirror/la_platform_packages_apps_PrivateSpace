@@ -39,8 +39,6 @@
     <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"සමහර ගොනු ගෙන යා නොහැක"</string>
     <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"ඔබට නැවත ඔබේ ගොනු පිටපත් කිරීමට උත්සාහ කළ හැක"</string>
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"ඔබට ඔබේ ගොනු නැවත ගෙන යාමට උත්සාහ කළ හැක"</string>
-    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"පිටපත් කරන අතරේ ඔබේ පෞද්ගලික ඉඩ වසා දමන ලදි"</string>
-    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"ගෙන යන අතරේ ඔබේ පෞද්ගලික ඉඩ වසා දමන ලදි"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"තවමත් ගොනු පිටපත් කරමින්"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"තවමත් ගොනු ගෙන යමින්"</string>
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"මෙය නිම කළ පසු ඔබට තවත් ගොනු පිටපත් කිරීමට හෝ ගෙන යාමට හැක"</string>
@@ -55,4 +53,12 @@
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"හරි"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"ඉඩ නිදහස් කර ගන්න"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"රහසිගත අවකාශය වෙතින් ගොනු පිටපත් කිරීමට හෝ ගෙන යාමට නොහැක"</string>
+    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_title (1761733378089621286) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_title (8689393501629819076) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_message (6664772162662622245) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_message (8930132651559792918) -->
+    <skip />
 </resources>

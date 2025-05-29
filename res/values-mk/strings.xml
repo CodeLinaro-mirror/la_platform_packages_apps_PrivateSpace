@@ -39,8 +39,6 @@
     <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"Не може да се префрлат некои датотеки"</string>
     <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"Може да се обидете да ги копирате датотеките повторно"</string>
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"Може да се обидете да ги префрлите датотеките повторно"</string>
-    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"Вашиот „Приватен простор“ се затвори при копирањето"</string>
-    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"Вашиот „Приватен простор“ се затвори при префрлањето"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"Сѐ уште се копираат датотеките"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"Сѐ уште се префрлаат датотеките"</string>
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Може да копирате или префрлате повеќе датотеки откако ќе го направите ова"</string>
@@ -55,4 +53,12 @@
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"Во ред"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"Ослободете простор"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"Не може да копирате или преместувате датотеки од „Приватниот простор“"</string>
+    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_title (1761733378089621286) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_title (8689393501629819076) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_message (6664772162662622245) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_message (8930132651559792918) -->
+    <skip />
 </resources>

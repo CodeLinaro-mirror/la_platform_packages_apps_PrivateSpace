@@ -39,8 +39,6 @@
     <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"केही फाइलहरू सार्न सकिएन"</string>
     <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"तपाईं फाइलहरू फेरि कपी गरी हेर्न सक्नुहुन्छ"</string>
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"तपाईं फाइलहरू फेरि सारी हेर्न सक्नुहुन्छ"</string>
-    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"फाइलहरू कपी गर्दै गर्दा तपाईंको निजी स्पेस बन्द गरिएको थियो"</string>
-    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"फाइलहरू सार्दै गर्दा तपाईंको निजी स्पेस बन्द गरिएको थियो"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"फाइलहरू अझै पनि कपी गरिँदै छन्"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"फाइलहरू अझै पनि सारिँदै छन्"</string>
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"यो कार्य पूरा भएपछि तपाईं फाइलहरू कपी गर्न वा सार्न सक्नुहुन्छ"</string>
@@ -55,4 +53,12 @@
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"ठिक छ"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"ठाउँ खाली गर्नुहोस्"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"निजी स्पेसमा भएका फाइलहरू कपी गर्न वा सारेर अन्यत्र लैजान मिल्दैन"</string>
+    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_title (1761733378089621286) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_title (8689393501629819076) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_message (6664772162662622245) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_message (8930132651559792918) -->
+    <skip />
 </resources>

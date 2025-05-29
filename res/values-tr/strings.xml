@@ -39,8 +39,6 @@
     <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"Bazı dosyalar taşınamıyor"</string>
     <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"Dosyalarınızı tekrar kopyalamayı deneyebilirsiniz"</string>
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"Dosyalarınızı tekrar taşımayı deneyebilirsiniz"</string>
-    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"Kopyalama işlemi sırasında özel alanınız kapatıldı"</string>
-    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"Taşıma işlemi sırasında özel alanınız kapatıldı"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"Dosya kopyalama işlemi devam ediyor"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"Dosya taşıma işlemi devam ediyor"</string>
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Bu işlem tamamlandıktan sonra daha fazla dosya kopyalayabilir veya taşıyabilirsiniz"</string>
@@ -55,4 +53,12 @@
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"Tamam"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"Yer açın"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"Özel alandaki dosyalar kopyalanamıyor veya taşınamıyor"</string>
+    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_title (1761733378089621286) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_title (8689393501629819076) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_message (6664772162662622245) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_message (8930132651559792918) -->
+    <skip />
 </resources>

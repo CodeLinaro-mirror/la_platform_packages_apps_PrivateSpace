@@ -39,8 +39,6 @@
     <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"Det går inte att flytta vissa filer"</string>
     <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"Du kan testa att kopiera filerna igen"</string>
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"Du kan testa att flytta filerna igen"</string>
-    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"Ditt privata utrymme stängdes medan filerna kopierades"</string>
-    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"Ditt privata utrymme stängdes medan filerna flyttades"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"Kopierar fortfarande filer"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"Flyttar fortfarande filer"</string>
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Du kan kopiera eller flytta fler filer när detta är klart"</string>
@@ -55,4 +53,8 @@
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"OK"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"Frigör utrymme"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"Det går inte att kopiera eller flytta filer från det privata utrymmet"</string>
+    <string name="filetransfer_notification_incomplete_copy_transfer_title" msgid="1761733378089621286">"Det gick inte att kopiera vissa filer"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_title" msgid="8689393501629819076">"Det gick inte att flytta vissa filer"</string>
+    <string name="filetransfer_notification_incomplete_copy_transfer_message" msgid="6664772162662622245">"Ditt privata utrymme stängdes medan filerna kopierades"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_message" msgid="8930132651559792918">"Ditt privata utrymme stängdes medan filerna flyttades"</string>
 </resources>

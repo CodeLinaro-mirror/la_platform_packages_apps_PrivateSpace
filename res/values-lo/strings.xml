@@ -39,8 +39,6 @@
     <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"ບໍ່ສາມາດຍ້າຍບາງໄຟລ໌ໄດ້"</string>
     <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"ທ່ານສາມາດລອງສຳເນົາໄຟລ໌ຂອງທ່ານອີກຄັ້ງໄດ້"</string>
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"ທ່ານສາມາດລອງຍ້າຍໄຟລ໌ຂອງທ່ານອີກຄັ້ງໄດ້"</string>
-    <string name="filetransfer_space_closed_copy_error_message" msgid="3777342042041291106">"ພື້ນທີ່ສ່ວນບຸກຄົນຂອງທ່ານຖືກປິດໄວ້ໃນລະຫວ່າງການສຳເນົາ"</string>
-    <string name="filetransfer_space_closed_move_error_message" msgid="4190340683878355956">"ພື້ນທີ່ສ່ວນບຸກຄົນຂອງທ່ານຖືກປິດໄວ້ໃນລະຫວ່າງການຍ້າຍ"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"ກຳລັງສຳເນົາໄຟລ໌ຢູ່"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"ກຳລັງຍ້າຍໄຟລ໌ຢູ່"</string>
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"ທ່ານສາມາດສຳເນົາ ຫຼື ຍ້າຍໄຟລ໌ເພີ່ມເຕີມໄດ້ເມື່ອດຳເນີນການນີ້ສຳເລັດ"</string>
@@ -55,4 +53,12 @@
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"ຕົກລົງ"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"ເພີ່ມພື້ນທີ່ຫວ່າງ"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"ບໍ່ສາມາດສຳເນົາ ຫຼື ຍ້າຍໄຟລ໌ຈາກພື້ນທີ່ສ່ວນບຸກຄົນໄດ້"</string>
+    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_title (1761733378089621286) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_title (8689393501629819076) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_message (6664772162662622245) -->
+    <skip />
+    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_message (8930132651559792918) -->
+    <skip />
 </resources>

@@ -24,9 +24,12 @@ import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
 import android.graphics.drawable.Icon
+import android.icu.text.MessageFormat
 import android.provider.Settings
 import androidx.annotation.OpenForTesting
 import com.android.privatespace.R
+import java.util.HashMap
+import java.util.Locale
 import java.util.concurrent.atomic.AtomicBoolean
 
 /** A helper class to send file transfer progress and completion notifications to the user */
@@ -35,6 +38,7 @@ open class NotificationsHelper(val context: Context) {
 
     companion object {
         private val NOTIFICATION_CHANNEL_ID: String = "FileTransferProgress"
+        private const val COUNT_NOTIFICATION_ARGUMENT_KEY: String = "count"
         const val NOTIFICATION_ID: Int = 1
     }
 
@@ -153,18 +157,22 @@ open class NotificationsHelper(val context: Context) {
         openFileIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
 
         val notificationTitle =
-            context.resources.getString(
-                if (keepOriginal) R.string.filetransfer_notification_copy_progress_title
-                else R.string.filetransfer_notification_move_progress_title,
+            applyFilesCount(
+                context.resources.getString(
+                    if (keepOriginal) R.string.filetransfer_notification_copy_progress_title
+                    else R.string.filetransfer_notification_move_progress_title
+                ),
                 numberOfFiles,
             )
+
         val notificationText =
-            context
-                .getResources()
-                .getString(
+            applyFilesCount(
+                context.resources.getString(
                     if (keepOriginal) R.string.filetransfer_notification_copy_progress_text
                     else R.string.filetransfer_notification_move_progress_text
-                )
+                ),
+                numberOfFiles,
+            )
 
         val pendingIntent =
             PendingIntent.getActivity(
@@ -199,15 +207,21 @@ open class NotificationsHelper(val context: Context) {
         openFileIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
 
         val notificationTitle =
-            context.resources.getString(
-                if (keepOriginal) R.string.filetransfer_notification_copy_complete_title
-                else R.string.filetransfer_notification_move_complete_title,
+            applyFilesCount(
+                context.resources.getString(
+                    if (keepOriginal) R.string.filetransfer_notification_copy_complete_title
+                    else R.string.filetransfer_notification_move_complete_title
+                ),
                 numberOfFiles,
             )
+
         val notificationText =
-            context.resources.getString(
-                if (keepOriginal) R.string.filetransfer_notification_copy_complete_text
-                else R.string.filetransfer_notification_move_complete_text
+            applyFilesCount(
+                context.resources.getString(
+                    if (keepOriginal) R.string.filetransfer_notification_copy_complete_text
+                    else R.string.filetransfer_notification_move_complete_text
+                ),
+                numberOfFiles,
             )
 
         val pendingIntent =
@@ -245,5 +259,12 @@ open class NotificationsHelper(val context: Context) {
             .setSmallIcon(R.drawable.ic_private_profile_badge)
             .setOnlyAlertOnce(true)
             .setAutoCancel(true)
+    }
+
+    private fun applyFilesCount(msg: String, count: Int): String {
+        val msgFormat = MessageFormat(msg, Locale.getDefault())
+        val arguments = HashMap<String, Any>()
+        arguments.put(COUNT_NOTIFICATION_ARGUMENT_KEY, count)
+        return msgFormat.format(arguments)
     }
 }

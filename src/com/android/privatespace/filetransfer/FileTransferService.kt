@@ -22,7 +22,6 @@ import android.net.Uri
 import android.os.Environment
 import android.os.IBinder
 import android.util.Log
-import java.util.ArrayList
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -52,6 +51,8 @@ class FileTransferService(
         private const val TAG: String = "FileTransferService"
     }
 
+    var uris: List<Uri>? = null
+
     override fun onStartCommand(intent: Intent, flags: Int, startId: Int): Int {
         isServiceRunning = true
         val uris: ArrayList<Uri>? =
@@ -60,6 +61,7 @@ class FileTransferService(
         val destinationPath =
             intent.getStringExtra(DESTINATION_PATH_EXTRA) ?: Environment.DIRECTORY_DOWNLOADS
 
+        this.uris = uris
         uris?.let {
             val numberOfFiles = it.size
             if (numberOfFiles == 0) {
@@ -107,5 +109,12 @@ class FileTransferService(
 
     override fun onDestroy() {
         isServiceRunning = false
+        // TODO (b/400701740): Add tests for releasing the permissions
+        uris?.forEach { uri ->
+            applicationContext.contentResolver.releasePersistableUriPermission(
+                uri,
+                Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION,
+            )
+        }
     }
 }

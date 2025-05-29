@@ -34,21 +34,49 @@
     <!-- Label for the move content dialog button to choose to cancel the operation. -->
     <string name="move_files_dialog_button_label_cancel">Cancel</string>
     <!-- Copy in progress notification title with the total number of files-->
-    <string name="filetransfer_notification_copy_progress_title">Copying <xliff:g example="4" id="files">%1$d</xliff:g> file(s)</string>
+    <string name="filetransfer_notification_copy_progress_title">
+        {count, plural, =1 {Copying # file} other {Copying # files}}
+    </string>
     <!-- Move in progress notification title with the total number of files-->
-    <string name="filetransfer_notification_move_progress_title">Moving <xliff:g example="4" id="files">%1$d</xliff:g> file(s)</string>
+    <string name="filetransfer_notification_move_progress_title">
+        {count, plural, =1 {Moving # file} other {Moving # files}}
+    </string>
     <!-- Copy complete notification title with the total number of files-->
-    <string name="filetransfer_notification_copy_complete_title"><xliff:g example="4" id="files">%1$d</xliff:g> file(s) copied</string>
+    <string name="filetransfer_notification_copy_complete_title">
+        {count, plural, =1 {# file copied} other {# files copied}}
+    </string>
     <!-- Move complete notification title with the total number of files-->
-    <string name="filetransfer_notification_move_complete_title"><xliff:g example="4" id="files">%1$d</xliff:g> file(s) moved</string>
+    <string name="filetransfer_notification_move_complete_title">
+        {count, plural, =1 {# file moved} other {# files moved}}
+    </string>
     <!-- Copy files progress notification description-->
-    <string name="filetransfer_notification_copy_progress_text">Your chosen files are being copied to your private space</string>
+    <string name="filetransfer_notification_copy_progress_text">
+        {count, plural,
+        =1 {Your chosen file is being copied to your private space}
+        other {Your chosen files are being copied to your private space}
+        }
+    </string>
     <!-- Move files progress notification description-->
-    <string name="filetransfer_notification_move_progress_text">Your chosen files are being moved to your private space</string>
+    <string name="filetransfer_notification_move_progress_text">
+        {count, plural,
+        =1 {Your chosen file is being moved to your private space}
+        other {Your chosen files are being moved to your private space}
+        }
+    </string>
     <!-- Copy files completion notification description-->
-    <string name="filetransfer_notification_copy_complete_text">Your chosen files were copied to your private space</string>
+    <string name="filetransfer_notification_copy_complete_text">
+        {count, plural,
+        =1 {Your chosen file was copied to your private space}
+        other {Your chosen files were copied to your private space}
+        }
+    </string>
     <!-- Move files completion notification description-->
-    <string name="filetransfer_notification_move_complete_text">Your chosen files were moved to your private space</string>
+    <string name="filetransfer_notification_move_complete_text">
+        {count, plural,
+        =1 {Your chosen file was moved to your private space}
+        other {Your chosen files were moved to your private space}
+        }
+    </string>
     <!-- Label for the copy/move files notification action button-->
     <string name="filetransfer_notification_action_label">Show files</string>
     <!-- Move content notification channel name as it appears in the notification settings of the Private space app. [CHAR LIMIT=40]-->
