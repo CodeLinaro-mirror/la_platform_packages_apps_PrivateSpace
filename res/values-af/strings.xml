@@ -24,14 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Skuif"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Kopieer"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Kanselleer"</string>
-    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"Kopieer tans <xliff:g id="FILES">%1$d</xliff:g> lêer(s)"</string>
-    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"Skuif tans <xliff:g id="FILES">%1$d</xliff:g> lêer(s)"</string>
-    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"<xliff:g id="FILES">%1$d</xliff:g> lêer(s) gekopieer"</string>
-    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"<xliff:g id="FILES">%1$d</xliff:g> lêer(s) is geskuif"</string>
-    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"Jou gekose lêers word tans na jou privaat ruimte gekopieer"</string>
-    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"Jou gekose lêers word tans na jou privaat ruimte geskuif"</string>
-    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"Jou gekose lêers is na jou privaat ruimte gekopieer"</string>
-    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"Jou gekose lêers is na jou privaat ruimte geskuif"</string>
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Kopieer tans # lêer}other{Kopieer tans # lêers}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Skuif tans # lêer}other{Skuif tans # lêers}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# lêer is gekopieer}other{# lêers is gekopieer}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# lêer is geskuif}other{# lêers is geskuif}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Jou gekose lêers word tans na jou privaat ruimte gekopieer}other{Jou gekose lêers word tans na jou privaat ruimte gekopieer}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Jou gekose lêer word tans na jou privaat ruimte geskuif}other{Jou gekose lêers word tans na jou privaat ruimte geskuif}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Jou gekose lêer is na jou privaat ruimte gekopieer}other{Jou gekose lêers is na jou privaat ruimte gekopieer}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Jou gekose lêer is na jou privaat ruimte geskuif}other{Jou gekose lêers is na jou privaat ruimte geskuif}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Wys lêers"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Kennisgewings oor lêeroordrag"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Wanneer jy lêers na jou privaat ruimte kopieer of skuif, kan jy kennisgewings ontvang om jou op te dateer oor hoe dit vorder"</string>
@@ -53,12 +53,8 @@
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"OK"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"Maak spasie beskikbaar"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"Kan nie lêers van privaat ruimte af kopieer of skuif nie"</string>
-    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_title (1761733378089621286) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_title (8689393501629819076) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_message (6664772162662622245) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_message (8930132651559792918) -->
-    <skip />
+    <string name="filetransfer_notification_incomplete_copy_transfer_title" msgid="1761733378089621286">"Kon sommige lêers nie kopieer nie"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_title" msgid="8689393501629819076">"Kon sommige lêers nie skuif nie"</string>
+    <string name="filetransfer_notification_incomplete_copy_transfer_message" msgid="6664772162662622245">"Jou privaat ruimte is toegemaak tydens kopiëring"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_message" msgid="8930132651559792918">"Jou privaat ruimte is toegemaak tydens skuiwing"</string>
 </resources>

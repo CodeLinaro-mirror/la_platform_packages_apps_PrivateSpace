@@ -24,14 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Přesunout"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Kopírovat"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Zrušit"</string>
-    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"Kopírování souborů (<xliff:g id="FILES">%1$d</xliff:g>)"</string>
-    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"Přesouvání souborů (<xliff:g id="FILES">%1$d</xliff:g>)"</string>
-    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"<xliff:g id="FILES">%1$d</xliff:g> zkopírované soubory"</string>
-    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"Soubory (<xliff:g id="FILES">%1$d</xliff:g>) byly přesunuty"</string>
-    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"Vybrané soubory se kopírují do vašeho soukromého prostoru"</string>
-    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"Vybrané soubory se přesouvají do vašeho soukromého prostoru"</string>
-    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"Vybrané soubory byly zkopírovány do vašeho soukromého prostoru"</string>
-    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"Vybrané soubory byly přesunuty do vašeho soukromého prostoru"</string>
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Kopírování # souboru}few{Kopírování # souborů}many{Kopírování # souboru}other{Kopírování # souborů}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Přesouvání # souboru}few{Přesouvání # souborů}many{Přesouvání # souboru}other{Přesouvání # souborů}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{Byl zkopírován # soubor}few{Byly zkopírovány # soubory}many{Bylo zkopírováno # souboru}other{Bylo zkopírováno # souborů}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{Byl přesunut # soubor}few{Byly přesunuty # soubory}many{Bylo přesunuto # souboru}other{Bylo přesunuto # souborů}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Vybraný soubor se kopíruje do vašeho soukromého prostoru}few{Vybrané soubory se kopírují do vašeho soukromého prostoru}many{Vybrané soubory se kopírují do vašeho soukromého prostoru}other{Vybrané soubory se kopírují do vašeho soukromého prostoru}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Vybraný soubor se přesouvá do vašeho soukromého prostoru}few{Vybrané soubory se přesouvají do vašeho soukromého prostoru}many{Vybrané soubory se přesouvají do vašeho soukromého prostoru}other{Vybrané soubory se přesouvají do vašeho soukromého prostoru}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Vybraný soubor byl zkopírován do vašeho soukromého prostoru}few{Vybrané soubory byly zkopírovány do vašeho soukromého prostoru}many{Vybrané soubory byly zkopírovány do vašeho soukromého prostoru}other{Vybrané soubory byly zkopírovány do vašeho soukromého prostoru}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Vybraný soubor byl přesunut do vašeho soukromého prostoru}few{Vybrané soubory byly přesunuty do vašeho soukromého prostoru}many{Vybrané soubory byly přesunuty do vašeho soukromého prostoru}other{Vybrané soubory byly přesunuty do vašeho soukromého prostoru}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Zobrazit soubory"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Oznámení o přenosu souborů"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Při kopírování nebo přesouvání souborů do soukromého prostoru můžete dostávat oznámení s informacemi o průběhu"</string>
@@ -53,12 +53,8 @@
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"OK"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"Uvolněte místo"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"Nelze kopírovat ani přesouvat soubory ze soukromého prostoru"</string>
-    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_title (1761733378089621286) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_title (8689393501629819076) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_message (6664772162662622245) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_message (8930132651559792918) -->
-    <skip />
+    <string name="filetransfer_notification_incomplete_copy_transfer_title" msgid="1761733378089621286">"Některé soubory nebylo možné zkopírovat"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_title" msgid="8689393501629819076">"Některé soubory nebylo možné přesunout"</string>
+    <string name="filetransfer_notification_incomplete_copy_transfer_message" msgid="6664772162662622245">"Soukromý prostor byl při kopírování uzavřen"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_message" msgid="8930132651559792918">"Soukromý prostor byl při přesouvání uzavřen"</string>
 </resources>

@@ -24,14 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Премести"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Копирај"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Откажи"</string>
-    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"Копирају се фајлови: <xliff:g id="FILES">%1$d</xliff:g>"</string>
-    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"Премештају се фајлови: <xliff:g id="FILES">%1$d</xliff:g>"</string>
-    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"Копирано фајлова: <xliff:g id="FILES">%1$d</xliff:g>"</string>
-    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"Премештени фајлови: <xliff:g id="FILES">%1$d</xliff:g>"</string>
-    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"Одабрани фајлови се копирају у приватан простор"</string>
-    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"Одабрани фајлови се премештају у приватан простор"</string>
-    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"Изабрани фајлови су копирани у приватан простор"</string>
-    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"Изабрани фајлови су премештени у приватан простор"</string>
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Копира се # фајл}one{Копира се # фајл}few{Копирају се # фајла}other{Копира се # фајлова}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Премешта се # фајл}one{Премешта се # фајл}few{Премештају се # фајла}other{Премешта се # фајлова}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# фајл је копиран}one{# фајл је копиран}few{# фајла су копирана}other{# фајлова је копирано}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# фајл је премештен}one{# фајл је премештен}few{# фајла су премештена}other{# фајлова је премештено}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Одабрани фајл се копира у приватан простор}one{Одабрани фајлови се копирају у приватан простор}few{Одабрани фајлови се копирају у приватан простор}other{Одабрани фајлови се копирају у приватан простор}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Одабрани фајл се премешта у приватан простор}one{Одабрани фајлови се премештају у приватан простор}few{Одабрани фајлови се премештају у приватан простор}other{Одабрани фајлови се премештају у приватан простор}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Одабрани фајл је копиран у приватан простор}one{Одабрани фајлови су копирани у приватан простор}few{Одабрани фајлови су копирани у приватан простор}other{Одабрани фајлови су копирани у приватан простор}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Одабрани фајл је премештен у приватан простор}one{Одабрани фајлови су премештени у приватан простор}few{Одабрани фајлови су премештени у приватан простор}other{Одабрани фајлови су премештени у приватан простор}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Прикажи фајлове"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Обавештења о преносу фајлова"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Када копирате или премештате фајлове у приватан простор, можете да добијате обавештења о напретку"</string>
@@ -53,12 +53,8 @@
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"Потврди"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"Ослободите простор"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"Не можете да копирате ни премештате фајлове из приватног простора"</string>
-    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_title (1761733378089621286) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_title (8689393501629819076) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_message (6664772162662622245) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_message (8930132651559792918) -->
-    <skip />
+    <string name="filetransfer_notification_incomplete_copy_transfer_title" msgid="1761733378089621286">"Копирање неких фајлова није успело"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_title" msgid="8689393501629819076">"Премештање неких фајлова није успело"</string>
+    <string name="filetransfer_notification_incomplete_copy_transfer_message" msgid="6664772162662622245">"Приватан простор је био затворен током копирања"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_message" msgid="8930132651559792918">"Приватан простор је био затворен током премештања"</string>
 </resources>
