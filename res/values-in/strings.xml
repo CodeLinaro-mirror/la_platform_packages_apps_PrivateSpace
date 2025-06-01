@@ -24,14 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Pindahkan"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Salin"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Batal"</string>
-    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"Menyalin <xliff:g id="FILES">%1$d</xliff:g> file"</string>
-    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"Memindahkan <xliff:g id="FILES">%1$d</xliff:g> file"</string>
-    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"<xliff:g id="FILES">%1$d</xliff:g> file disalin"</string>
-    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"<xliff:g id="FILES">%1$d</xliff:g> file dipindahkan"</string>
-    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"File yang Anda pilih sedang disalin ke ruang privasi Anda"</string>
-    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"File yang Anda pilih sedang dipindahkan ke ruang privasi Anda"</string>
-    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"File yang Anda pilih telah disalin ke ruang privasi Anda"</string>
-    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"File yang Anda pilih telah dipindahkan ke ruang privasi Anda"</string>
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Menyalin # file}other{Menyalin # file}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Memindahkan # file}other{Memindahkan # file}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# file disalin}other{# file disalin}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# file dipindahkan}other{# file dipindahkan}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{File yang Anda pilih sedang disalin ke ruang privasi Anda}other{File yang Anda pilih sedang disalin ke ruang privasi Anda}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{File yang Anda pilih sedang dipindahkan ke ruang privasi Anda}other{File yang Anda pilih sedang dipindahkan ke ruang privasi Anda}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{File yang Anda pilih telah disalin ke ruang privasi Anda}other{File yang Anda pilih telah disalin ke ruang privasi Anda}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{File yang Anda pilih telah dipindahkan ke ruang privasi Anda}other{File yang Anda pilih telah dipindahkan ke ruang privasi Anda}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Tampilkan file"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Notifikasi transfer file"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Saat menyalin atau memindahkan file ke ruang privasi, Anda dapat menerima notifikasi untuk mengetahui progresnya"</string>
@@ -53,12 +53,8 @@
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"Oke"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"Kosongkan ruang penyimpanan"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"Tidak dapat menyalin atau memindahkan file dari Ruang Privasi"</string>
-    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_title (1761733378089621286) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_title (8689393501629819076) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_message (6664772162662622245) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_message (8930132651559792918) -->
-    <skip />
+    <string name="filetransfer_notification_incomplete_copy_transfer_title" msgid="1761733378089621286">"Tidak dapat menyalin beberapa file"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_title" msgid="8689393501629819076">"Tidak dapat memindahkan beberapa file"</string>
+    <string name="filetransfer_notification_incomplete_copy_transfer_message" msgid="6664772162662622245">"Ruang privasi Anda ditutup saat menyalin"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_message" msgid="8930132651559792918">"Ruang privasi Anda ditutup saat memindahkan"</string>
 </resources>

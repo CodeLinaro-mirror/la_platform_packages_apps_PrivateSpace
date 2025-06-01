@@ -24,14 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Перемістити"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Копіювати"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Скасувати"</string>
-    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"Копіювання файлів: <xliff:g id="FILES">%1$d</xliff:g>"</string>
-    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"Перенесення файлів: <xliff:g id="FILES">%1$d</xliff:g>"</string>
-    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"Скопійовано файлів: <xliff:g id="FILES">%1$d</xliff:g>"</string>
-    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"Перенесено файлів: <xliff:g id="FILES">%1$d</xliff:g>"</string>
-    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"Вибрані файли копіюються в приватний простір"</string>
-    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"Вибрані файли переносяться в приватний простір"</string>
-    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"Вибрані файли скопійовано в приватний простір"</string>
-    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"Вибрані файли перенесено в приватний простір"</string>
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Копіювання # файлу}one{Копіювання # файлу}few{Копіювання # файлів}many{Копіювання # файлів}other{Копіювання # файлу}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Переміщення # файлу}one{Переміщення # файлу}few{Переміщення # файлів}many{Переміщення # файлів}other{Переміщення # файлу}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{Скопійовано # файл}one{Скопійовано # файл}few{Скопійовано # файли}many{Скопійовано # файлів}other{Скопійовано # файлу}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{Переміщено # файл}one{Переміщено # файл}few{Переміщено # файли}many{Переміщено # файлів}other{Переміщено # файлу}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Вибраний файл копіюється в приватний простір}one{Вибрані файли копіюються в приватний простір}few{Вибрані файли копіюються в приватний простір}many{Вибрані файли копіюються в приватний простір}other{Вибрані файли копіюються в приватний простір}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Вибраний файл переміщується в приватний простір}one{Вибрані файли переміщуються в приватний простір}few{Вибрані файли переміщуються в приватний простір}many{Вибрані файли переміщуються в приватний простір}other{Вибрані файли переміщуються в приватний простір}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Вибраний файл скопійовано в приватний простір}one{Вибрані файли скопійовано в приватний простір}few{Вибрані файли скопійовано в приватний простір}many{Вибрані файли скопійовано в приватний простір}other{Вибрані файли скопійовано в приватний простір}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Вибраний файл переміщено в приватний простір}one{Вибрані файли переміщено в приватний простір}few{Вибрані файли переміщено в приватний простір}many{Вибрані файли переміщено в приватний простір}other{Вибрані файли переміщено в приватний простір}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Показати файли"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Сповіщення про перенесення файлів"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Коли ви копіюєте або переміщуєте файли в приватний простір, то можете отримувати сповіщення про перебіг процесу"</string>
@@ -53,12 +53,8 @@
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"OK"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"Звільнити місце"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"Не можна скопіювати або перемістити файли з приватного простору"</string>
-    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_title (1761733378089621286) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_title (8689393501629819076) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_message (6664772162662622245) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_message (8930132651559792918) -->
-    <skip />
+    <string name="filetransfer_notification_incomplete_copy_transfer_title" msgid="1761733378089621286">"Не вдалося скопіювати деякі файли"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_title" msgid="8689393501629819076">"Не вдалося перемістити деякі файли"</string>
+    <string name="filetransfer_notification_incomplete_copy_transfer_message" msgid="6664772162662622245">"Ваш приватний простір було закрито під час копіювання"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_message" msgid="8930132651559792918">"Ваш приватний простір було закрито під час переміщення"</string>
 </resources>

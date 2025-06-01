@@ -24,14 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Mover"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Copiar"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Cancelar"</string>
-    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"Copiando <xliff:g id="FILES">%1$d</xliff:g> archivo(s)"</string>
-    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"Moviendo <xliff:g id="FILES">%1$d</xliff:g> archivo(s)"</string>
-    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"Archivos copiados: <xliff:g id="FILES">%1$d</xliff:g>"</string>
-    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"Archivos movidos: <xliff:g id="FILES">%1$d</xliff:g>"</string>
-    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"Se están copiando los archivos que elegiste en tu espacio privado"</string>
-    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"Se están moviendo los archivos que elegiste en tu espacio privado"</string>
-    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"Se copiaron los archivos que elegiste en tu espacio privado"</string>
-    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"Se movieron los archivos que elegiste en tu espacio privado"</string>
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Copiando # archivo}many{Copiando # de archivos}other{Copiando # archivos}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Moviendo # archivo}many{Moviendo # archivos}other{Moviendo # archivos}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# archivo copiado}many{# de archivos copiados}other{# archivos copiados}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# archivo movido}many{# de archivos movidos}other{# archivos movidos}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Se está copiando el archivo que elegiste en tu espacio privado}many{Se están copiando los archivos que elegiste en tu espacio privado}other{Se están copiando los archivos que elegiste en tu espacio privado}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Se está moviendo el archivo que elegiste en tu espacio privado}many{Se están moviendo los archivos que elegiste en tu espacio privado}other{Se están moviendo los archivos que elegiste en tu espacio privado}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Se copió el archivo que elegiste en tu espacio privado}many{Se copiaron los archivos que elegiste en tu espacio privado}other{Se copiaron los archivos que elegiste en tu espacio privado}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Se movió el archivo que elegiste a tu espacio privado}many{Se movieron los archivos que elegiste en tu espacio privado}other{Se movieron los archivos que elegiste en tu espacio privado}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Mostrar archivos"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Notificaciones de transferencia de archivos"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Cuando copias o mueves archivos a tu espacio privado, puedes recibir notificaciones para conocer el progreso"</string>
@@ -53,12 +53,8 @@
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"Aceptar"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"Liberar espacio"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"No se pueden copiar ni mover archivos del espacio privado"</string>
-    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_title (1761733378089621286) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_title (8689393501629819076) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_message (6664772162662622245) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_message (8930132651559792918) -->
-    <skip />
+    <string name="filetransfer_notification_incomplete_copy_transfer_title" msgid="1761733378089621286">"No se pudieron copiar algunos archivos"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_title" msgid="8689393501629819076">"No se pudieron transferir algunos archivos"</string>
+    <string name="filetransfer_notification_incomplete_copy_transfer_message" msgid="6664772162662622245">"Se cerró tu espacio privado mientras se realizaba la copia"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_message" msgid="8930132651559792918">"Se cerró tu espacio privado mientras se realizaba la transferencia"</string>
 </resources>

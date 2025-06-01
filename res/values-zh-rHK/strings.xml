@@ -24,14 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"移動"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"複製"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"取消"</string>
-    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"正在複製 <xliff:g id="FILES">%1$d</xliff:g> 個檔案"</string>
-    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"正在移動 <xliff:g id="FILES">%1$d</xliff:g> 個檔案"</string>
-    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"已複製 <xliff:g id="FILES">%1$d</xliff:g> 個檔案"</string>
-    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"已移動 <xliff:g id="FILES">%1$d</xliff:g> 個檔案"</string>
-    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"正在將所選檔案複製至私人空間"</string>
-    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"正在將所選檔案移至私人空間"</string>
-    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"所選檔案已複製至私人空間"</string>
-    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"所選檔案已移至私人空間"</string>
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{正在複製 # 個檔案}other{正在複製 # 個檔案}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{正在移動 # 個檔案}other{正在移動 # 個檔案}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{已複製 # 個檔案}other{已複製 # 個檔案}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{已移動 # 個檔案}other{已移動 # 個檔案}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{正在將所選檔案複製至私人空間}other{正在將所選檔案複製至私人空間}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{正在將所選檔案移至私人空間}other{正在將所選檔案移至私人空間}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{所選檔案已複製至私人空間}other{所選檔案已複製至私人空間}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{所選檔案已移至私人空間}other{所選檔案已移至私人空間}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"顯示檔案"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"檔案傳輸通知"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"當你將檔案複製或移動至私人空間時，系統會傳送進度更新通知"</string>
@@ -53,12 +53,8 @@
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"確定"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"騰出空間"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"無法從「私人空間」複製或移動檔案"</string>
-    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_title (1761733378089621286) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_title (8689393501629819076) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_message (6664772162662622245) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_message (8930132651559792918) -->
-    <skip />
+    <string name="filetransfer_notification_incomplete_copy_transfer_title" msgid="1761733378089621286">"無法複製部分檔案"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_title" msgid="8689393501629819076">"無法移動部分檔案"</string>
+    <string name="filetransfer_notification_incomplete_copy_transfer_message" msgid="6664772162662622245">"私人空間在複製期間已關閉"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_message" msgid="8930132651559792918">"私人空間在移動期間已關閉"</string>
 </resources>

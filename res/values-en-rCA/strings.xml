@@ -24,14 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Move"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Copy"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Cancel"</string>
-    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"Copying <xliff:g id="FILES">%1$d</xliff:g> file(s)"</string>
-    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"Moving <xliff:g id="FILES">%1$d</xliff:g> file(s)"</string>
-    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"<xliff:g id="FILES">%1$d</xliff:g> file(s) copied"</string>
-    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"<xliff:g id="FILES">%1$d</xliff:g> file(s) moved"</string>
-    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"Your chosen files are being copied to your private space"</string>
-    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"Your chosen files are being moved to your private space"</string>
-    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"Your chosen files were copied to your private space"</string>
-    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"Your chosen files were moved to your private space"</string>
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Copying # file}other{Copying # files}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Moving # file}other{Moving # files}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# file copied}other{# files copied}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# file moved}other{# files moved}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Your chosen file is being copied to your private space}other{Your chosen files are being copied to your private space}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Your chosen file is being moved to your private space}other{Your chosen files are being moved to your private space}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Your chosen file was copied to your private space}other{Your chosen files were copied to your private space}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Your chosen file was moved to your private space}other{Your chosen files were moved to your private space}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Show files"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"File transfer notifications"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"When you copy or move files to your private space, you can receive notifications to update you on the progress"</string>

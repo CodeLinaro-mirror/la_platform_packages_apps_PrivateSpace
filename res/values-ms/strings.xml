@@ -24,14 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Alih"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Salin"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Batal"</string>
-    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"Menyalin <xliff:g id="FILES">%1$d</xliff:g> fail"</string>
-    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"Mengalihkan <xliff:g id="FILES">%1$d</xliff:g> fail"</string>
-    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"<xliff:g id="FILES">%1$d</xliff:g> fail disalin"</string>
-    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"<xliff:g id="FILES">%1$d</xliff:g> fail dialihkan"</string>
-    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"Fail pilihan anda sedang disalin kepada ruang persendirian anda"</string>
-    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"Fail pilihan anda sedang disalin kepada ruang persendirian anda"</string>
-    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"Fail pilihan anda telah disalin kepada ruang persendirian anda"</string>
-    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"Fail pilihan anda telah dialihkan kepada ruang persendirian anda"</string>
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Menyalin # fail}other{Menyalin # fail}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Mengalihkan # fail}other{Mengalihkan # fail}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# fail disalin}other{# fail disalin}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# fail dialihkan}other{# fail dialihkan}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Fail pilihan anda sedang disalin kepada ruang persendirian anda}other{Fail pilihan anda sedang disalin kepada ruang persendirian anda}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Fail pilihan anda sedang disalin kepada ruang persendirian anda}other{Fail pilihan anda sedang disalin kepada ruang persendirian anda}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Fail pilihan anda telah disalin kepada ruang persendirian anda}other{Fail pilihan anda telah disalin kepada ruang persendirian anda}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Fail pilihan anda telah dialih kepada ruang persendirian anda}other{Fail pilihan anda telah dialihkan kepada ruang persendirian anda}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Tunjukkan fail"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Pemberitahuan pemindahan fail"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Apabila anda menyalin atau mengalihkan fail kepada ruang persendirian anda, anda boleh menerima pemberitahuan untuk memaklumi anda tentang kemajuan proses itu"</string>

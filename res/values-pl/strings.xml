@@ -24,14 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Przenieś"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Kopiuj"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Anuluj"</string>
-    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"Kopiuję pliki (<xliff:g id="FILES">%1$d</xliff:g>)"</string>
-    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"Przenoszę pliki (<xliff:g id="FILES">%1$d</xliff:g>)"</string>
-    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"Skopiowano pliki (<xliff:g id="FILES">%1$d</xliff:g>)"</string>
-    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"Przeniesiono pliki (<xliff:g id="FILES">%1$d</xliff:g>)"</string>
-    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"Trwa kopiowanie wybranych plików do przestrzeni prywatnej"</string>
-    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"Trwa przenoszenie wybranych plików do przestrzeni prywatnej"</string>
-    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"Wybrane pliki zostały skopiowane do przestrzeni prywatnej"</string>
-    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"Wybrane pliki zostały przeniesione do przestrzeni prywatnej"</string>
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Kopiuję # plik}few{Kopiuję # pliki}many{Kopiuję # plików}other{Kopiuję # pliku}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Przenoszę # plik}few{Przenoszę # pliki}many{Przenoszę # plików}other{Przenoszę # pliku}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{Skopiowano # plik}few{Skopiowano # pliki}many{Skopiowano # plików}other{Skopiowano # pliku}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{Przeniesiono # plik}few{Przeniesiono # pliki}many{Przeniesiono # plików}other{Przeniesiono # pliku}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Trwa kopiowanie wybranego pliku do przestrzeni prywatnej}few{Trwa kopiowanie wybranych plików do przestrzeni prywatnej}many{Trwa kopiowanie wybranych plików do przestrzeni prywatnej}other{Trwa kopiowanie wybranych plików do przestrzeni prywatnej}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Trwa przenoszenie wybranego pliku do przestrzeni prywatnej}few{Trwa przenoszenie wybranych plików do przestrzeni prywatnej}many{Trwa przenoszenie wybranych plików do przestrzeni prywatnej}other{Trwa przenoszenie wybranych plików do przestrzeni prywatnej}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Wybrany plik został skopiowany do przestrzeni prywatnej}few{Wybrane pliki zostały skopiowane do przestrzeni prywatnej}many{Wybrane pliki zostały skopiowane do przestrzeni prywatnej}other{Wybrane pliki zostały skopiowane do przestrzeni prywatnej}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Wybrany plik został przeniesiony do przestrzeni prywatnej}few{Wybrane pliki zostały przeniesione do przestrzeni prywatnej}many{Wybrane pliki zostały przeniesione do przestrzeni prywatnej}other{Wybrane pliki zostały przeniesione do przestrzeni prywatnej}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Zobacz pliki"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Powiadomienia o przesyłaniu plików"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Gdy kopiujesz lub przenosisz pliki do przestrzeni prywatnej, możesz otrzymywać powiadomienia o postępach"</string>
@@ -53,12 +53,8 @@
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"OK"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"Zwolnij miejsce"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"Nie można skopiować lub przenieść plików z przestrzeni prywatnej"</string>
-    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_title (1761733378089621286) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_title (8689393501629819076) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_copy_transfer_message (6664772162662622245) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_incomplete_move_transfer_message (8930132651559792918) -->
-    <skip />
+    <string name="filetransfer_notification_incomplete_copy_transfer_title" msgid="1761733378089621286">"Nie udało się skopiować niektórych plików"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_title" msgid="8689393501629819076">"Nie udało się przenieść niektórych plików"</string>
+    <string name="filetransfer_notification_incomplete_copy_transfer_message" msgid="6664772162662622245">"Podczas kopiowania Twoja przestrzeń prywatna została zamknięta"</string>
+    <string name="filetransfer_notification_incomplete_move_transfer_message" msgid="8930132651559792918">"Podczas przenoszenia Twoja przestrzeń prywatna została zamknięta"</string>
 </resources>
