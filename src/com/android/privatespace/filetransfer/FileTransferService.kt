@@ -45,16 +45,13 @@ class FileTransferService(
          * with guidelines for {@link MediaStore.MediaColumns.RELATIVE_PATH}
          */
         const val DESTINATION_PATH_EXTRA: String = "destination_path"
-        /** Indicates whether this file transfer service is running or not */
-        var isServiceRunning: Boolean = false
-        var keepOriginal: Boolean = true
+        private var keepOriginal: Boolean = true
         private const val TAG: String = "FileTransferService"
     }
 
     var uris: List<Uri>? = null
 
     override fun onStartCommand(intent: Intent, flags: Int, startId: Int): Int {
-        isServiceRunning = true
         val uris: ArrayList<Uri>? =
             intent.getParcelableArrayListExtra(SOURCE_URIS_EXTRA, Uri::class.java)
         keepOriginal = intent.getBooleanExtra(KEEP_ORIGINAL_EXTRA, true)
@@ -108,7 +105,6 @@ class FileTransferService(
     }
 
     override fun onDestroy() {
-        isServiceRunning = false
         // TODO (b/400701740): Add tests for releasing the permissions
         uris?.forEach { uri ->
             applicationContext.contentResolver.releasePersistableUriPermission(

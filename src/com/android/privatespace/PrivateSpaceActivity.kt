@@ -79,6 +79,7 @@ class PrivateSpaceActivity : ComponentActivity() {
                 PrivateSpaceActivityScreen(
                     viewModel = viewModel,
                     context = applicationContext,
+                    onOpenDocumentsPicker = this::openDocumentPicker,
                     onFinished = this::finish,
                 )
             }
@@ -91,11 +92,8 @@ class PrivateSpaceActivity : ComponentActivity() {
 
         when (intent.action) {
             ACTION_ADD_FILES -> {
-                if (viewModel.canStartNewTransfer()) {
-                    openDocumentPicker()
-                }
+                viewModel.checkIfNewTransferCanStart(applicationContext)
             }
-
             ACTION_OPEN_MARKET_APP -> openMarketApp()
             else -> openPrivateSpaceSettings()
         }
