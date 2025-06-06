@@ -24,22 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Perkelti"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Kopijuoti"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Atšaukti"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Kopijuojamas # failas}one{Kopijuojamas # failas}few{Kopijuojami # failai}many{Kopijuojama # failo}other{Kopijuojama # failų}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Perkeliamas # failas}one{Perkeliamas # failas}few{Perkeliami # failai}many{Perkeliama # failo}other{Perkeliama # failų}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{Nukopijuotas # failas}one{Nukopijuotas # failas}few{Nukopijuoti # failai}many{Nukopijuota # failo}other{Nukopijuota # failų}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{Perkeltas # failas}one{Perkeltas # failas}few{Perkelti # failai}many{Perkelta # failo}other{Perkelta # failų}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Pasirinktas failas kopijuojamas į privačią erdvę}one{Pasirinkti failai kopijuojami į privačią erdvę}few{Pasirinkti failai kopijuojami į privačią erdvę}many{Pasirinkti failai kopijuojami į privačią erdvę}other{Pasirinkti failai kopijuojami į privačią erdvę}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Pasirinktas failas perkeliamas į privačią erdvę}one{Pasirinkti failai perkeliami į privačią erdvę}few{Pasirinkti failai perkeliami į privačią erdvę}many{Pasirinkti failai perkeliami į privačią erdvę}other{Pasirinkti failai perkeliami į privačią erdvę}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Pasirinktas failas nukopijuotas į privačią erdvę}one{Pasirinkti failai nukopijuoti į privačią erdvę}few{Pasirinkti failai nukopijuoti į privačią erdvę}many{Pasirinkti failai nukopijuoti į privačią erdvę}other{Pasirinkti failai nukopijuoti į privačią erdvę}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Pasirinktas failas perkeltas į privačią erdvę}one{Pasirinkti failai perkelti į privačią erdvę}few{Pasirinkti failai perkelti į privačią erdvę}many{Pasirinkti failai perkelti į privačią erdvę}other{Pasirinkti failai perkelti į privačią erdvę}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Rodyti failus"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Failų perkėlimo pranešimai"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Kai kopijuojate arba perkeliate failus į privačią erdvę, galite gauti pranešimus, kuriais informuojama apie eigą"</string>

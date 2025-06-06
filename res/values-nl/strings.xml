@@ -25,7 +25,7 @@
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Kopiëren"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Annuleren"</string>
     <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{# bestand kopiëren}other{# bestanden kopiëren}}"</string>
-    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{# bestand verplaatst}other{# bestanden verplaatsen}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{# bestand verplaatsen}other{# bestanden verplaatsen}}"</string>
     <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# bestand gekopieerd}other{# bestanden gekopieerd}}"</string>
     <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# bestand verplaatst}other{# bestanden verplaatst}}"</string>
     <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Het gekozen bestand wordt gekopieerd naar je privégedeelte}other{De gekozen bestanden worden gekopieerd naar je privégedeelte}}"</string>

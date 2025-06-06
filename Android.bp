@@ -17,7 +17,10 @@ license {
 android_library {
     name: "PrivateSpaceLibrary",
     manifest: "AndroidManifest.xml",
-    srcs: ["src/**/*.kt"],
+    srcs: [
+        "src/**/*.kt",
+        ":statslog-privatespace-java-gen",
+    ],
     static_libs: [
         "androidx.appcompat_appcompat",
         "androidx.compose.foundation_foundation",
@@ -46,4 +49,12 @@ android_app {
     static_libs: [
         "PrivateSpaceLibrary",
     ],
+}
+
+genrule {
+    name: "statslog-privatespace-java-gen",
+    tools: ["stats-log-api-gen"],
+    cmd: "$(location stats-log-api-gen) --java $(out) --module privatespace" +
+        " --javaPackage com.android.privatespace --javaClass PrivateSpaceStatsLog",
+    out: ["com/android/privatespace/logging/PrivateSpaceStatsLog.java"],
 }

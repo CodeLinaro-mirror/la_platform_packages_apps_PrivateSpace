@@ -24,22 +24,14 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Pārvietot"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Kopēt"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Atcelt"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (1273317697415657776) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (6257049184801798568) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (5723966267168662496) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (6984589616628431425) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (7826033004395460524) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7520839052374095824) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (7118479336695406242) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (7466128588012981125) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Notiek # faila kopēšana}zero{Notiek # failu kopēšana}one{Notiek # faila kopēšana}other{Notiek # failu kopēšana}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Notiek # faila pārvietošana}zero{Notiek # failu pārvietošana}one{Notiek # faila pārvietošana}other{Notiek # failu pārvietošana}}"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# fails ir pārkopēts}zero{# faili ir pārkopēti}one{# fails ir pārkopēts}other{# faili ir pārkopēti}}"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# fails ir pārvietots}zero{# faili ir pārvietoti}one{# fails ir pārvietots}other{# faili ir pārvietoti}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Jūsu izvēlētais fails tiek kopēts uz jūsu privāto telpu.}zero{Jūsu izvēlētie faili tiek kopēti uz jūsu privāto telpu.}one{Jūsu izvēlētie faili tiek kopēti uz jūsu privāto telpu.}other{Jūsu izvēlētie faili tiek kopēti uz jūsu privāto telpu.}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Jūsu izvēlētais fails tiek pārvietots uz jūsu privāto telpu}zero{Jūsu izvēlētie faili tiek pārvietoti uz jūsu privāto telpu}one{Jūsu izvēlētie faili tiek pārvietoti uz jūsu privāto telpu}other{Jūsu izvēlētie faili tiek pārvietoti uz jūsu privāto telpu}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Jūsu izvēlētais fails tika pārkopēts uz jūsu privāto telpu.}zero{Jūsu izvēlētie faili tika pārkopēti uz jūsu privāto telpu.}one{Jūsu izvēlētie faili tika pārkopēti uz jūsu privāto telpu.}other{Jūsu izvēlētie faili tika pārkopēti uz jūsu privāto telpu.}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Jūsu izvēlētais fails tika pārvietots uz jūsu privāto telpu.}zero{Jūsu izvēlētie faili tika pārvietoti uz jūsu privāto telpu.}one{Jūsu izvēlētie faili tika pārvietoti uz jūsu privāto telpu.}other{Jūsu izvēlētie faili tika pārvietoti uz jūsu privāto telpu.}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Rādīt failus"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Paziņojumi par failu pārsūtīšanu"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Kad kopējat vai pārvietojat failus uz savu privāto telpu, varat saņemt paziņojumus par failu kopēšanas vai pārvietošanas norisi."</string>
