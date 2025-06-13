@@ -18,6 +18,8 @@ package com.android.privatespace
 /** Enum for PrivateSpaceActivity state. */
 enum class PrivateSpaceUiState {
     STARTED,
+    CHECKING_PROGRESS_INDICATOR,
+    SHOW_DOCUMENT_PICKER,
     SHOW_MOVE_FILES_DIALOG,
     SHOW_NOT_ENOUGH_SPACE_DIALOG,
     SHOW_ABOVE_FILE_SIZE_LIMITS_DIALOG,

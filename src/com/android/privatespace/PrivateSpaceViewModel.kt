@@ -26,25 +26,35 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
 import com.android.privatespace.filetransfer.FileTransferService
 import com.android.privatespace.filetransfer.FileTransferService.Companion.DESTINATION_PATH_EXTRA
 import com.android.privatespace.filetransfer.FileTransferService.Companion.KEEP_ORIGINAL_EXTRA
 import com.android.privatespace.filetransfer.FileTransferService.Companion.SOURCE_URIS_EXTRA
-import com.android.privatespace.filetransfer.FileTransferService.Companion.isServiceRunning
-import com.android.privatespace.filetransfer.FileTransferService.Companion.keepOriginal
+import com.android.privatespace.filetransfer.FileTransferStateRepository
+import com.android.privatespace.filetransfer.IFileTransferStateRepository
 import java.util.ArrayList
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withTimeoutOrNull
 
 /** A ViewModel for the PrivateSpaceActivity move files feature and its dialog. */
 @OpenForTesting
-open class PrivateSpaceViewModel(private val storageHelper: StorageHelper = StorageHelperImpl) :
-    ViewModel() {
+open class PrivateSpaceViewModel(
+    private val storageHelper: StorageHelper = StorageHelperImpl,
+    private val fileTransferStateRepository: IFileTransferStateRepository =
+        FileTransferStateRepository,
+) : ViewModel() {
     companion object {
         private const val TAG = "PrivateSpaceViewModel"
         private const val MAXIMUM_TRANSFER_BYTES_ALLOWED: Long = 2_000_000_000L
         private const val MAXIMUM_NUMBER_OF_FILES_ALLOWED: Int = 100
+        internal const val TRANSFER_STATUS_TIMEOUT_MS = 3_000L // 3 seconds
     }
 
     open var uiState by mutableStateOf(PrivateSpaceUiState.STARTED)
+        private set
+
+    var isPreviousTransferCopy: Boolean = true
         private set
 
     @VisibleForTesting internal var fileUris: ArrayList<Uri> = ArrayList()
@@ -59,19 +69,34 @@ open class PrivateSpaceViewModel(private val storageHelper: StorageHelper = Stor
         }
     }
 
-    fun canStartNewTransfer(): Boolean {
-        if (isServiceRunning) {
-            uiState = PrivateSpaceUiState.SHOW_TRANSFER_IN_PROGRESS_DIALOG
-            Log.e(TAG, "New transfer invoked while another transfer already in progress")
-            return false
+    fun checkIfNewTransferCanStart(context: Context) {
+        uiState = PrivateSpaceUiState.CHECKING_PROGRESS_INDICATOR
+        viewModelScope.launch {
+            val transferState =
+                withTimeoutOrNull(TRANSFER_STATUS_TIMEOUT_MS) {
+                    fileTransferStateRepository.getTransferState(context)
+                }
+            if (transferState != null && transferState.transferInProgress) {
+                Log.e(TAG, "New transfer invoked while another transfer already in progress")
+                uiState = PrivateSpaceUiState.SHOW_TRANSFER_IN_PROGRESS_DIALOG
+                isPreviousTransferCopy = transferState.keepOriginal
+            } else {
+                if (transferState == null) {
+                    Log.w(
+                        TAG,
+                        "getTransferState timed out after $TRANSFER_STATUS_TIMEOUT_MS ms. Falling back to SHOW_DOCUMENT_PICKER.",
+                    )
+                } else {
+                    Log.d(TAG, "No transfer in progress, showing document picker.")
+                }
+                uiState = PrivateSpaceUiState.SHOW_DOCUMENT_PICKER
+            }
         }
-        return true
     }
 
     @OpenForTesting
     open fun isCopyOperationForErrorDialog(): Boolean {
-        // TODO (b/417257944): use FileTransferStateRepository
-        return keepOriginal
+        return isPreviousTransferCopy
     }
 
     @OpenForTesting

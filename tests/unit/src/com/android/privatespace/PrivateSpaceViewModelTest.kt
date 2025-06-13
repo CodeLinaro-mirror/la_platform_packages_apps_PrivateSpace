@@ -26,10 +26,23 @@ import android.platform.test.annotations.RequiresFlagsEnabled
 import android.privatespace.TestUtils.Companion.getTestUris
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.privatespace.filetransfer.FileTransferService
+import com.android.privatespace.filetransfer.IFileTransferStateRepository
+import com.android.privatespace.filetransfer.TransferState
 import com.google.common.truth.Truth.assertThat
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.test.StandardTestDispatcher
+import kotlinx.coroutines.test.TestDispatcher
+import kotlinx.coroutines.test.advanceUntilIdle
+import kotlinx.coroutines.test.resetMain
+import kotlinx.coroutines.test.runTest
+import kotlinx.coroutines.test.setMain
 import org.junit.After
 import org.junit.Before
+import org.junit.Rule
 import org.junit.Test
+import org.junit.rules.TestWatcher
+import org.junit.runner.Description
 import org.junit.runner.RunWith
 import org.mockito.Mock
 import org.mockito.Mockito.`when` as whenever
@@ -38,29 +51,35 @@ import org.mockito.kotlin.any
 import org.mockito.kotlin.argumentCaptor
 import org.mockito.kotlin.verify
 
+@OptIn(ExperimentalCoroutinesApi::class)
 @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
 @RunWith(AndroidJUnit4::class)
 class PrivateSpaceViewModelTest {
+
+    @get:Rule val mainDispatcherRule = MainDispatcherRule()
     private lateinit var privateSpaceViewModel: PrivateSpaceViewModel
     @Mock private lateinit var mockContext: Context
     @Mock private lateinit var mockContentResolver: ContentResolver
-    @Mock private lateinit var storageHelper: StorageHelper
+    @Mock private lateinit var mockStorageHelper: StorageHelper
+    @Mock private lateinit var mockFileTransferStateRepository: IFileTransferStateRepository
 
     private var closeable: AutoCloseable? = null
 
     @Before
     fun setUp() {
         closeable = MockitoAnnotations.openMocks(this)
-        whenever(storageHelper.getAvailableDeviceStorage()).thenReturn(Long.MAX_VALUE)
-        whenever(storageHelper.calculateTotalSize(any(), any(), any())).thenReturn(1)
+        whenever(mockStorageHelper.getAvailableDeviceStorage()).thenReturn(Long.MAX_VALUE)
+        whenever(mockStorageHelper.calculateTotalSize(any(), any(), any())).thenReturn(1)
         whenever(mockContext.contentResolver).thenReturn(mockContentResolver)
-        privateSpaceViewModel = PrivateSpaceViewModel(storageHelper)
-        updateFileTransferServiceState(false)
+        privateSpaceViewModel =
+            PrivateSpaceViewModel(
+                storageHelper = mockStorageHelper,
+                fileTransferStateRepository = mockFileTransferStateRepository,
+            )
     }
 
     @After
     fun tearDown() {
-        updateFileTransferServiceState(false)
         closeable?.close()
     }
 
@@ -74,9 +93,10 @@ class PrivateSpaceViewModelTest {
         val mockAvailableDeviceStorage = 500_000_000L
         val mockTotalFilesSizeToBeTransferred =
             1_500_000_000L // More than the mockAvailableDeviceStorage value
-        whenever(storageHelper.calculateTotalSize(any(), any(), any()))
+        whenever(mockStorageHelper.calculateTotalSize(any(), any(), any()))
             .thenReturn(mockTotalFilesSizeToBeTransferred)
-        whenever(storageHelper.getAvailableDeviceStorage()).thenReturn(mockAvailableDeviceStorage)
+        whenever(mockStorageHelper.getAvailableDeviceStorage())
+            .thenReturn(mockAvailableDeviceStorage)
         assertThat(privateSpaceViewModel.validateSelectedFileLimits(mockContext, getTestUris()))
             .isFalse()
         assertThat(privateSpaceViewModel.uiState)
@@ -86,7 +106,7 @@ class PrivateSpaceViewModelTest {
     @Test
     fun validateSelectedFileLimits_moreThanTotalFileSizeLimits() {
         val aboveTotalLimitMockValue = 3_000_000_000L // Limit size is 2GB
-        whenever(storageHelper.calculateTotalSize(any(), any(), any()))
+        whenever(mockStorageHelper.calculateTotalSize(any(), any(), any()))
             .thenReturn(aboveTotalLimitMockValue)
         assertThat(privateSpaceViewModel.validateSelectedFileLimits(mockContext, getTestUris()))
             .isFalse()
@@ -120,20 +140,33 @@ class PrivateSpaceViewModelTest {
     }
 
     @Test
-    fun canStartNewTransfer_serviceRunning() {
-        updateFileTransferServiceState(true)
-        assertThat(privateSpaceViewModel.canStartNewTransfer()).isEqualTo(false)
+    fun canStartNewTransfer_serviceRunning() = runTest {
+        whenever(mockFileTransferStateRepository.getTransferState(mockContext))
+            .thenReturn(TransferState(keepOriginal = true, transferInProgress = true))
+
+        privateSpaceViewModel.checkIfNewTransferCanStart(mockContext)
+        assertThat(privateSpaceViewModel.uiState)
+            .isEqualTo(PrivateSpaceUiState.CHECKING_PROGRESS_INDICATOR)
+
+        advanceUntilIdle()
+
         assertThat(privateSpaceViewModel.uiState)
             .isEqualTo(PrivateSpaceUiState.SHOW_TRANSFER_IN_PROGRESS_DIALOG)
-        updateFileTransferServiceState(false)
+        assertThat(privateSpaceViewModel.isPreviousTransferCopy).isTrue()
     }
 
     @Test
-    fun canStartNewTransfer() {
-        updateFileTransferServiceState(false)
-        assertThat(privateSpaceViewModel.canStartNewTransfer()).isEqualTo(true)
+    fun canStartNewTransfer() = runTest {
+        whenever(mockFileTransferStateRepository.getTransferState(mockContext))
+            .thenReturn(TransferState(keepOriginal = true, transferInProgress = false))
+        privateSpaceViewModel.checkIfNewTransferCanStart(mockContext)
         assertThat(privateSpaceViewModel.uiState)
-            .isNotEqualTo(PrivateSpaceUiState.SHOW_TRANSFER_IN_PROGRESS_DIALOG)
+            .isEqualTo(PrivateSpaceUiState.CHECKING_PROGRESS_INDICATOR)
+
+        advanceUntilIdle()
+
+        assertThat(privateSpaceViewModel.uiState)
+            .isEqualTo(PrivateSpaceUiState.SHOW_DOCUMENT_PICKER)
     }
 
     @Test
@@ -261,8 +294,15 @@ class PrivateSpaceViewModelTest {
             .isEqualTo(keepOriginal)
     }
 
-    private fun updateFileTransferServiceState(isRunning: Boolean) {
-        // TODO(b/408011654): Change this to a mock
-        FileTransferService.isServiceRunning = isRunning
+    @ExperimentalCoroutinesApi
+    class MainDispatcherRule(val testDispatcher: TestDispatcher = StandardTestDispatcher()) :
+        TestWatcher() {
+        override fun starting(description: Description) {
+            Dispatchers.setMain(testDispatcher)
+        }
+
+        override fun finished(description: Description) {
+            Dispatchers.resetMain()
+        }
     }
 }
