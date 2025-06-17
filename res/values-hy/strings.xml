@@ -24,26 +24,15 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Տեղափոխել"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Պատճենել"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Չեղարկել"</string>
-    <!-- no translation found for filetransfer_notification_copy_progress_title (2461931256956245376) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_title (5822981195498127235) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_title (667008084900445279) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_title (2912472815860378028) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_progress_text (3335832577999712410) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_progress_text (7414106168630442326) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_copy_complete_text (1851705090163843207) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_move_complete_text (3869201560583963976) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_action_label (246086497333748169) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_name (7594734885507774601) -->
-    <skip />
-    <!-- no translation found for filetransfer_notification_channel_description (9001002114688425095) -->
-    <skip />
+    <string name="filetransfer_notification_copy_progress_title" msgid="2461931256956245376">"<xliff:g id="FILES">%1$d</xliff:g> ֆայլ պատճենվում է"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="5822981195498127235">"<xliff:g id="FILES">%1$d</xliff:g> ֆայլ տեղափոխվում է"</string>
+    <string name="filetransfer_notification_copy_complete_title" msgid="667008084900445279">"<xliff:g id="FILES">%1$d</xliff:g> ֆայլ պատճենվեց"</string>
+    <string name="filetransfer_notification_move_complete_title" msgid="2912472815860378028">"<xliff:g id="FILES">%1$d</xliff:g> ֆայլ տեղափոխվեց"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="3335832577999712410">"Ընտրված ֆայլերը պատճենվում են ձեր մասնավոր տարածքում"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7414106168630442326">"Ընտրված ֆայլերը տեղափոխվում են ձեր մասնավոր տարածք"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="1851705090163843207">"Ընտրված ֆայլերը պատճենվեցին ձեր մասնավոր տարածքում"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="3869201560583963976">"Ընտրված ֆայլերը տեղափոխվեցին ձեր մասնավոր տարածք"</string>
+    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Ցույց տալ ֆայլերը"</string>
+    <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Ֆայլերի տեղափոխման մասին ծանուցումներ"</string>
+    <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Երբ դուք ֆայլեր եք պատճենում ձեր մասնավոր տարածքում կամ տեղափոխում այնտեղ, ձեզ կարող են ուղարկվել գործընթացի կարգավիճակի մասին ծանուցումներ"</string>
 </resources>
