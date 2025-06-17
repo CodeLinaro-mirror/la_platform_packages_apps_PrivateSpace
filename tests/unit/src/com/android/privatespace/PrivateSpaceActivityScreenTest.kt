@@ -21,6 +21,7 @@ import android.multiuser.Flags
 import android.platform.test.annotations.RequiresFlagsEnabled
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.test.core.app.ApplicationProvider
@@ -40,13 +41,15 @@ class PrivateSpaceActivityScreenTest {
     @get:Rule val composeTestRule = createComposeRule()
 
     private lateinit var mockViewModel: PrivateSpaceViewModel
+    private lateinit var mockOnOpenDocumentsPicker: () -> Unit
     private lateinit var mockOnFinished: () -> Unit
     private lateinit var context: Context
 
     @Before
     fun setUp() {
-        context = ApplicationProvider.getApplicationContext() // Get context for string resources
+        context = ApplicationProvider.getApplicationContext()
         mockViewModel = mock()
+        mockOnOpenDocumentsPicker = mock()
         mockOnFinished = mock()
     }
 
@@ -60,6 +63,22 @@ class PrivateSpaceActivityScreenTest {
         composeTestRule
             .onNodeWithText(context.getString(R.string.filetransfer_error_dialog_button))
             .assertDoesNotExist()
+    }
+
+    @Test
+    fun uiStateCheckingTransferStatus_showsCircularProgressIndicator() {
+        setScreenContent(PrivateSpaceUiState.CHECKING_PROGRESS_INDICATOR)
+
+        composeTestRule
+            .onNodeWithTag(testTag = CIRCULAR_PROGRESS_INDICATOR_TEST_TAG)
+            .assertIsDisplayed()
+    }
+
+    @Test
+    fun uiShowDocumentPicker_callsOnOpenDocumentPicker() {
+        setScreenContent(PrivateSpaceUiState.SHOW_DOCUMENT_PICKER)
+
+        verify(mockOnOpenDocumentsPicker).invoke()
     }
 
     @Test
@@ -256,6 +275,7 @@ class PrivateSpaceActivityScreenTest {
             PrivateSpaceActivityScreen(
                 viewModel = mockViewModel,
                 context = context,
+                onOpenDocumentsPicker = mockOnOpenDocumentsPicker,
                 onFinished = mockOnFinished,
             )
         }
