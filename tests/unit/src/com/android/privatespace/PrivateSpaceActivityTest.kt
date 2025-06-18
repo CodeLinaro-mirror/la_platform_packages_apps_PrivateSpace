@@ -81,6 +81,7 @@ class PrivateSpaceActivityTest {
                     hasCategories(setOf(Intent.CATEGORY_OPENABLE)),
                     hasType("*/*"),
                     hasExtra(Intent.EXTRA_ALLOW_MULTIPLE, true),
+                    hasExtra(Intent.EXTRA_LOCAL_ONLY, true),
                 )
             )
         }

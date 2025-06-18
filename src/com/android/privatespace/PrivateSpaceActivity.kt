@@ -105,6 +105,7 @@ class PrivateSpaceActivity : ComponentActivity() {
                 type = "*/*"
                 addCategory(Intent.CATEGORY_OPENABLE)
                 putExtra(Intent.EXTRA_ALLOW_MULTIPLE, true)
+                putExtra(Intent.EXTRA_LOCAL_ONLY, true)
             }
         documentPickerLauncher.launch(intent)
     }
