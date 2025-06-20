@@ -6,10 +6,12 @@ package {
 android_test {
     name: "PrivateSpaceTests",
     certificate: "platform",
+    sdk_version: "test_current",
     srcs: [
         "src/**/*.kt",
     ],
     static_libs: [
+        "android.multiuser.flags-aconfig-java",
         "androidx.compose.ui_ui-test-junit4",
         "androidx.compose.ui_ui-test-manifest",
         "androidx.compose.runtime_runtime",
