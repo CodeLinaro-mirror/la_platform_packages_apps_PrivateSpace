@@ -30,7 +30,6 @@ import androidx.annotation.OpenForTesting
 import com.android.privatespace.R
 import java.util.HashMap
 import java.util.Locale
-import java.util.concurrent.atomic.AtomicBoolean
 
 /** A helper class to send file transfer progress and completion notifications to the user */
 @OpenForTesting
@@ -42,7 +41,8 @@ open class NotificationsHelper(val context: Context) {
         const val NOTIFICATION_ID: Int = 1
     }
 
-    private var canUpdateProgressNotification = AtomicBoolean(true)
+    private var canUpdateProgressNotification = true
+    private val notificationUpdateLock = Any()
 
     private var notificationManager: NotificationManager =
         context.getSystemService(NotificationManager::class.java)
@@ -61,91 +61,108 @@ open class NotificationsHelper(val context: Context) {
     }
 
     fun displaySuccessfulCompletionNotification(numberOfFiles: Int, keepOriginal: Boolean) {
-        canUpdateProgressNotification.getAndSet(false)
-        val notification = buildCompletionNotification(numberOfFiles, keepOriginal)
-        notificationManager.notify(NOTIFICATION_ID, notification)
+        synchronized(notificationUpdateLock) {
+            canUpdateProgressNotification = false
+            val notification = buildCompletionNotification(numberOfFiles, keepOriginal)
+            notificationManager.notify(NOTIFICATION_ID, notification)
+        }
     }
 
     fun updateProgressNotification(progress: Int, numberOfFiles: Int, keepOriginal: Boolean) {
-        val notification = buildProgressNotification(progress, numberOfFiles, keepOriginal)
-        if (canUpdateProgressNotification.acquire) {
-            notificationManager.notify(NOTIFICATION_ID, notification)
+        synchronized(notificationUpdateLock) {
+            if (canUpdateProgressNotification) {
+                val notification = buildProgressNotification(progress, numberOfFiles, keepOriginal)
+                notificationManager.notify(NOTIFICATION_ID, notification)
+            }
         }
     }
 
     @OpenForTesting
     open fun displayInterruptedTransferNotification(keepOriginal: Boolean) {
-        val notification =
-            baseNotificationBuilder(
-                    context.resources.getString(
-                        if (keepOriginal)
-                            R.string.filetransfer_notification_incomplete_copy_transfer_title
-                        else R.string.filetransfer_notification_incomplete_move_transfer_title
-                    ),
-                    context.resources.getString(
-                        if (keepOriginal)
-                            R.string.filetransfer_notification_incomplete_copy_transfer_message
-                        else R.string.filetransfer_notification_incomplete_move_transfer_message
-                    ),
-                    context,
-                )
-                .build()
-        notificationManager.notify(NOTIFICATION_ID, notification)
+        synchronized(notificationUpdateLock) {
+            canUpdateProgressNotification = false
+            val notification =
+                baseNotificationBuilder(
+                        context.resources.getString(
+                            if (keepOriginal)
+                                R.string.filetransfer_notification_incomplete_copy_transfer_title
+                            else R.string.filetransfer_notification_incomplete_move_transfer_title
+                        ),
+                        context.resources.getString(
+                            if (keepOriginal)
+                                R.string.filetransfer_notification_incomplete_copy_transfer_message
+                            else R.string.filetransfer_notification_incomplete_move_transfer_message
+                        ),
+                        context,
+                    )
+                    .build()
+            notificationManager.notify(NOTIFICATION_ID, notification)
+        }
     }
 
     fun displayPartialTransferErrorNotification(keepOriginal: Boolean) {
-        val notification =
-            baseNotificationBuilder(
-                    context.resources.getString(
-                        if (keepOriginal)
-                            R.string.filetransfer_notification_partial_copy_error_title
-                        else R.string.filetransfer_notification_partial_move_error_title
-                    ),
-                    context.resources.getString(
-                        if (keepOriginal) R.string.filetransfer_generic_copy_error_message
-                        else R.string.filetransfer_generic_move_error_message
-                    ),
-                    context,
-                )
-                .setOngoing(false)
-                .build()
-        notificationManager.notify(NOTIFICATION_ID, notification)
+        synchronized(notificationUpdateLock) {
+            canUpdateProgressNotification = false
+            val notification =
+                baseNotificationBuilder(
+                        context.resources.getString(
+                            if (keepOriginal)
+                                R.string.filetransfer_notification_partial_copy_error_title
+                            else R.string.filetransfer_notification_partial_move_error_title
+                        ),
+                        context.resources.getString(
+                            if (keepOriginal) R.string.filetransfer_generic_copy_error_message
+                            else R.string.filetransfer_generic_move_error_message
+                        ),
+                        context,
+                    )
+                    .setOngoing(false)
+                    .build()
+            notificationManager.notify(NOTIFICATION_ID, notification)
+        }
     }
 
     fun postNotEnoughStorageNotification(keepOriginal: Boolean) {
-        val openFileIntent = Intent(Settings.ACTION_INTERNAL_STORAGE_SETTINGS)
-        val pendingIntent =
-            PendingIntent.getActivity(
-                context,
-                0,
-                openFileIntent,
-                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
-            )
-        val notification: Notification =
-            baseNotificationBuilder(
-                    context.resources.getString(
-                        if (keepOriginal) R.string.filetransfer_notification_copy_error_title
-                        else R.string.filetransfer_notification_move_error_title
-                    ),
-                    context.resources.getString(
-                        R.string.filetransfer_notification_insufficient_storage_error_message
-                    ),
+        synchronized(notificationUpdateLock) {
+            canUpdateProgressNotification = false
+            val openFileIntent = Intent(Settings.ACTION_INTERNAL_STORAGE_SETTINGS)
+            val pendingIntent =
+                PendingIntent.getActivity(
                     context,
+                    0,
+                    openFileIntent,
+                    PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
                 )
-                .setOngoing(false)
-                .addAction(
-                    Notification.Action.Builder(
-                            Icon.createWithResource(context, R.drawable.ic_private_profile_badge),
-                            context.resources.getString(
-                                R.string.filetransfer_notification_not_enough_storage_error_action
-                            ),
-                            pendingIntent,
-                        )
-                        .build()
-                )
-                .build()
+            val notification: Notification =
+                baseNotificationBuilder(
+                        context.resources.getString(
+                            if (keepOriginal) R.string.filetransfer_notification_copy_error_title
+                            else R.string.filetransfer_notification_move_error_title
+                        ),
+                        context.resources.getString(
+                            R.string.filetransfer_notification_insufficient_storage_error_message
+                        ),
+                        context,
+                    )
+                    .setOngoing(false)
+                    .addAction(
+                        Notification.Action.Builder(
+                                Icon.createWithResource(
+                                    context,
+                                    R.drawable.ic_private_profile_badge,
+                                ),
+                                context.resources.getString(
+                                    R.string
+                                        .filetransfer_notification_not_enough_storage_error_action
+                                ),
+                                pendingIntent,
+                            )
+                            .build()
+                    )
+                    .build()
 
-        notificationManager.notify(NOTIFICATION_ID, notification)
+            notificationManager.notify(NOTIFICATION_ID, notification)
+        }
     }
 
     fun buildProgressNotification(

@@ -45,6 +45,7 @@ import org.mockito.Mockito.atMostOnce
 import org.mockito.Mockito.verify
 import org.mockito.Mockito.`when` as whenever
 import org.mockito.MockitoAnnotations
+import org.mockito.kotlin.verifyNoMoreInteractions
 
 @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
 @RunWith(BedsteadJUnit4::class)
@@ -167,6 +168,20 @@ class NotificationsHelperTest {
     }
 
     @Test
+    fun testNoProgressNotificationAfterPartialTransferErrorNotification() {
+        notificationsHelper.displayPartialTransferErrorNotification(false)
+        verify(notificationManager).notify(eq(NOTIFICATION_ID), any())
+
+        notificationsHelper.updateProgressNotification(
+            progress = 90,
+            numberOfFiles = 10,
+            keepOriginal = true,
+        )
+
+        verifyNoMoreInteractions(notificationManager)
+    }
+
+    @Test
     fun testPostNotEnoughStorageNotification(
         @TransferTypeTestParameter transferTypeEnum: TransferType
     ) {
@@ -178,6 +193,20 @@ class NotificationsHelperTest {
     }
 
     @Test
+    fun testNoProgressNotificationAfterNotEnoughStorageNotification() {
+        notificationsHelper.postNotEnoughStorageNotification(false)
+        verify(notificationManager).notify(eq(NOTIFICATION_ID), any())
+
+        notificationsHelper.updateProgressNotification(
+            progress = 90,
+            numberOfFiles = 10,
+            keepOriginal = true,
+        )
+
+        verifyNoMoreInteractions(notificationManager)
+    }
+
+    @Test
     fun testDisplayInterruptedTransferNotification(
         @TransferTypeTestParameter transferTypeEnum: TransferType
     ) {
@@ -186,6 +215,20 @@ class NotificationsHelperTest {
         val notificationCaptor = ArgumentCaptor.forClass(Notification::class.java)
         verify(notificationManager).notify(eq(NOTIFICATION_ID), notificationCaptor.capture())
         verifyInterruptedTransferNotification(notificationCaptor.value, keepOriginal)
+    }
+
+    @Test
+    fun testNoProgressNotificationAfterInterruptedTransferNotification() {
+        notificationsHelper.displayInterruptedTransferNotification(false)
+        verify(notificationManager).notify(eq(NOTIFICATION_ID), any())
+
+        notificationsHelper.updateProgressNotification(
+            progress = 90,
+            numberOfFiles = 10,
+            keepOriginal = true,
+        )
+
+        verifyNoMoreInteractions(notificationManager)
     }
 
     private fun verifySuccessfulCompletionNotification(
