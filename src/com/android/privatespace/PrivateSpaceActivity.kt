@@ -92,9 +92,21 @@ class PrivateSpaceActivity : ComponentActivity() {
 
         when (intent.action) {
             ACTION_ADD_FILES -> {
+                PrivateSpaceStatsLog.write(
+                    PrivateSpaceStatsLog.PRIVATE_SPACE_ADD_BUTTON_EVENT,
+                    PrivateSpaceStatsLog
+                        .PRIVATE_SPACE_ADD_BUTTON_EVENT__ADD_BUTTON_CLICK__ADD_BUTTON_CLICK_MOVE_FILES_SHORTCUT,
+                )
                 viewModel.checkIfNewTransferCanStart(applicationContext)
             }
-            ACTION_OPEN_MARKET_APP -> openMarketApp()
+            ACTION_OPEN_MARKET_APP -> {
+                PrivateSpaceStatsLog.write(
+                    PrivateSpaceStatsLog.PRIVATE_SPACE_ADD_BUTTON_EVENT,
+                    PrivateSpaceStatsLog
+                        .PRIVATE_SPACE_ADD_BUTTON_EVENT__ADD_BUTTON_CLICK__ADD_BUTTON_CLICK_OPEN_MARKET_APP_SHORTCUT,
+                )
+                openMarketApp()
+            }
             else -> openPrivateSpaceSettings()
         }
     }
