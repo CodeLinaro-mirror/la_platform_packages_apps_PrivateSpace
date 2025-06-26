@@ -25,6 +25,8 @@ import android.icu.text.MessageFormat
 import android.multiuser.Flags
 import android.os.Build
 import android.platform.test.annotations.RequiresFlagsEnabled
+import android.platform.test.flag.junit.CheckFlagsRule
+import android.platform.test.flag.junit.DeviceFlagsValueProvider
 import androidx.test.platform.app.InstrumentationRegistry
 import com.android.bedstead.harrier.BedsteadJUnit4
 import com.android.bedstead.harrier.annotations.EnumTestParameter
@@ -35,6 +37,7 @@ import java.util.HashMap
 import java.util.Locale
 import org.junit.After
 import org.junit.Before
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.ArgumentCaptor
@@ -50,6 +53,7 @@ import org.mockito.kotlin.verifyNoMoreInteractions
 @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
 @RunWith(BedsteadJUnit4::class)
 class NotificationsHelperTest {
+    @get:Rule val checkFlagsRule: CheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
     private lateinit var notificationsHelper: NotificationsHelper
 
     @Mock private lateinit var mockContext: Context

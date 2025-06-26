@@ -19,6 +19,8 @@ package com.android.privatespace
 import android.content.Context
 import android.multiuser.Flags
 import android.platform.test.annotations.RequiresFlagsEnabled
+import android.platform.test.flag.junit.CheckFlagsRule
+import android.platform.test.flag.junit.DeviceFlagsValueProvider
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithTag
@@ -38,6 +40,7 @@ import org.mockito.kotlin.whenever
 @RunWith(AndroidJUnit4::class)
 class PrivateSpaceActivityScreenTest {
 
+    @get:Rule val checkFlagsRule: CheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
     @get:Rule val composeTestRule = createComposeRule()
 
     private lateinit var mockViewModel: PrivateSpaceViewModel

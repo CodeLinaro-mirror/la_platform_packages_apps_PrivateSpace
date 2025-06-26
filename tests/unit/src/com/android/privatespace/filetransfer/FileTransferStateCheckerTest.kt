@@ -19,10 +19,13 @@ package com.android.privatespace.filetransfer
 import android.content.Context
 import android.multiuser.Flags
 import android.platform.test.annotations.RequiresFlagsEnabled
+import android.platform.test.flag.junit.CheckFlagsRule
+import android.platform.test.flag.junit.DeviceFlagsValueProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import kotlinx.coroutines.test.runTest
 import org.junit.After
 import org.junit.Before
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.Mock
@@ -34,6 +37,8 @@ import org.mockito.kotlin.whenever
 @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
 @RunWith(AndroidJUnit4::class)
 class FileTransferStateCheckerTest {
+    @get:Rule val checkFlagsRule: CheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
+
     private lateinit var fileTransferStateChecker: FileTransferStateChecker
 
     @Mock private lateinit var notificationsHelper: NotificationsHelper

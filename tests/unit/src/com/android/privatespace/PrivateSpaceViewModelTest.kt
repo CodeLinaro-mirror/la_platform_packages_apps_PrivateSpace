@@ -23,6 +23,8 @@ import android.multiuser.Flags
 import android.net.Uri
 import android.os.Environment
 import android.platform.test.annotations.RequiresFlagsEnabled
+import android.platform.test.flag.junit.CheckFlagsRule
+import android.platform.test.flag.junit.DeviceFlagsValueProvider
 import android.privatespace.TestUtils.Companion.getTestUris
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.privatespace.filetransfer.FileTransferService
@@ -56,6 +58,7 @@ import org.mockito.kotlin.verify
 @RunWith(AndroidJUnit4::class)
 class PrivateSpaceViewModelTest {
 
+    @get:Rule val checkFlagsRule: CheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
     @get:Rule val mainDispatcherRule = MainDispatcherRule()
     private lateinit var privateSpaceViewModel: PrivateSpaceViewModel
     @Mock private lateinit var mockContext: Context
