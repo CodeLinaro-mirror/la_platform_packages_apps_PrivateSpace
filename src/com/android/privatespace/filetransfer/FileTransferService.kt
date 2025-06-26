@@ -83,14 +83,14 @@ class FileTransferService(
                     notificationsHelper.buildProgressNotification(0, numberOfFiles, keepOriginal),
                 )
                 fileTransferImpl.transferFiles(it, keepOriginal, destinationPath)
-                stopForeground(STOP_FOREGROUND_REMOVE)
-                stopSelf()
-                fileTransferImpl.postEndOfTransferNotification(numberOfFiles, keepOriginal)
                 FileTransferStateRepository.saveState(
                     applicationContext,
                     keepOriginal,
                     transferInProgress = false,
                 )
+                stopForeground(STOP_FOREGROUND_REMOVE)
+                stopSelf()
+                fileTransferImpl.postEndOfTransferNotification(numberOfFiles, keepOriginal)
             }
         }
             ?:
@@ -106,11 +106,18 @@ class FileTransferService(
 
     override fun onDestroy() {
         // TODO (b/400701740): Add tests for releasing the permissions
-        uris?.forEach { uri ->
-            applicationContext.contentResolver.releasePersistableUriPermission(
-                uri,
-                Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION,
-            )
+        if (keepOriginal) {
+            uris?.forEach { uri ->
+                try {
+                    applicationContext.contentResolver.releasePersistableUriPermission(
+                        uri,
+                        Intent.FLAG_GRANT_READ_URI_PERMISSION or
+                            Intent.FLAG_GRANT_WRITE_URI_PERMISSION,
+                    )
+                } catch (se: SecurityException) {
+                    Log.e(TAG, "Failed to release persisted Uri grant", se)
+                }
+            }
         }
     }
 }
