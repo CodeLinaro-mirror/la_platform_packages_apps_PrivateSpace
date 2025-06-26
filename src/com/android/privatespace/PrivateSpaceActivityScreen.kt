@@ -60,21 +60,51 @@ fun PrivateSpaceActivityScreen(
         PrivateSpaceUiState.SHOW_DOCUMENT_PICKER -> onOpenDocumentsPicker()
         PrivateSpaceUiState.SHOW_MOVE_FILES_DIALOG -> {
             ThreeButtonAlertDialog(
-                onDismissRequest = viewModel::finishFlow,
+                onDismissRequest = {
+                    logDialogUserInteraction(
+                        PrivateSpaceStatsLog
+                            .PRIVATE_SPACE_MOVE_CONTENT_EVENT__OPERATION_TYPE__OPERATION_DIALOG_DISMISSED
+                    )
+                    viewModel.finishFlow()
+                },
                 title = stringResource(R.string.move_files_dialog_title),
                 message = stringResource(R.string.move_files_dialog_summary),
                 primaryButton = {
-                    Button(onClick = { viewModel.moveFiles(context) }) {
+                    Button(
+                        onClick = {
+                            logDialogUserInteraction(
+                                PrivateSpaceStatsLog
+                                    .PRIVATE_SPACE_MOVE_CONTENT_EVENT__OPERATION_TYPE__OPERATION_MOVE
+                            )
+                            viewModel.moveFiles(context)
+                        }
+                    ) {
                         Text(stringResource(R.string.move_files_dialog_button_label_move))
                     }
                 },
                 secondaryButton = {
-                    OutlinedButton(onClick = { viewModel.copyFiles(context) }) {
+                    OutlinedButton(
+                        onClick = {
+                            logDialogUserInteraction(
+                                PrivateSpaceStatsLog
+                                    .PRIVATE_SPACE_MOVE_CONTENT_EVENT__OPERATION_TYPE__OPERATION_COPY
+                            )
+                            viewModel.copyFiles(context)
+                        }
+                    ) {
                         Text(stringResource(R.string.move_files_dialog_button_label_copy))
                     }
                 },
                 dismissButton = {
-                    TextButton(onClick = viewModel::finishFlow) {
+                    TextButton(
+                        onClick = {
+                            logDialogUserInteraction(
+                                PrivateSpaceStatsLog
+                                    .PRIVATE_SPACE_MOVE_CONTENT_EVENT__OPERATION_TYPE__OPERATION_CANCEL_BY_USER
+                            )
+                            viewModel.finishFlow()
+                        }
+                    ) {
                         Text(stringResource(R.string.move_files_dialog_button_label_cancel))
                     }
                 },
@@ -138,5 +168,22 @@ private fun buildErrorDialog(viewModel: PrivateSpaceViewModel, title: String, me
         },
         properties = DialogProperties(usePlatformDefaultWidth = false),
         modifier = Modifier.padding(horizontal = 24.dp),
+    )
+}
+
+fun logDialogUserInteraction(operationType: Int) {
+    PrivateSpaceStatsLog.write(
+        PrivateSpaceStatsLog.PRIVATE_SPACE_MOVE_CONTENT_EVENT,
+        operationType,
+        /* files_selected_count */ 0,
+        /* transfer_result */ 0,
+        /* files_success_count */ 0,
+        /* files_failure_count */ 0,
+        /* total_success_files_size_bucket */ 0,
+        /* total_failure_files_size_bucket */ 0,
+        /* repeated_failed_file_details */ null,
+        /* success_file_mime_types */ null,
+        /* notification_event */ 0,
+        /* duration_ms */ 0,
     )
 }
