@@ -44,7 +44,7 @@
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"כשהפעולה תסתיים, תהיה לך אפשרות להעתיק או להעביר קבצים נוספים"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"לא הייתה אפשרות להעתיק את הקבצים"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"לא הייתה אפשרות להעביר את הקבצים"</string>
-    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"הגודל הכולל של הקבצים גדול מדי"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"הגודל של כל הקבצים ביחד חורג מהמכסה"</string>
     <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"‏אפשר להעתיק או להעביר רק עד 2GB בכל פעם"</string>
     <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"בחרת יותר מדי קבצים"</string>
     <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"אפשר להעתיק או להעביר רק עד 100 קבצים בכל פעם"</string>

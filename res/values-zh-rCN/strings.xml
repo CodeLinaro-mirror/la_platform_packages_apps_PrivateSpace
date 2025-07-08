@@ -44,7 +44,7 @@
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"完成此操作后，您可以复制或移动更多文件"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"无法复制文件"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"无法移动文件"</string>
-    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"文件总大小过大"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"文件总大小超过上限"</string>
     <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"您一次最多只能复制或移动 2 GB 的文件"</string>
     <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"选择的文件过多"</string>
     <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"您一次最多只能复制或移动 100 个文件"</string>

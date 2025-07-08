@@ -24,7 +24,7 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Siirrä"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Kopioi"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Peru"</string>
-    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Kopioidaan # tiedostoa}other{Kopioidaan # tiedostoa}}"</string>
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Kopioidaan # tiedosto}other{Kopioidaan # tiedostoa}}"</string>
     <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Siirretään # tiedostoa}other{Siirretään # tiedostoa}}"</string>
     <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# tiedosto kopioitu}other{# tiedostoa kopioitu}}"</string>
     <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# tiedosto siirretty}other{# tiedostoa siirretty}}"</string>
