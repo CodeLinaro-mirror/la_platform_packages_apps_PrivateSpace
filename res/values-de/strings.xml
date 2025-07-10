@@ -44,7 +44,7 @@
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Sobald dies abgeschlossen ist, kannst du weitere Dateien kopieren oder verschieben"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"Dateien konnten nicht kopiert werden"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"Dateien konnten nicht verschoben werden"</string>
-    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Die Gesamtgröße der Datei ist zu groß"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Summe der Dateigrößen zu hoch"</string>
     <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"Du kannst maximal 2 GB gleichzeitig kopieren oder verschieben"</string>
     <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"Zu viele Dateien ausgewählt"</string>
     <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"Du kannst maximal 100 Dateien gleichzeitig kopieren oder verschieben"</string>

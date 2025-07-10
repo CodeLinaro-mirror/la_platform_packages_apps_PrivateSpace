@@ -44,7 +44,7 @@
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Ko bo to končano, boste lahko kopirali ali premaknili še več datotek"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"Datotek ni bilo mogoče kopirati"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"Datotek ni bilo mogoče premakniti"</string>
-    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Skupna velikost datoteke je prevelika"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Skupna velikost datotek je prevelika"</string>
     <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"Hkrati lahko kopirate ali premaknete največ 2 GB"</string>
     <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"Izbranih je preveč datotek"</string>
     <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"Hkrati lahko kopirate ali premaknete največ 100 datotek"</string>
