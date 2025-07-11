@@ -56,5 +56,5 @@ genrule {
     tools: ["stats-log-api-gen"],
     cmd: "$(location stats-log-api-gen) --java $(out) --module privatespace" +
         " --javaPackage com.android.privatespace --javaClass PrivateSpaceStatsLog",
-    out: ["com/android/privatespace/logging/PrivateSpaceStatsLog.java"],
+    out: ["com/android/privatespace/PrivateSpaceStatsLog.java"],
 }

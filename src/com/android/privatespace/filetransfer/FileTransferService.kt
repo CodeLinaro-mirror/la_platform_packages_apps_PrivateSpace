@@ -79,7 +79,7 @@ class FileTransferService(
 
             serviceScope.launch {
                 startForeground(
-                    NotificationsHelper.NOTIFICATION_ID,
+                    notificationsHelper.notificationId,
                     notificationsHelper.buildProgressNotification(0, numberOfFiles, keepOriginal),
                 )
                 fileTransferImpl.transferFiles(it, keepOriginal, destinationPath)
