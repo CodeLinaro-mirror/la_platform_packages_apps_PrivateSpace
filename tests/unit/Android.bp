@@ -23,6 +23,7 @@ android_test {
         "androidx.test.runner",
         "Harrier",
         "flag-junit",
+        "kotlin-test",
         "kotlinx_coroutines_test",
         "mockito-target-minus-junit4",
         "mockito-kotlin2",
