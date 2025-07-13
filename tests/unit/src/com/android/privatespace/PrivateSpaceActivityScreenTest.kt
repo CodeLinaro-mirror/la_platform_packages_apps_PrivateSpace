@@ -18,9 +18,16 @@ package com.android.privatespace
 
 import android.content.Context
 import android.multiuser.Flags
+import android.os.statsd.privatespace.FileSizeBucket
+import android.os.statsd.privatespace.NotificationEventType
+import android.os.statsd.privatespace.OperationType
+import android.os.statsd.privatespace.TransferResult
 import android.platform.test.annotations.RequiresFlagsEnabled
 import android.platform.test.flag.junit.CheckFlagsRule
 import android.platform.test.flag.junit.DeviceFlagsValueProvider
+import android.util.StatsEvent
+import android.util.StatsEventTestUtils
+import android.util.StatsLog
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithTag
@@ -28,10 +35,20 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.dx.mockito.inline.extended.ExtendedMockito
+import com.android.dx.mockito.inline.extended.ExtendedMockito.mockitoSession
+import com.google.common.truth.Truth.assertThat
+import com.google.protobuf.ExtensionRegistryLite
+import java.util.stream.Collectors.toList
+import org.junit.After
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.Captor
+import org.mockito.MockitoSession
+import org.mockito.kotlin.argumentCaptor
+import org.mockito.kotlin.atLeastOnce
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
@@ -48,12 +65,26 @@ class PrivateSpaceActivityScreenTest {
     private lateinit var mockOnFinished: () -> Unit
     private lateinit var context: Context
 
+    @Captor val statsEventCaptor = argumentCaptor<StatsEvent>()
+
+    private val registry = ExtensionRegistryLite.newInstance()
+
+    private lateinit var mockitoSession: MockitoSession
+
     @Before
     fun setUp() {
         context = ApplicationProvider.getApplicationContext()
         mockViewModel = mock()
         mockOnOpenDocumentsPicker = mock()
         mockOnFinished = mock()
+
+        mockitoSession = mockitoSession().mockStatic(StatsLog::class.java).startMocking()
+        registry.add(PrivatespaceExtensionAtoms.privateSpaceMoveContentEvent)
+    }
+
+    @After
+    fun tearDown() {
+        mockitoSession.finishMocking()
     }
 
     @Test
@@ -117,6 +148,32 @@ class PrivateSpaceActivityScreenTest {
     }
 
     @Test
+    fun showMoveFilesDialog_clickMoveButton_logsPrivateSpaceMoveContentEvent() {
+        setScreenContent(PrivateSpaceUiState.SHOW_MOVE_FILES_DIALOG)
+
+        composeTestRule
+            .onNodeWithText(context.getString(R.string.move_files_dialog_button_label_move))
+            .performClick()
+
+        composeTestRule.waitForIdle()
+
+        ExtendedMockito.verify({ StatsLog.write(statsEventCaptor.capture()) }, atLeastOnce())
+
+        val atomList =
+            statsEventCaptor.allValues
+                .stream()
+                .map { statsEvent -> StatsEventTestUtils.convertToAtom(statsEvent, registry) }
+                .filter { e ->
+                    e.hasExtension(PrivatespaceExtensionAtoms.privateSpaceMoveContentEvent)
+                }
+                .collect(toList())
+        assertThat(atomList).hasSize(1)
+        val atom = atomList[0]
+        val event = atom.getExtension(PrivatespaceExtensionAtoms.privateSpaceMoveContentEvent)
+        verifyEventFields(event, OperationType.OPERATION_MOVE)
+    }
+
+    @Test
     fun showMoveFilesDialog_clickCopyButton_callsViewModelCopyFiles() {
         setScreenContent(PrivateSpaceUiState.SHOW_MOVE_FILES_DIALOG)
 
@@ -128,6 +185,32 @@ class PrivateSpaceActivityScreenTest {
     }
 
     @Test
+    fun showMoveFilesDialog_clickCopyButton_logsPrivateSpaceMoveContentEvent() {
+        setScreenContent(PrivateSpaceUiState.SHOW_MOVE_FILES_DIALOG)
+
+        composeTestRule
+            .onNodeWithText(context.getString(R.string.move_files_dialog_button_label_copy))
+            .performClick()
+
+        composeTestRule.waitForIdle()
+
+        ExtendedMockito.verify({ StatsLog.write(statsEventCaptor.capture()) }, atLeastOnce())
+
+        val atomList =
+            statsEventCaptor.allValues
+                .stream()
+                .map { statsEvent -> StatsEventTestUtils.convertToAtom(statsEvent, registry) }
+                .filter { e ->
+                    e.hasExtension(PrivatespaceExtensionAtoms.privateSpaceMoveContentEvent)
+                }
+                .collect(toList())
+        assertThat(atomList).hasSize(1)
+        val atom = atomList[0]
+        val event = atom.getExtension(PrivatespaceExtensionAtoms.privateSpaceMoveContentEvent)
+        verifyEventFields(event, OperationType.OPERATION_COPY)
+    }
+
+    @Test
     fun showMoveFilesDialog_clickCancelButton_callsViewModelFinishFlow() {
         setScreenContent(PrivateSpaceUiState.SHOW_MOVE_FILES_DIALOG)
 
@@ -136,6 +219,32 @@ class PrivateSpaceActivityScreenTest {
             .performClick()
 
         verify(mockViewModel).finishFlow()
+    }
+
+    @Test
+    fun showMoveFilesDialog_clickCancelButton_logsPrivateSpaceMoveContentEvent() {
+        setScreenContent(PrivateSpaceUiState.SHOW_MOVE_FILES_DIALOG)
+
+        composeTestRule
+            .onNodeWithText(context.getString(R.string.move_files_dialog_button_label_cancel))
+            .performClick()
+
+        composeTestRule.waitForIdle()
+
+        ExtendedMockito.verify({ StatsLog.write(statsEventCaptor.capture()) }, atLeastOnce())
+
+        val atomList =
+            statsEventCaptor.allValues
+                .stream()
+                .map { statsEvent -> StatsEventTestUtils.convertToAtom(statsEvent, registry) }
+                .filter { e ->
+                    e.hasExtension(PrivatespaceExtensionAtoms.privateSpaceMoveContentEvent)
+                }
+                .collect(toList())
+        assertThat(atomList).hasSize(1)
+        val atom = atomList[0]
+        val event = atom.getExtension(PrivatespaceExtensionAtoms.privateSpaceMoveContentEvent)
+        verifyEventFields(event, OperationType.OPERATION_CANCEL_BY_USER)
     }
 
     @Test
@@ -282,5 +391,27 @@ class PrivateSpaceActivityScreenTest {
                 onFinished = mockOnFinished,
             )
         }
+    }
+
+    private fun verifyEventFields(
+        event: PrivateSpaceMoveContentEvent,
+        operationType: OperationType,
+    ) {
+        assertThat(event.operationType).isEqualTo(operationType)
+
+        // Assert other fields are not set
+        assertThat(event.transferResult).isEqualTo(TransferResult.TRANSFER_RESULT_UNKNOWN)
+        assertThat(event.filesSelectedCount).isEqualTo(0)
+        assertThat(event.filesSuccessCount).isEqualTo(0)
+        assertThat(event.totalSuccessFilesSizeBucket).isEqualTo(FileSizeBucket.FILE_SIZE_UNKNOWN)
+        assertThat(event.successFileMimeTypesList).isEmpty()
+
+        assertThat(event.filesFailureCount).isEqualTo(0)
+        assertThat(event.totalFailureFilesSizeBucket).isEqualTo(FileSizeBucket.FILE_SIZE_UNKNOWN)
+        assertThat(event.repeatedFailedFileDetails)
+            .isEqualTo(PrivateSpaceMoveContentEvent.RepeatedFailedFileDetails.getDefaultInstance())
+        assertThat(event.notificationEvent)
+            .isEqualTo(NotificationEventType.NOTIFICATION_EVENT_TYPE_UNKNOWN)
+        assertThat(event.durationMs).isEqualTo(0)
     }
 }
