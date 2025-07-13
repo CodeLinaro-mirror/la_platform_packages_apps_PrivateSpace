@@ -16,28 +16,26 @@
 package com.android.privatespace.integration
 
 import android.content.ComponentName
-import android.content.ContentValues
 import android.content.Context
 import android.content.Intent
-import android.graphics.Bitmap
-import android.graphics.BitmapFactory
 import android.multiuser.Flags
-import android.net.Uri
-import android.os.Bundle
 import android.os.Environment
 import android.os.UserHandle
 import android.platform.test.annotations.RequiresFlagsEnabled
-import android.provider.MediaStore
 import android.util.Log
-import android.widget.TextView
+import androidx.compose.ui.semantics.text
 import androidx.test.InstrumentationRegistry
+import androidx.test.uiautomator.By
 import androidx.test.uiautomator.UiDevice
-import androidx.test.uiautomator.UiSelector
+import androidx.test.uiautomator.Until
 import com.android.bedstead.harrier.BedsteadJUnit4
 import com.android.bedstead.harrier.annotations.NotificationsTest
 import com.android.bedstead.multiuser.annotations.RequireRunOnPrivateProfile
 import com.android.bedstead.nene.TestApis
+import com.android.bedstead.nene.exceptions.AdbException
 import com.android.bedstead.nene.notifications.NotificationListener
+import com.android.bedstead.nene.notifications.NotificationListenerQuerySubject
+import com.android.bedstead.nene.utils.ShellCommand
 import com.android.privatespace.PrivateSpaceActivity
 import com.android.privatespace.PrivateSpaceActivity.Companion.ACTION_ADD_FILES
 import com.google.common.truth.Truth.assertThat
@@ -57,17 +55,16 @@ class MoveContentEndToEndTest {
     private lateinit var context: Context
     private lateinit var parentContext: Context
     private lateinit var device: UiDevice
-    private lateinit var imageTestFile: FileInfo
     private lateinit var primaryUser: UserHandle
+    private lateinit var filesHelper: TestFilesHelper
 
     companion object {
         private const val TAG: String = "MoveContentEndToEndTest"
         private const val PRIVATE_SPACE_PACKAGE_NAME: String = "com.android.privatespace"
-        private const val PERSONAL_TAB_LABEL: String = "Personal"
-        private const val TEST_IMAGE_NAME_PREFIX: String = "test_image_"
         private const val CHANNEL_ID: String = "FileTransferProgress"
         private const val WAIT_TIMEOUT_MILLIS: Long = 5_000L
         private const val DEFAULT_POLL_INTERVAL_MILLIS: Long = 100L
+        private const val SELECT_BUTTON_LABEL: String = "Select"
         private val DOWNLOADS_FOLDER =
             File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS), "")
     }
@@ -78,55 +75,116 @@ class MoveContentEndToEndTest {
         primaryUser = TestApis.users().initial().userHandle()
         parentContext = context.createPackageContextAsUser("android", 0, primaryUser)
         device = UiDevice.getInstance(InstrumentationRegistry.getInstrumentation())
-        createTestImageFile(parentContext)
+        filesHelper = TestFilesHelper(parentContext, primaryUser)
+        disableAnimationsOnDevice()
     }
 
     @After
     fun tearDown() {
-        removeOriginalFile(parentContext, imageTestFile.uri)
+        filesHelper.cleanup()
     }
 
     @Test
     @NotificationsTest
     fun testTransferOneFile_copyOperation() {
-        startActivityAndSelectFile()
+        val filesToTransfer = filesHelper.create(count = 1)
+        val testFile = filesToTransfer.first()
 
-        TestApis.notifications().createListener().use { notifications ->
-            waitForVisibilityAndClick(
-                context.resources.getString(
-                    com.android.privatespace.R.string.move_files_dialog_button_label_copy
-                )
-            )
-            assertNotificationPosted(notifications)
-        }
+        performFileTransfer(filesToTransfer, TransferOperation.COPY)
 
-        verifyFileExistInPrivateSpace(
-            imageTestFile.name
+        verifyFileExistsInPrivateSpace(
+            testFile.name
         ) // Tests run in the context of the private space user
-        assertThat(originalFileExist(parentContext, imageTestFile.uri)).isTrue()
+        assertThat(filesHelper.originalFileExists(testFile.uri)).isTrue()
     }
 
     @Test
     @NotificationsTest
     fun testTransferOneFile_moveOperation() {
-        startActivityAndSelectFile()
+        val filesToTransfer = filesHelper.create(count = 1)
+        val testFile = filesToTransfer.first()
 
-        TestApis.notifications().createListener().use { notifications ->
-            waitForVisibilityAndClick(
-                context.resources.getString(
-                    com.android.privatespace.R.string.move_files_dialog_button_label_move
-                )
-            )
-            assertNotificationPosted(notifications)
-        }
+        performFileTransfer(filesToTransfer, TransferOperation.MOVE)
 
-        verifyFileExistInPrivateSpace(
-            imageTestFile.name
+        verifyFileExistsInPrivateSpace(
+            testFile.name
         ) // Tests run in the context of the private space user
-        assertThat(originalFileExist(parentContext, imageTestFile.uri)).isFalse()
+        assertThat(filesHelper.originalFileExists(testFile.uri)).isFalse()
     }
 
-    private fun startActivityAndSelectFile() {
+    @Test
+    @NotificationsTest
+    fun testTransferMultipleFiles_copyOperation() {
+        val filesToTransfer = filesHelper.create(count = 5)
+
+        performFileTransfer(filesToTransfer, TransferOperation.COPY)
+
+        filesToTransfer.forEach { fileInfo ->
+            verifyFileExistsInPrivateSpace(fileInfo.name)
+            assertThat(filesHelper.originalFileExists(fileInfo.uri)).isTrue()
+        }
+    }
+
+    @Test
+    @NotificationsTest
+    fun testTransferMultipleFiles_moveOperation() {
+        val filesToTransfer = filesHelper.create(count = 5)
+
+        performFileTransfer(filesToTransfer, TransferOperation.MOVE)
+
+        filesToTransfer.forEach { fileInfo ->
+            verifyFileExistsInPrivateSpace(fileInfo.name)
+            assertThat(filesHelper.originalFileExists(fileInfo.uri)).isFalse()
+        }
+    }
+
+    @Test
+    fun testClickingOnCancel_dialogDismissed() {
+        val filesToTransfer = filesHelper.create(count = 1)
+        val testFile = filesToTransfer.first()
+
+        performFileTransfer(filesToTransfer, TransferOperation.CANCEL)
+
+        verifyFileDoesNotExistInPrivateSpace(testFile.name)
+        assertThat(filesHelper.originalFileExists(testFile.uri)).isTrue()
+    }
+
+    /** A generic method to perform a file transfer operation and assert the notification. */
+    private fun performFileTransfer(files: List<FileInfo>, operation: TransferOperation) {
+        startActivityAndSelectFiles(files)
+
+        val buttonLabel =
+            when (operation) {
+                TransferOperation.COPY ->
+                    context.resources.getString(
+                        com.android.privatespace.R.string.move_files_dialog_button_label_copy
+                    )
+
+                TransferOperation.MOVE ->
+                    context.resources.getString(
+                        com.android.privatespace.R.string.move_files_dialog_button_label_move
+                    )
+
+                TransferOperation.CANCEL ->
+                    context.resources.getString(
+                        com.android.privatespace.R.string.move_files_dialog_button_label_cancel
+                    )
+            }
+
+        if (operation == TransferOperation.CANCEL) {
+            waitForVisibilityAndClick(buttonLabel)
+        } else {
+            TestApis.notifications().createListener().use { notifications ->
+                waitForVisibilityAndClick(buttonLabel)
+                assertNotificationPosted(notifications)
+            }
+        }
+    }
+
+    /** Starts the Private Space activity and selects all files in the provided list. */
+    private fun startActivityAndSelectFiles(files: List<FileInfo>) {
+        assertThat(files).isNotEmpty()
+
         context.startActivity(
             Intent(ACTION_ADD_FILES)
                 .setComponent(
@@ -138,63 +196,31 @@ class MoveContentEndToEndTest {
                 .setFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         )
 
-        waitForVisibilityAndClick(PERSONAL_TAB_LABEL)
-
-        waitForVisibilityAndClick(imageTestFile.name)
-    }
-
-    private fun createTestImageFile(context: Context) {
-        var originalFileInfo: FileInfo? =
-            savePngDrawableToMediaStore(
-                context,
-                R.drawable.android,
-                TEST_IMAGE_NAME_PREFIX + System.currentTimeMillis(),
-            )
-        assertWithMessage("Unable to create a test file").that(originalFileInfo).isNotNull()
-        imageTestFile = originalFileInfo!!
-    }
-
-    private fun savePngDrawableToMediaStore(
-        context: Context,
-        drawableResId: Int,
-        displayName: String,
-    ): FileInfo? {
-        val bitmap = BitmapFactory.decodeResource(context.resources, drawableResId)
-        val resolver = context.contentResolver
-
-        val contentValues =
-            ContentValues().apply {
-                put(MediaStore.Images.Media.DISPLAY_NAME, "$displayName.png")
-                put(MediaStore.Images.Media.MIME_TYPE, "image/png")
-                put(MediaStore.Images.Media.RELATIVE_PATH, Environment.DIRECTORY_PICTURES)
-                put(MediaStore.Images.Media.IS_PENDING, 1)
-            }
-
-        val imageUri = resolver.insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, contentValues)
-
-        imageUri?.let { uri ->
-            resolver.openOutputStream(uri)?.use { outputStream ->
-                bitmap.compress(Bitmap.CompressFormat.PNG, 100, outputStream)
-            }
-            contentValues.clear()
-            contentValues.put(MediaStore.Images.Media.IS_PENDING, 0)
-            resolver.update(uri, contentValues, null, null)
+        // If more than one file, long click the first, then select others and click on the "Select"
+        // button.
+        if (files.size > 1) {
+            waitForVisibilityAndLongClick(files.first().name)
+            files.drop(1).forEach { waitForVisibilityAndClick(it.name) }
+            waitForVisibilityAndClick(SELECT_BUTTON_LABEL)
+        } else {
+            waitForVisibilityAndClick(files.first().name)
         }
-        if (imageUri == null) {
-            return null
-        }
-
-        return FileInfo(uriWithUserId(imageUri, primaryUser.identifier), "$displayName.png")
     }
 
     private fun waitForVisibilityAndClick(label: String) {
-        val uiObject = device.findObject(UiSelector().text(label).className(TextView::class.java))
-        uiObject.waitForExists(WAIT_TIMEOUT_MILLIS)
+        val uiObject = device.wait(Until.findObject(By.text(label)), WAIT_TIMEOUT_MILLIS)
+        assertWithMessage("UI object with text '$label' not found").that(uiObject).isNotNull()
         uiObject.click()
     }
 
+    private fun waitForVisibilityAndLongClick(label: String) {
+        val uiObject = device.wait(Until.findObject(By.text(label)), WAIT_TIMEOUT_MILLIS)
+        assertWithMessage("UI object with text '$label' not found").that(uiObject).isNotNull()
+        uiObject.longClick()
+    }
+
     private fun assertNotificationPosted(notifications: NotificationListener) {
-        com.android.bedstead.nene.notifications.NotificationListenerQuerySubject.assertThat(
+        NotificationListenerQuerySubject.assertThat(
                 notifications
                     .query()
                     .wherePackageName()
@@ -206,20 +232,19 @@ class MoveContentEndToEndTest {
             .wasPosted()
     }
 
-    private fun removeOriginalFile(context: Context, uri: Uri?) {
-        if (uri == null) {
-            return
-        }
-        try {
-            context.contentResolver.delete(uri, Bundle())
-        } catch (e: Exception) {
-            Log.e(TAG, "File already removed or unavailable: $uri", e)
-        }
-    }
-
-    private fun verifyFileExistInPrivateSpace(expectedFileName: String) {
+    private fun verifyFileExistsInPrivateSpace(expectedFileName: String) {
         val destinationFile = File(DOWNLOADS_FOLDER, expectedFileName)
         runBlocking { assertThat(waitForCondition({ destinationFile.exists() })).isTrue() }
+    }
+
+    private fun verifyFileDoesNotExistInPrivateSpace(fileName: String) {
+        val destinationFile = File(DOWNLOADS_FOLDER, fileName)
+        val condition = { !destinationFile.exists() }
+        runBlocking {
+            assertWithMessage("File '$fileName' should NOT exist in private space downloads")
+                .that(waitForCondition(condition))
+                .isTrue()
+        }
     }
 
     private suspend fun waitForCondition(
@@ -235,20 +260,19 @@ class MoveContentEndToEndTest {
         return false
     }
 
-    private fun originalFileExist(context: Context, uri: Uri): Boolean {
-        return try {
-            context.contentResolver.openFileDescriptor(uri, "r")?.use { true } ?: false
-        } catch (e: Exception) {
-            Log.e(TAG, "Unable to open uri: $uri", e)
-            false
+    private fun disableAnimationsOnDevice() {
+        try {
+            ShellCommand.builder("settings put global window_animation_scale 0").execute()
+            ShellCommand.builder("settings put global transition_animation_scale 0").execute()
+            ShellCommand.builder("settings put global animator_duration_scale 0").execute()
+        } catch (e: AdbException) {
+            Log.e(TAG, "disableAnimations: unable to disable animations", e)
         }
     }
 
-    private fun uriWithUserId(uri: Uri, userId: Int): Uri {
-        val builder = uri.buildUpon()
-        builder.encodedAuthority("" + userId + "@" + uri.getEncodedAuthority())
-        return builder.build()
+    private enum class TransferOperation {
+        COPY,
+        MOVE,
+        CANCEL,
     }
-
-    data class FileInfo(val uri: Uri, val name: String)
 }

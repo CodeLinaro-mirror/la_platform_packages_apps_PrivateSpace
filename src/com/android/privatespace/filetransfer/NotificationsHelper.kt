@@ -30,6 +30,7 @@ import androidx.annotation.OpenForTesting
 import com.android.privatespace.R
 import java.util.HashMap
 import java.util.Locale
+import java.util.UUID
 
 /** A helper class to send file transfer progress and completion notifications to the user */
 @OpenForTesting
@@ -38,11 +39,12 @@ open class NotificationsHelper(val context: Context) {
     companion object {
         private val NOTIFICATION_CHANNEL_ID: String = "FileTransferProgress"
         private const val COUNT_NOTIFICATION_ARGUMENT_KEY: String = "count"
-        const val NOTIFICATION_ID: Int = 1
     }
 
     private var canUpdateProgressNotification = true
     private val notificationUpdateLock = Any()
+
+    val notificationId: Int = UUID.randomUUID().hashCode()
 
     private var notificationManager: NotificationManager =
         context.getSystemService(NotificationManager::class.java)
@@ -57,6 +59,7 @@ open class NotificationsHelper(val context: Context) {
             )
         channel.description =
             context.getString(R.string.filetransfer_notification_channel_description)
+        channel.setShowBadge(false)
         notificationManager.createNotificationChannel(channel)
     }
 
@@ -64,7 +67,7 @@ open class NotificationsHelper(val context: Context) {
         synchronized(notificationUpdateLock) {
             canUpdateProgressNotification = false
             val notification = buildCompletionNotification(numberOfFiles, keepOriginal)
-            notificationManager.notify(NOTIFICATION_ID, notification)
+            notificationManager.notify(notificationId, notification)
         }
     }
 
@@ -72,7 +75,7 @@ open class NotificationsHelper(val context: Context) {
         synchronized(notificationUpdateLock) {
             if (canUpdateProgressNotification) {
                 val notification = buildProgressNotification(progress, numberOfFiles, keepOriginal)
-                notificationManager.notify(NOTIFICATION_ID, notification)
+                notificationManager.notify(notificationId, notification)
             }
         }
     }
@@ -96,7 +99,7 @@ open class NotificationsHelper(val context: Context) {
                         context,
                     )
                     .build()
-            notificationManager.notify(NOTIFICATION_ID, notification)
+            notificationManager.notify(notificationId, notification)
         }
     }
 
@@ -118,7 +121,7 @@ open class NotificationsHelper(val context: Context) {
                     )
                     .setOngoing(false)
                     .build()
-            notificationManager.notify(NOTIFICATION_ID, notification)
+            notificationManager.notify(notificationId, notification)
         }
     }
 
@@ -161,7 +164,7 @@ open class NotificationsHelper(val context: Context) {
                     )
                     .build()
 
-            notificationManager.notify(NOTIFICATION_ID, notification)
+            notificationManager.notify(notificationId, notification)
         }
     }
 
