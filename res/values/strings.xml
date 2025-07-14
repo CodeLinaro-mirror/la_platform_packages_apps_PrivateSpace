@@ -19,6 +19,8 @@
           the label displayed under the plus button in the Private Space container, where it is
           the "Add" label. -->
     <string name="private_space_app_label">Private Space</string>
+    <!-- Title for Private Space app icon to add files and more to Private Space -->
+    <string name="private_space_activity_label">Add</string>
     <!-- Label for the app shortcut to start the workflow for moving files into Private Space. [CHAR LIMIT=25] -->
     <string name="shortcut_label_add_files">Add files</string>
     <!-- Label for the app shortcut to launch the market  app. [CHAR LIMIT=25] -->

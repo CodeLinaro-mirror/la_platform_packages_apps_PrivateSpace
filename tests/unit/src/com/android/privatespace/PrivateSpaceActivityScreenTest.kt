@@ -408,8 +408,8 @@ class PrivateSpaceActivityScreenTest {
 
         assertThat(event.filesFailureCount).isEqualTo(0)
         assertThat(event.totalFailureFilesSizeBucket).isEqualTo(FileSizeBucket.FILE_SIZE_UNKNOWN)
-        assertThat(event.repeatedFailedFileDetails)
-            .isEqualTo(PrivateSpaceMoveContentEvent.RepeatedFailedFileDetails.getDefaultInstance())
+        assertThat(event.failedFileErrorCodesCount).isEqualTo(0)
+        assertThat(event.failedFileMimeTypesCount).isEqualTo(0)
         assertThat(event.notificationEvent)
             .isEqualTo(NotificationEventType.NOTIFICATION_EVENT_TYPE_UNKNOWN)
         assertThat(event.durationMs).isEqualTo(0)

@@ -43,8 +43,8 @@ class FilesLoggingDetailsTest {
     }
 
     @Test
-    fun addSuccessFilesDetails_withSingleFile_updatesOnlySuccessState() {
-        loggingDetails.addSuccessFilesDetails("image/jpeg", 123L)
+    fun addSuccessFileDetails_withSingleFile_updatesOnlySuccessState() {
+        loggingDetails.addSuccessFileDetails(sizeBytes = 123L, mimeType = "image/jpeg")
 
         assertThat(loggingDetails.totalSuccessFilesSize).isEqualTo(123L)
         assertThat(loggingDetails.successFileMimeTypes).containsExactly("image/jpeg")
@@ -53,9 +53,9 @@ class FilesLoggingDetailsTest {
     }
 
     @Test
-    fun addSuccessFilesDetails_withMultipleFiles_accumulatesOnlySuccessTotals() {
-        loggingDetails.addSuccessFilesDetails("image/png", 123L)
-        loggingDetails.addSuccessFilesDetails("video/mp4", 111L)
+    fun addSuccessFileDetails_withMultipleFiles_accumulatesOnlySuccessTotals() {
+        loggingDetails.addSuccessFileDetails(sizeBytes = 123L, mimeType = "image/png")
+        loggingDetails.addSuccessFileDetails(sizeBytes = 111L, mimeType = "video/mp4")
 
         assertThat(loggingDetails.totalSuccessFilesSize).isEqualTo(234L)
         assertThat(loggingDetails.successFileMimeTypes).containsExactly("image/png", "video/mp4")
@@ -65,13 +65,13 @@ class FilesLoggingDetailsTest {
     }
 
     @Test
-    fun addFailedFilesDetails_withSingleFile_updatesOnlyFailedState() {
+    fun addFailedFileDetails_withSingleFile_updatesOnlyFailedState() {
         val expectedDetails =
             FilesLoggingDetails.FailedFileDetails(errorCode = 3, mimeType = "application/pdf")
 
-        loggingDetails.addFailedFilesDetails(
-            sizeBytes = 512L,
+        loggingDetails.addFailedFileDetails(
             errorCode = 3,
+            sizeBytes = 512L,
             mimeType = "application/pdf",
         )
 
@@ -83,20 +83,20 @@ class FilesLoggingDetailsTest {
     }
 
     @Test
-    fun addFailedFilesDetails_withMultipleFiles_accumulatesOnlyFailedTotals() {
+    fun addFailedFileDetails_withMultipleFiles_accumulatesOnlyFailedTotals() {
         val expectedDetails1 =
             FilesLoggingDetails.FailedFileDetails(errorCode = 2, mimeType = "text/plain")
         val expectedDetails2 =
             FilesLoggingDetails.FailedFileDetails(errorCode = 1, mimeType = "audio/mpeg")
 
-        loggingDetails.addFailedFilesDetails(
-            sizeBytes = 100L,
+        loggingDetails.addFailedFileDetails(
             errorCode = 2,
+            sizeBytes = 100L,
             mimeType = "text/plain",
         )
-        loggingDetails.addFailedFilesDetails(
-            sizeBytes = 300L,
+        loggingDetails.addFailedFileDetails(
             errorCode = 1,
+            sizeBytes = 300L,
             mimeType = "audio/mpeg",
         )
 
@@ -113,13 +113,13 @@ class FilesLoggingDetailsTest {
         val expectedFailedDetails =
             FilesLoggingDetails.FailedFileDetails(errorCode = 99, mimeType = "application/zip")
 
-        loggingDetails.addSuccessFilesDetails("image/gif", 1000L)
-        loggingDetails.addFailedFilesDetails(
-            sizeBytes = 200L,
+        loggingDetails.addSuccessFileDetails(sizeBytes = 1000L, mimeType = "image/gif")
+        loggingDetails.addFailedFileDetails(
             errorCode = 99,
+            sizeBytes = 200L,
             mimeType = "application/zip",
         )
-        loggingDetails.addSuccessFilesDetails("image/webp", 1500L)
+        loggingDetails.addSuccessFileDetails(sizeBytes = 1500L, mimeType = "image/webp")
 
         assertThat(loggingDetails.totalSuccessFilesSize).isEqualTo(2500L)
         assertThat(loggingDetails.successFileMimeTypes).containsExactly("image/gif", "image/webp")

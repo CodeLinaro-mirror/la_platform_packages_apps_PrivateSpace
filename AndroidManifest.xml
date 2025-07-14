@@ -26,7 +26,8 @@
             android:exported="true"
             android:theme="@style/Theme.TransparentActivity"
             android:excludeFromRecents="true"
-            android:featureFlag="android.multiuser.enable_moving_content_into_private_space">
+            android:featureFlag="android.multiuser.enable_moving_content_into_private_space"
+            android:label="@string/private_space_activity_label">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
