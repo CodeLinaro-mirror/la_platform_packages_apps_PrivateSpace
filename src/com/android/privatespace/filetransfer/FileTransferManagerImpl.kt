@@ -108,7 +108,7 @@ class FileTransferManagerImpl(
             }
 
             // TODO(b/403206691): We should probably do this operation in parallel
-            totalCopiedBytes +=
+            val copySuccess =
                 copySingleFile(sourceUri, newUri, totalBytes) { newProgress ->
                     if (newProgress - progress >= 1) {
                         progress = newProgress
@@ -119,8 +119,10 @@ class FileTransferManagerImpl(
                         )
                     }
                 }
-
-            removeFileIfRequired(sourceUri, keepOriginal)
+            // TODO(b/400701740): add a test that the original file is not removed when copy failed
+            if (copySuccess) {
+                removeFileIfRequired(sourceUri, keepOriginal)
+            }
         }
     }
 
@@ -193,8 +195,9 @@ class FileTransferManagerImpl(
         destinationUri: Uri,
         totalBytes: Long,
         onProgressUpdate: (Int) -> Unit,
-    ): Long {
+    ): Boolean {
         var currentFileCopiedBytes = 0L
+        var copySuccess = true
 
         try {
             contentResolver.openInputStream(sourceUri)?.use { inputStream ->
@@ -227,12 +230,19 @@ class FileTransferManagerImpl(
                         logAndMarkError(
                             logMessage = "Failed to open output stream for URI: $destinationUri"
                         )
+                        copySuccess = false
                     }
-            } ?: { logAndMarkError(logMessage = "Failed to open input stream for URI: $sourceUri") }
+            }
+                ?: {
+                    logAndMarkError(logMessage = "Failed to open input stream for URI: $sourceUri")
+                    copySuccess = false
+                }
         } catch (e: IOException) {
             logAndMarkError(logMessage = "Error copying file: ${e.message}")
+            copySuccess = false
         }
-        return currentFileCopiedBytes
+        totalCopiedBytes += currentFileCopiedBytes
+        return copySuccess
     }
 
     private fun removeFileIfRequired(sourceUri: Uri, keepOriginal: Boolean) {
