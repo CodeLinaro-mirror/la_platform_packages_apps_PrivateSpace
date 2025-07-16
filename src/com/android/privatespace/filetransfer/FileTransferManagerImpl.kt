@@ -28,7 +28,6 @@ import com.android.privatespace.StorageHelperImpl
 import java.io.FileNotFoundException
 import java.io.IOException
 import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.launch
 
 /**
  * An object responsible for transferring selected files to the current and removing the original
@@ -69,12 +68,11 @@ class FileTransferManagerImpl(
                 context,
                 uris,
                 { uri, e ->
-                    logAndMarkError(
-                        logMessage =
-                            "calculateTotalSize: Unable to get the file size for the uri $uri",
-                        exception = e,
+                    Log.e(
+                        TAG,
+                        "calculateTotalSize: Unable to get the file size for the uri $uri",
+                        e,
                     )
-                    scope.launch { updateTransferState(keepOriginal, transferInProgress = false) }
                 },
             )
 

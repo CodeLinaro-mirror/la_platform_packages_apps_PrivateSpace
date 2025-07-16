@@ -37,12 +37,12 @@ class FilesLoggingDetails {
 
     private val _failedFileDetails = mutableListOf<FailedFileDetails>()
 
-    fun addSuccessFilesDetails(mimeType: String, sizeBytes: Long) {
+    fun addSuccessFileDetails(sizeBytes: Long, mimeType: String) {
         totalSuccessFilesSize += sizeBytes
         _successFilesMimeTypes.add(mimeType)
     }
 
-    fun addFailedFilesDetails(sizeBytes: Long, errorCode: Int, mimeType: String) {
+    fun addFailedFileDetails(errorCode: Int, sizeBytes: Long, mimeType: String? = null) {
         totalFailedFilesSize += sizeBytes
         _failedFileDetails.add(FailedFileDetails(errorCode, mimeType))
     }
@@ -51,7 +51,7 @@ class FilesLoggingDetails {
      * A data class to hold specific details for a file that failed to transfer.
      *
      * @param errorCode The error code associated with the failure.
-     * @param mimeType The MIME type of the file that failed.
+     * @param mimeType The MIME type of the file that failed. If null, the MIME type is unknown.
      */
-    data class FailedFileDetails(val errorCode: Int, val mimeType: String)
+    data class FailedFileDetails(val errorCode: Int, val mimeType: String?)
 }

@@ -16,9 +16,7 @@
 
 package com.android.privatespace.logging
 
-import android.util.proto.ProtoOutputStream
 import com.android.privatespace.PrivateSpaceStatsLog
-import com.android.privatespace.logging.FilesLoggingDetails.FailedFileDetails
 
 /**
  * A utility object for logging the results of file transfer operations to the Private Space. It
@@ -66,12 +64,17 @@ object FileTransferResultLogger {
                 filesLoggingDetails.totalSuccessFilesSize
             ),
             /* total_failure_files_size_bucket */ totalFailureFilesSizeBucket,
-            /* repeated_failed_file_details */ serializeFailedFileDetails(
-                filesLoggingDetails.failedFileDetails
-            ),
-            /* success_file_mime_types */ getSuccessMimeTypeCategories(
-                filesLoggingDetails.successFileMimeTypes
-            ),
+            /* failed_file_error_codes */ filesLoggingDetails.failedFileDetails
+                .map { it.errorCode }
+                .toIntArray(),
+            /* failed_file_mime_types */
+            filesLoggingDetails.failedFileDetails
+                .map { MimeTypeConverter.getMimeTypeCategory(it.mimeType) }
+                .toIntArray(),
+            /* success_file_mime_types */
+            filesLoggingDetails.successFileMimeTypes
+                .map { MimeTypeConverter.getMimeTypeCategory(it) }
+                .toIntArray(),
             /* notification_event */ 0,
             // TODO(b/400696164): Implement duration calculation.
             /* duration_ms */ 0,
@@ -98,58 +101,11 @@ object FileTransferResultLogger {
             /* total_failure_files_size_bucket */ FileSizeBucketConverter.getFileSizeBucket(
                 totalBytes
             ),
-            /* repeated_failed_file_details */ null,
+            /* failed_file_error_codes */ null,
+            /* failed_file_mime_types */ null,
             /* success_file_mime_types */ null,
             /* notification_event */ 0,
             /* duration_ms */ 0,
         )
-    }
-
-    /**
-     * Converts a list of MIME type strings into an array of their corresponding integer categories.
-     *
-     * @param successFilesMimeTypes A list of MIME type strings for successfully transferred files.
-     * @return An [IntArray] of MIME type categories, or null if the input list is empty.
-     */
-    private fun getSuccessMimeTypeCategories(successFilesMimeTypes: List<String>): IntArray? {
-        return if (successFilesMimeTypes.isEmpty()) null
-        else
-            successFilesMimeTypes
-                .stream()
-                .mapToInt { mimeType -> MimeTypeConverter.getMimeTypeCategory(mimeType) }
-                .toArray()
-    }
-
-    /**
-     * Serializes a list of [FailedFileDetails] into a byte array using ProtoOutputStream. This is
-     * necessary because there is no direct way to reference the nested atom definition.
-     *
-     * @param failedFileDetails The list of details for files that failed to transfer.
-     * @return A [ByteArray] representing the serialized protobuf message, or null if the list is
-     *   empty.
-     */
-    private fun serializeFailedFileDetails(failedFileDetails: List<FailedFileDetails>): ByteArray? {
-        if (failedFileDetails.isEmpty()) {
-            return null
-        }
-        val proto = ProtoOutputStream()
-        failedFileDetails.forEach { details ->
-            // Create the nested FailedFileDetails proto.
-            val detailsProto = ProtoOutputStream()
-            detailsProto.write(
-                ProtoOutputStream.FIELD_COUNT_SINGLE or ProtoOutputStream.FIELD_TYPE_ENUM or 1,
-                details.errorCode,
-            )
-            detailsProto.write(
-                ProtoOutputStream.FIELD_COUNT_SINGLE or ProtoOutputStream.FIELD_TYPE_ENUM or 2,
-                MimeTypeConverter.getMimeTypeCategory(details.mimeType),
-            )
-            // Add the nested proto as a repeated message field to the outer proto.
-            proto.write(
-                ProtoOutputStream.FIELD_COUNT_REPEATED or ProtoOutputStream.FIELD_TYPE_MESSAGE or 1,
-                detailsProto.bytes,
-            )
-        }
-        return proto.bytes
     }
 }

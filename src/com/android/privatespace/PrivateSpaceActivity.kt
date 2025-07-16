@@ -121,7 +121,7 @@ class PrivateSpaceActivity : ComponentActivity() {
                 putExtra(Intent.EXTRA_LOCAL_ONLY, true)
                 putExtra(
                     DocumentsContract.EXTRA_EXCLUDED_USERS,
-                    intArrayOf(applicationContext.userId),
+                    arrayListOf(applicationContext.user),
                 )
             }
         documentPickerLauncher.launch(intent)
