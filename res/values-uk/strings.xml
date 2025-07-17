@@ -17,6 +17,8 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Приватний простір"</string>
+    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
+    <skip />
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Додати файли"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Установити додатки"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Перемістити чи скопіювати файли?"</string>
@@ -41,7 +43,7 @@
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"Ви можете спробувати перемістити файли ще раз"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"Триває копіювання файлів"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"Триває переміщення файлів"</string>
-    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Коли це буде зроблено, ви зможете скопіювати або перемістити інші файли"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Коли цей процес завершиться, ви зможете скопіювати або перемістити інші файли"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"Не вдалося скопіювати файли"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"Не вдалося перемістити файли"</string>
     <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Загальний розмір файлів завеликий"</string>

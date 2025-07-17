@@ -17,6 +17,8 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"私人空間"</string>
+    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
+    <skip />
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"新增檔案"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"安裝應用程式"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"要移動或複製檔案嗎？"</string>
@@ -39,9 +41,9 @@
     <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"無法移動部分檔案"</string>
     <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"你可以嘗試再次複製檔案"</string>
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"你可以嘗試再次移動檔案"</string>
-    <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"仍在複製檔案"</string>
+    <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"檔案複製進行中"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"仍在移動檔案"</string>
-    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"完成轉移後，你可以複製或移動更多檔案"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"完成後，你可以複製或移動更多檔案"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"無法複製檔案"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"無法移動檔案"</string>
     <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"檔案總大小超過上限"</string>
@@ -50,7 +52,7 @@
     <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"你每次最多只可複製或移動 100 個檔案"</string>
     <string name="filetransfer_notification_transfer_error_title" msgid="8560198738417942070">"無法新增檔案"</string>
     <string name="filetransfer_notification_insufficient_storage_error_message" msgid="1077849452734339820">"你沒有足夠的裝置儲存空間"</string>
-    <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"確定"</string>
+    <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"好"</string>
     <string name="filetransfer_notification_not_enough_storage_error_action" msgid="4568585891334469685">"騰出空間"</string>
     <string name="filetransfer_error_toast_cannot_transfer_from_same_user" msgid="5123007665712006029">"無法從「私人空間」複製或移動檔案"</string>
     <string name="filetransfer_notification_incomplete_copy_transfer_title" msgid="1761733378089621286">"無法複製部分檔案"</string>

@@ -17,6 +17,8 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Eremu pribatua"</string>
+    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
+    <skip />
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Gehitu fitxategiak"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Instalatu aplikazioak"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Fitxategiak mugitu edo kopiatu nahi dituzu?"</string>
@@ -45,9 +47,9 @@
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"Ezin izan dira kopiatu fitxategiak"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"Ezin izan dira mugitu fitxategiak"</string>
     <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Fitxategien guztizko tamaina handiegia da"</string>
-    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"2 GB gehienez kopiatu edo mugi ditzakezu aldi berean"</string>
+    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"Gehienez 2 GB kopiatu edo mugi ditzakezu aldi berean"</string>
     <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"Fitxategi gehiegi hautatu dituzu"</string>
-    <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"100 fitxategi gehienez kopiatu edo mugi ditzakezu aldi berean"</string>
+    <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"Gehienez 100 fitxategi kopiatu edo mugi ditzakezu aldi berean"</string>
     <string name="filetransfer_notification_transfer_error_title" msgid="8560198738417942070">"Ezin dira gehitu fitxategiak"</string>
     <string name="filetransfer_notification_insufficient_storage_error_message" msgid="1077849452734339820">"Ez duzu behar adina biltegiratze gailuan"</string>
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"Ados"</string>

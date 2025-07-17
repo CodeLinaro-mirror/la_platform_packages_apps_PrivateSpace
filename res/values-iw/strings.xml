@@ -17,6 +17,8 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"מרחב פרטי"</string>
+    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
+    <skip />
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"הוספת קבצים"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"התקנת אפליקציות"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"להעביר או להעתיק את הקבצים?"</string>
@@ -39,12 +41,12 @@
     <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"לא ניתן להעביר חלק מהקבצים"</string>
     <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"אפשר לנסות להעתיק את הקבצים שוב"</string>
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"אפשר לנסות להעביר את הקבצים שוב"</string>
-    <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"הקבצים עדיין בתהליך העתקה"</string>
+    <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"המערכת עדיין מעתיקה קבצים"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"הקבצים עדיין בתהליך העברה"</string>
-    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"כשהפעולה תסתיים, תהיה לך אפשרות להעתיק או להעביר קבצים נוספים"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"כשהיא תסיים אפשר יהיה להעתיק או להעביר עוד קבצים"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"לא הייתה אפשרות להעתיק את הקבצים"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"לא הייתה אפשרות להעביר את הקבצים"</string>
-    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"הגודל הכולל של הקבצים גדול מדי"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"הגודל של כל הקבצים ביחד חורג מהמכסה"</string>
     <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"‏אפשר להעתיק או להעביר רק עד 2GB בכל פעם"</string>
     <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"בחרת יותר מדי קבצים"</string>
     <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"אפשר להעתיק או להעביר רק עד 100 קבצים בכל פעם"</string>

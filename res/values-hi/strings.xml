@@ -17,10 +17,12 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"प्राइवेट स्पेस"</string>
+    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
+    <skip />
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"फ़ाइलें जोड़ें"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"ऐप्लिकेशन इंस्टॉल करें"</string>
-    <string name="move_files_dialog_title" msgid="4288920082565374705">"क्या आपको फ़ाइलें ट्रांसफ़र या कॉपी करनी हैं?"</string>
-    <string name="move_files_dialog_summary" msgid="5669539681627056766">"अगर इन फ़ाइलों को प्राइवेट स्पेस में ट्रांसफ़र किया जाता है, तो ये ओरिजनल फ़ोल्डर से हट जाएंगी"</string>
+    <string name="move_files_dialog_title" msgid="4288920082565374705">"फ़ाइलों को ट्रांसफ़र करना हैं या कॉपी करना है?"</string>
+    <string name="move_files_dialog_summary" msgid="5669539681627056766">"प्राइवेट स्पेस में ट्रांसफ़र करने का विकल्प चुनने पर, फ़ाइलें ओरिजनल फ़ोल्डर से हट जाएंगी"</string>
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"ट्रांसफ़र करें"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"कॉपी करें"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"रद्द करें"</string>
@@ -39,15 +41,15 @@
     <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"कुछ फ़ाइलों को मूव नहीं किया जा सकता"</string>
     <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"अपनी फ़ाइलों को फिर से कॉपी करें"</string>
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"अपनी फ़ाइलों को फिर से मूव करने की कोशिश करें"</string>
-    <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"फ़ाइलें अब भी कॉपी की जा रहीं हैं"</string>
+    <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"फ़ाइलें अब भी कॉपी की जा रही हैं"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"फ़ाइलें अब भी ट्रांसफ़र की जा रही हैं"</string>
-    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"इसके बाद, ज़्यादा फ़ाइलों को कॉपी या ट्रांसफ़र किया जा सकता है"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"प्रोसेस पूरा होने के बाद, और फ़ाइलों को कॉपी या ट्रांसफ़र किया जा सकेगा"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"फ़ाइलों को कॉपी नहीं किया जा सकता"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"फ़ाइलों को ट्रांसफ़र नहीं किया जा सकता"</string>
     <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"फ़ाइल का साइज़ बहुत ज़्यादा बड़ा है"</string>
     <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"एक बार में सिर्फ़ 2 जीबी तक की फ़ाइलें कॉपी या मूव की जा सकती हैं"</string>
     <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"बहुत ज़्यादा फाइलें चुन ली गई हैं"</string>
-    <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"एक बार में सिर्फ़ 100 फ़ाइलें कॉपी या मूव की जा सकती हैं"</string>
+    <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"एक बार में ज़्यादा से ज़्यादा 100 फाइलों को कॉपी या मूव किया जा सकता है"</string>
     <string name="filetransfer_notification_transfer_error_title" msgid="8560198738417942070">"फ़ाइलें नहीं जोड़ी जा सकतीं"</string>
     <string name="filetransfer_notification_insufficient_storage_error_message" msgid="1077849452734339820">"आपके डिवाइस में ज़रूरत के मुताबिक स्टोरेज नहीं है"</string>
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"ठीक है"</string>

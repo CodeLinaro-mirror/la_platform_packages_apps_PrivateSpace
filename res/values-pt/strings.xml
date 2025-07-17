@@ -17,10 +17,12 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Espaço privado"</string>
+    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
+    <skip />
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Adicionar arquivos"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Instalar apps"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Mover ou copiar arquivos?"</string>
-    <string name="move_files_dialog_summary" msgid="5669539681627056766">"Se você mover esses arquivos para seu Espaço Privado, eles serão removidos das pastas originais"</string>
+    <string name="move_files_dialog_summary" msgid="5669539681627056766">"Se você mover esses arquivos para seu espaço privado, eles serão removidos das pastas originais"</string>
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Mover"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Copiar"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Cancelar"</string>
@@ -44,7 +46,7 @@
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Você poderá copiar ou mover mais arquivos depois que o processo for concluído"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"Não foi possível copiar os arquivos"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"Não foi possível mover os arquivos"</string>
-    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"O tamanho total do arquivo é muito grande"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Tamanho total muito grande"</string>
     <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"Só é possível copiar ou mover até 2 GB por vez"</string>
     <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"Muitos arquivos selecionados"</string>
     <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"Só é possível copiar ou mover até 100 arquivos por vez"</string>

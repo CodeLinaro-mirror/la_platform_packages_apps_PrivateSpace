@@ -17,6 +17,8 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Privatni prostor"</string>
+    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
+    <skip />
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Dodajte datoteke"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Instalirajte aplikacije"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Želite li premjestiti ili kopirati datoteke?"</string>
@@ -41,7 +43,7 @@
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"Možete pokušati ponovo premjestiti datoteke"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"Datoteke se i dalje kopiraju"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"Datoteke se i dalje premještaju"</string>
-    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Kad to učinite, možete kopirati ili premjestiti više datoteka"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Kad kopiranje završi, možete kopirati ili premjestiti druge datoteke"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"Kopiranje datoteka nije uspjelo"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"Premještanje datoteka nije uspjelo"</string>
     <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Ukupna veličina datoteka je prevelika"</string>

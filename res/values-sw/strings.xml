@@ -17,6 +17,8 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Sehemu ya Faragha"</string>
+    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
+    <skip />
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Weka faili"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Weka programu"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Ungependa kuhamisha au kunakili faili?"</string>
@@ -44,7 +46,7 @@
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Unaweza kunakili au kuhamisha faili zaidi baada ya kukamilisha hii"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"Imeshindwa kunakili faili"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"Imeshindwa kuhamisha faili"</string>
-    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Jumla ya ukubwa wa faili ni kubwa mno"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Faili ni kubwa mno"</string>
     <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"Unaweza tu kuhamisha au kunakili faili zenye ukubwa wa hadi GB 2 kwa wakati moja"</string>
     <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"Umechagua faili nyingi mno"</string>
     <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"Unaweza tu kuhamisha au kunakili hadi faili 100 kwa wakati moja"</string>
