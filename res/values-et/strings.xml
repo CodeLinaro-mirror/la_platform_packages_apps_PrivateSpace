@@ -29,9 +29,9 @@
     <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# fail on kopeeritud}other{# faili on kopeeritud}}"</string>
     <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# fail on teisaldatud}other{# faili on teisaldatud}}"</string>
     <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Teie valitud fail kopeeritakse teie privaatsesse ruumi.}other{Teie valitud failid kopeeritakse teie privaatsesse ruumi.}}"</string>
-    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Teie valitud fail teisaldatakse teie privaatsesse ruumi}other{Teie valitud failid teisaldatakse teie privaatsesse ruumi}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Teie valitud fail teisaldatakse teie privaatsesse ruumi.}other{Teie valitud failid teisaldatakse teie privaatsesse ruumi.}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Teie valitud fail kopeeriti teie privaatsesse ruumi}other{Teie valitud failid kopeeriti teie privaatsesse ruumi}}"</string>
-    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Teie valitud fail teisaldati teie privaatsesse ruumi}other{Teie valitud failid teisaldati teie privaatsesse ruumi}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Teie valitud fail teisaldati teie privaatsesse ruumi.}other{Teie valitud failid teisaldati teie privaatsesse ruumi.}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Kuva failid"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Failiedastuse märguanded"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Kui kopeerite või teisaldate failid oma privaatsesse ruumi, on teil võimalik saada märguandeid, mis annavad teavet edenemise kohta"</string>
