@@ -17,6 +17,8 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ"</string>
+    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
+    <skip />
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"ਫ਼ਾਈਲਾਂ ਸ਼ਾਮਲ ਕਰੋ"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"ਐਪਾਂ ਸਥਾਪਤ ਕਰੋ"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"ਕੀ ਫ਼ਾਈਲਾਂ ਨੂੰ ਲਿਜਾਉਣਾ ਜਾਂ ਕਾਪੀ ਕਰਨਾ ਹੈ?"</string>
@@ -28,7 +30,7 @@
     <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{# ਫ਼ਾਈਲ ਨੂੰ ਲਿਜਾਇਆ ਜਾ ਰਿਹਾ ਹੈ}one{# ਫ਼ਾਈਲ ਨੂੰ ਲਿਜਾਇਆ ਜਾ ਰਿਹਾ ਹੈ}other{# ਫ਼ਾਈਲਾਂ ਨੂੰ ਲਿਜਾਇਆ ਜਾ ਰਿਹਾ ਹੈ}}"</string>
     <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# ਫ਼ਾਈਲ ਨੂੰ ਕਾਪੀ ਕੀਤਾ ਗਿਆ}one{# ਫ਼ਾਈਲ ਨੂੰ ਕਾਪੀ ਕੀਤਾ ਗਿਆ}other{# ਫ਼ਾਈਲਾਂ ਨੂੰ ਕਾਪੀ ਕੀਤਾ ਗਿਆ}}"</string>
     <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# ਫ਼ਾਈਲ ਨੂੰ ਲਿਜਾਇਆ ਗਿਆ}one{# ਫ਼ਾਈਲ ਨੂੰ ਲਿਜਾਇਆ ਗਿਆ}other{# ਫ਼ਾਈਲਾਂ ਨੂੰ ਲਿਜਾਇਆ ਗਿਆ}}"</string>
-    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{ਤੁਹਾਡੀ ਚੁਣੀ ਗਈ ਫ਼ਾਈਲ ਨੂੰ ਤੁਹਾਡੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ \'ਤੇ ਕਾਪੀ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ}one{ਤੁਹਾਡੀ ਚੁਣੀ ਗਈ ਫ਼ਾਈਲ ਨੂੰ ਤੁਹਾਡੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ \'ਤੇ ਕਾਪੀ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ}other{ਤੁਹਾਡੀਆਂ ਚੁਣੀਆਂ ਗਈਆਂ ਫ਼ਾਈਲਾਂ ਨੂੰ ਤੁਹਾਡੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ \'ਤੇ ਕਾਪੀ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{ਤੁਹਾਡੀ ਚੁਣੀ ਗਈ ਫ਼ਾਈਲ ਨੂੰ ਤੁਹਾਡੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ ਵਿੱਚ ਕਾਪੀ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ}one{ਤੁਹਾਡੀ ਚੁਣੀ ਗਈ ਫ਼ਾਈਲ ਨੂੰ ਤੁਹਾਡੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ ਵਿੱਚ ਕਾਪੀ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ}other{ਤੁਹਾਡੀਆਂ ਚੁਣੀਆਂ ਗਈਆਂ ਫ਼ਾਈਲਾਂ ਨੂੰ ਤੁਹਾਡੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ ਵਿੱਚ ਕਾਪੀ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ}}"</string>
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{ਤੁਹਾਡੀ ਚੁਣੀ ਗਈ ਫ਼ਾਈਲ ਨੂੰ ਤੁਹਾਡੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ \'ਤੇ ਲਿਜਾਇਆ ਜਾ ਰਿਹਾ ਹੈ}one{ਤੁਹਾਡੀ ਚੁਣੀ ਗਈ ਫ਼ਾਈਲ ਨੂੰ ਤੁਹਾਡੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ \'ਤੇ ਲਿਜਾਇਆ ਜਾ ਰਿਹਾ ਹੈ}other{ਤੁਹਾਡੀਆਂ ਚੁਣੀਆਂ ਗਈਆਂ ਫ਼ਾਈਲਾਂ ਨੂੰ ਤੁਹਾਡੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ \'ਤੇ ਲਿਜਾਇਆ ਜਾ ਰਿਹਾ ਹੈ}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{ਤੁਹਾਡੀ ਚੁਣੀ ਗਈ ਫ਼ਾਈਲ ਨੂੰ ਤੁਹਾਡੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ \'ਤੇ ਕਾਪੀ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ}one{ਤੁਹਾਡੀ ਚੁਣੀ ਗਈ ਫ਼ਾਈਲ ਨੂੰ ਤੁਹਾਡੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ \'ਤੇ ਕਾਪੀ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ}other{ਤੁਹਾਡੀਆਂ ਚੁਣੀਆਂ ਗਈਆਂ ਫ਼ਾਈਲਾਂ ਨੂੰ ਤੁਹਾਡੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ \'ਤੇ ਕਾਪੀ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{ਤੁਹਾਡੀ ਚੁਣੀ ਗਈ ਫ਼ਾਈਲ ਨੂੰ ਤੁਹਾਡੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ \'ਤੇ ਲਿਜਾਇਆ ਗਿਆ}one{ਤੁਹਾਡੀ ਚੁਣੀ ਗਈ ਫ਼ਾਈਲ ਨੂੰ ਤੁਹਾਡੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ \'ਤੇ ਲਿਜਾਇਆ ਗਿਆ}other{ਤੁਹਾਡੀਆਂ ਚੁਣੀਆਂ ਗਈਆਂ ਫ਼ਾਈਲਾਂ ਨੂੰ ਤੁਹਾਡੀ ਪ੍ਰਾਈਵੇਟ ਸਪੇਸ \'ਤੇ ਲਿਜਾਇਆ ਗਿਆ}}"</string>
@@ -45,7 +47,7 @@
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"ਫ਼ਾਈਲਾਂ ਨੂੰ ਕਾਪੀ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"ਫ਼ਾਈਲਾਂ ਨੂੰ ਲਿਜਾਇਆ ਨਹੀਂ ਜਾ ਸਕਿਆ"</string>
     <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"ਫ਼ਾਈਲ ਦਾ ਕੁੱਲ ਆਕਾਰ ਬਹੁਤ ਜ਼ਿਆਦਾ ਵੱਡਾ ਹੈ"</string>
-    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"ਤੁਸੀਂ ਇੱਕ ਵਾਰ ਵਿੱਚ ਸਿਰਫ਼ 2 GB ਤੱਕ ਕਾਪੀ ਕਰ ਜਾਂ ਲਿਜਾ ਸਕਦੇ ਹੋ"</string>
+    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"ਤੁਸੀਂ ਇੱਕ ਵਾਰ ਵਿੱਚ ਸਿਰਫ਼ 2 GB ਤੱਕ ਕਾਪੀ ਕਰ ਸਕਦੇ ਹੋ ਜਾਂ ਇੱਕ ਤੋਂ ਦੂਜੀ ਥਾਂ \'ਤੇ ਲਿਜਾ ਸਕਦੇ ਹੋ"</string>
     <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"ਬਹੁਤ ਸਾਰੀਆਂ ਫ਼ਾਈਲਾਂ ਚੁਣੀਆਂ ਗਈਆਂ"</string>
     <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"ਤੁਸੀਂ ਇੱਕ ਵਾਰ ਵਿੱਚ ਸਿਰਫ਼ 100 ਫ਼ਾਈਲਾਂ ਤੱਕ ਕਾਪੀ ਕਰ ਜਾਂ ਲਿਜਾ ਸਕਦੇ ਹੋ"</string>
     <string name="filetransfer_notification_transfer_error_title" msgid="8560198738417942070">"ਫ਼ਾਈਲਾਂ ਨੂੰ ਸ਼ਾਮਲ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ"</string>

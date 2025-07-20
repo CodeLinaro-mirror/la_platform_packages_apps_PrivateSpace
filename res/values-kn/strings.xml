@@ -17,19 +17,21 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್"</string>
+    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
+    <skip />
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"ಫೈಲ್‌ಗಳನ್ನು ಸೇರಿಸಿ"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ"</string>
-    <string name="move_files_dialog_title" msgid="4288920082565374705">"ಫೈಲ್‌ಗಳನ್ನು ಸರಿಸಬೇಕೆ ಅಥವಾ ಕಾಪಿ ಮಾಡಬೇಕೆ?"</string>
-    <string name="move_files_dialog_summary" msgid="5669539681627056766">"ನೀವು ಈ ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಸರಿಸಿದರೆ, ಅವುಗಳನ್ನು ಅವುಗಳ ಮೂಲ ಫೋಲ್ಡರ್‌ಗಳಿಂದ ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ"</string>
-    <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"ಸರಿಸಿ"</string>
+    <string name="move_files_dialog_title" msgid="4288920082565374705">"ಫೈಲ್‌ಗಳನ್ನು ಮೂವ್ ಮಾಡಬೇಕೆ ಅಥವಾ ಕಾಪಿ ಮಾಡಬೇಕೆ?"</string>
+    <string name="move_files_dialog_summary" msgid="5669539681627056766">"ನೀವು ಈ ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಮೂವ್ ಮಾಡಿದರೆ, ಅವುಗಳನ್ನು ಅವುಗಳ ಮೂಲ ಫೋಲ್ಡರ್‌ಗಳಿಂದ ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ"</string>
+    <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"ಮೂವ್"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"ಕಾಪಿ ಮಾಡಿ"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"ರದ್ದುಮಾಡಿ"</string>
     <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{# ಫೈಲ್ ಅನ್ನು ಕಾಪಿ ಮಾಡಲಾಗುತ್ತಿದೆ}one{# ಫೈಲ್‌ಗಳನ್ನು ಕಾಪಿ ಮಾಡಲಾಗುತ್ತಿದೆ}other{# ಫೈಲ್‌ಗಳನ್ನು ಕಾಪಿ ಮಾಡಲಾಗುತ್ತಿದೆ}}"</string>
-    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{# ಫೈಲ್ ಅನ್ನು ಸರಿಸಲಾಗುತ್ತಿದೆ}one{# ಫೈಲ್‌ಗಳನ್ನು ಸರಿಸಲಾಗುತ್ತಿದೆ}other{# ಫೈಲ್‌ಗಳನ್ನು ಸರಿಸಲಾಗುತ್ತಿದೆ}}"</string>
+    <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{# ಫೈಲ್ ಅನ್ನು ಮೂವ್ ಮಾಡಲಾಗುತ್ತಿದೆ}one{# ಫೈಲ್‌ಗಳನ್ನು ಮೂವ್ ಮಾಡಲಾಗುತ್ತಿದೆ}other{# ಫೈಲ್‌ಗಳನ್ನು ಮೂವ್ ಮಾಡಲಾಗುತ್ತಿದೆ}}"</string>
     <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# ಫೈಲ್ ಅನ್ನು ಕಾಪಿ ಮಾಡಲಾಗಿದೆ}one{# ಫೈಲ್‌ಗಳನ್ನು ಕಾಪಿ ಮಾಡಲಾಗಿದೆ}other{# ಫೈಲ್‌ಗಳನ್ನು ಕಾಪಿ ಮಾಡಲಾಗಿದೆ}}"</string>
     <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# ಫೈಲ್ ಅನ್ನು ಸರಿಸಲಾಗಿದೆ}one{# ಫೈಲ್‌ಗಳನ್ನು ಸರಿಸಲಾಗಿದೆ}other{# ಫೈಲ್‌ಗಳನ್ನು ಸರಿಸಲಾಗಿದೆ}}"</string>
     <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{ನೀವು ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್ ಅನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಕಾಪಿ ಮಾಡಲಾಗುತ್ತಿದೆ}one{ನೀವು ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಕಾಪಿ ಮಾಡಲಾಗುತ್ತಿದೆ}other{ನೀವು ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಕಾಪಿ ಮಾಡಲಾಗುತ್ತಿದೆ}}"</string>
-    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{ನೀವು ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್ ಅನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಸರಿಸಲಾಗುತ್ತಿದೆ}one{ನೀವು ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಸರಿಸಲಾಗುತ್ತಿದೆ}other{ನೀವು ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಸರಿಸಲಾಗುತ್ತಿದೆ}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{ನೀವು ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್ ಅನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಮೂವ್ ಮಾಡಲಾಗುತ್ತಿದೆ}one{ನೀವು ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಮೂವ್ ಮಾಡಲಾಗುತ್ತಿದೆ}other{ನೀವು ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಮೂವ್ ಮಾಡಲಾಗುತ್ತಿದೆ}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{ನೀವು ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್ ಅನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಕಾಪಿ ಮಾಡಲಾಗಿದೆ}one{ನೀವು ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಕಾಪಿ ಮಾಡಲಾಗಿದೆ}other{ನೀವು ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಕಾಪಿ ಮಾಡಲಾಗಿದೆ}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{ನೀವು ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್ ಅನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಸರಿಸಲಾಗಿದೆ}one{ನೀವು ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಸರಿಸಲಾಗಿದೆ}other{ನೀವು ಆಯ್ಕೆಮಾಡಿದ ಫೈಲ್‌ಗಳನ್ನು ನಿಮ್ಮ ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್‌ಗೆ ಸರಿಸಲಾಗಿದೆ}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ಫೈಲ್‌ಗಳನ್ನು ತೋರಿಸಿ"</string>
@@ -40,14 +42,14 @@
     <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"ನಿಮ್ಮ ಫೈಲ್‌ಗಳನ್ನು ಮತ್ತೊಮ್ಮೆ ಕಾಪಿ ಮಾಡಲು ನೀವು ಪ್ರಯತ್ನಿಸಬಹುದು"</string>
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"ನಿಮ್ಮ ಫೈಲ್‌ಗಳನ್ನು ಮತ್ತೆ ಸರಿಸಲು ನೀವು ಪ್ರಯತ್ನಿಸಬಹುದು"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"ಇನ್ನೂ ಫೈಲ್‌ಗಳನ್ನು ಕಾಪಿ ಮಾಡಲಾಗುತ್ತಿದೆ"</string>
-    <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"ಇನ್ನೂ ಫೈಲ್‌ಗಳು ಚಲಿಸುತ್ತಿವೆ"</string>
-    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"ಇದು ಮುಗಿದ ನಂತರ ನೀವು ಹೆಚ್ಚಿನ ಫೈಲ್‌ಗಳನ್ನು ಕಾಪಿ ಮಾಡಬಹುದು ಅಥವಾ ಸರಿಸಬಹುದು"</string>
+    <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"ಇನ್ನೂ ಫೈಲ್‌ಗಳು ಮೂವ್ ಆಗುತ್ತಿವೆ"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"ಇದು ಮುಗಿದ ನಂತರ ನೀವು ಇನ್ನಷ್ಟು ಫೈಲ್‌ಗಳನ್ನು ಕಾಪಿ ಮಾಡಬಹುದು ಅಥವಾ ಮೂವ್ ಮಾಡಬಹುದು"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"ಫೈಲ್‌ಗಳನ್ನು ಕಾಪಿ ಮಾಡುಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"ಫೈಲ್‌ಗಳನ್ನು ಸರಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ"</string>
     <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"ಒಟ್ಟು ಫೈಲ್ ಗಾತ್ರವು ತುಂಬಾ ದೊಡ್ಡದಾಗಿದೆ."</string>
-    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"ನೀವು ಒಮ್ಮೆಗೆ 2 GB ವರೆಗೆ ಮಾತ್ರ ಕಾಪಿ ಮಾಡಬಹುದು ಅಥವಾ ಸರಿಸಬಹುದು"</string>
+    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"ನೀವು ಒಂದು ಬಾರಿಗೆ 2 GB ವರೆಗೆ ಮಾತ್ರ ಕಾಪಿ ಮಾಡಬಹುದು ಅಥವಾ ಮೂವ್ ಮಾಡಬಹುದು"</string>
     <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"ಹಲವಾರು ಫೈಲ್‌ಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಲಾಗಿದೆ"</string>
-    <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"ನೀವು ಒಮ್ಮೆಗೆ 100 ಫೈಲ್‌ಗಳನ್ನು ಮಾತ್ರ ಕಾಪಿ ಮಾಡಬಹುದು ಅಥವಾ ಸರಿಸಬಹುದು"</string>
+    <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"ನೀವು ಒಂದು ಬಾರಿಗೆ 100 ಫೈಲ್‌ಗಳನ್ನು ಮಾತ್ರ ಕಾಪಿ ಮಾಡಬಹುದು ಅಥವಾ ಮೂವ್ ಮಾಡಬಹುದು"</string>
     <string name="filetransfer_notification_transfer_error_title" msgid="8560198738417942070">"ಫೈಲ್‌ಗಳನ್ನು ಸೇರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ"</string>
     <string name="filetransfer_notification_insufficient_storage_error_message" msgid="1077849452734339820">"ನೀವು ಸಾಕಾಗುವಷ್ಟು ಸಾಧನದ ಸ್ಟೋರೇಜ್ ಅನ್ನು ಹೊಂದಿಲ್ಲ"</string>
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"ಸರಿ"</string>

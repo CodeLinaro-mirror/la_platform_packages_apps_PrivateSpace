@@ -17,6 +17,8 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"비공개 스페이스"</string>
+    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
+    <skip />
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"파일 추가"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"앱 설치"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"파일을 이동하거나 복사하시겠습니까?"</string>

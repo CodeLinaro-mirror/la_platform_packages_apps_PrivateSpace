@@ -17,11 +17,13 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Құпия кеңістік"</string>
+    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
+    <skip />
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Файлдарды қосу"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Қолданбаларды орнату"</string>
-    <string name="move_files_dialog_title" msgid="4288920082565374705">"Файлдарды жылжыту керек пе немесе көшіру керек пе?"</string>
-    <string name="move_files_dialog_summary" msgid="5669539681627056766">"Бұл файлдарды құпия кеңістікке жылжытсаңыз, олар бастапқы қалталарынан жойылады."</string>
-    <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Жылжыту"</string>
+    <string name="move_files_dialog_title" msgid="4288920082565374705">"Файлдарды тасымалдау керек пе немесе көшіру керек пе?"</string>
+    <string name="move_files_dialog_summary" msgid="5669539681627056766">"Бұл файлдарды құпия кеңістікке тасымалдасаңыз, олар бастапқы қалталарынан жойылады."</string>
+    <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Тасымалдау"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Көшіру"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Бас тарту"</string>
     <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{# файл көшіріліп жатыр}other{# файл көшіріліп жатыр}}"</string>
@@ -44,7 +46,7 @@
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Аяқталған кезде, тағы файл көшіруге не тасымалдауға болады."</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"Файлдар көшірілмеді"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"Файлдар тасымалданбады"</string>
-    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Жалпы файл өлшемі тым көп"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Файлдардың жалпы өлшемі тым үлкен"</string>
     <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"Бір уақытта тек 2 ГБ-қа дейін көшіруге не тасымалдауға болады."</string>
     <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"Тым көп файл таңдалды"</string>
     <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"Бір уақытта тек 100 файлға дейін көшіруге не тасымалдауға болады."</string>

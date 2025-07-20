@@ -17,6 +17,8 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"निजी स्पेस"</string>
+    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
+    <skip />
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"फाइलहरू हाल्नुहोस्"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"एपहरू इन्स्टल गर्नुहोस्"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"फाइलहरू सार्ने वा कपी गर्ने हो?"</string>
@@ -41,7 +43,7 @@
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"तपाईं फाइलहरू फेरि सारी हेर्न सक्नुहुन्छ"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"फाइलहरू अझै पनि कपी गरिँदै छन्"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"फाइलहरू अझै पनि सारिँदै छन्"</string>
-    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"यो कार्य पूरा भएपछि तपाईं फाइलहरू कपी गर्न वा सार्न सक्नुहुन्छ"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"यो कार्य पूरा भएपछि तपाईं थप फाइल कपी गर्न वा सार्न सक्नुहुन्छ"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"फाइलहरू कपी गर्न सकिएन"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"फाइलहरू सार्न सकिएन"</string>
     <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"फाइलहरूको कुल आकार अत्यन्तै बढी छ"</string>

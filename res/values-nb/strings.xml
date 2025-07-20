@@ -17,6 +17,8 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Privat område"</string>
+    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
+    <skip />
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Legg til filer"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Installer apper"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Vil du flytte eller kopiere filene?"</string>
@@ -44,7 +46,7 @@
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Du kan kopiere eller flytte flere filer når dette er gjort"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"Kunne ikke kopiere filene"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"Kunne ikke flytte filene"</string>
-    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Den totale filstørrelsen er for stor"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Filen(e) er for stor(e)"</string>
     <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"Du kan bare kopiere eller flytte opptil 2 GB om gangen"</string>
     <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"Du har valgt for mange filer"</string>
     <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"Du kan bare kopiere eller flytte opptil 100 filer om gangen"</string>

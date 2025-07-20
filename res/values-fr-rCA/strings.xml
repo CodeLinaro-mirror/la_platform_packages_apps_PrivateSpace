@@ -17,6 +17,8 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Espace privé"</string>
+    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
+    <skip />
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Ajouter des fichiers"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Installer des applis"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Déplacer ou copier des fichiers?"</string>
@@ -28,10 +30,10 @@
     <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Déplacement de # fichier en cours…}one{Déplacement de # fichier en cours…}many{Déplacement de # de fichiers en cours…}other{Déplacement de # fichiers en cours…}}"</string>
     <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# fichier copié}one{# fichier copié}many{# de fichiers copiés}other{# fichiers copiés}}"</string>
     <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# fichier déplacé}one{# fichier déplacé}many{# de fichiers déplacés}other{# fichiers déplacés}}"</string>
-    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Votre fichier choisi est copié dans votre espace privé}one{Votre fichier choisi est copié dans votre espace privé}many{Vos fichiers choisis sont copiés dans votre espace privé}other{Vos fichiers choisis sont copiés dans votre espace privé}}"</string>
-    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Votre fichier choisi est déplacé vers votre espace privé}one{Votre fichier choisi est déplacé vers votre espace privé}many{Vos fichiers choisis sont déplacés vers votre espace privé}other{Vos fichiers choisis sont déplacés vers votre espace privé}}"</string>
-    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Votre fichier choisi a été copié dans votre espace privé}one{Votre fichier choisi a été copié dans votre espace privé}many{Vos fichiers choisis ont été copiés dans votre espace privé}other{Vos fichiers choisis ont été copiés dans votre espace privé}}"</string>
-    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Votre fichier choisi a été déplacé vers votre espace privé}one{Votre fichier choisi a été déplacé vers votre espace privé}many{Vos fichiers choisis ont été déplacés vers votre espace privé}other{Vos fichiers choisis ont été déplacés vers votre espace privé}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Le fichier que vous avez choisi est copié dans votre espace privé}one{Le fichier que vous avez choisi est copié dans votre espace privé}many{Les fichiers que vous avez choisis sont copiés dans votre espace privé}other{Les fichiers que vous avez choisis sont copiés dans votre espace privé}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Le fichier que vous avez choisi est déplacé vers votre espace privé}one{Le fichier que vous avez choisi est déplacé vers votre espace privé}many{Les fichiers que vous avez choisis sont déplacés vers votre espace privé}other{Les fichiers que vous avez choisis sont déplacés vers votre espace privé}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Le fichier que vous avez choisi a été copié dans votre espace privé}one{Le fichier que vous avez choisi a été copié dans votre espace privé}many{Les fichiers que vous avez choisis ont été copiés dans votre espace privé}other{Les fichiers que vous avez choisis ont été copiés dans votre espace privé}}"</string>
+    <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Le fichier que vous avez choisi a été déplacé vers votre espace privé}one{Le fichier que vous avez choisi a été déplacé vers votre espace privé}many{Les fichiers que vous avez choisis ont été déplacés vers votre espace privé}other{Les fichiers que vous avez choisis ont été déplacés vers votre espace privé}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Afficher les fichiers"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Notifications de transfert de fichiers"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Lorsque vous copiez ou déplacez des fichiers vers votre espace privé, vous pouvez recevoir des notifications vous informant de la progression de l\'opération"</string>
@@ -44,7 +46,7 @@
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Vous pouvez copier ou déplacer d\'autres fichiers lorsque cette action est terminée"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"Impossible de copier les fichiers"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"Impossible de déplacer les fichiers"</string>
-    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"La taille totale du fichier est trop volumineuse"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"La taille totale du fichier est trop grande"</string>
     <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"Vous ne pouvez copier ou déplacer que 2 Go à la fois"</string>
     <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"Trop de fichiers sélectionnés"</string>
     <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"Vous pouvez uniquement copier ou déplacer jusqu\'à 100 fichiers à la fois"</string>

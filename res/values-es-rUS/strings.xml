@@ -17,10 +17,12 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Espacio privado"</string>
+    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
+    <skip />
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Agrega archivos"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Instala apps"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"¿Quieres mover o copiar los archivos?"</string>
-    <string name="move_files_dialog_summary" msgid="5669539681627056766">"Si mueves estos archivos a tu espacio privado, se quitarán de sus carpetas originales"</string>
+    <string name="move_files_dialog_summary" msgid="5669539681627056766">"Si mueves estos archivos a tu espacio privado, se quitarán de las carpetas originales"</string>
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Mover"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Copiar"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Cancelar"</string>
@@ -28,9 +30,9 @@
     <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Moviendo # archivo}many{Moviendo # archivos}other{Moviendo # archivos}}"</string>
     <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# archivo copiado}many{# de archivos copiados}other{# archivos copiados}}"</string>
     <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# archivo movido}many{# de archivos movidos}other{# archivos movidos}}"</string>
-    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Se está copiando el archivo que elegiste en tu espacio privado}many{Se están copiando los archivos que elegiste en tu espacio privado}other{Se están copiando los archivos que elegiste en tu espacio privado}}"</string>
+    <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Se está copiando en tu espacio privado el archivo que elegiste}many{Se están copiando en tu espacio privado los archivos que elegiste}other{Se están copiando en tu espacio privado los archivos que elegiste}}"</string>
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Se está moviendo el archivo que elegiste en tu espacio privado}many{Se están moviendo los archivos que elegiste en tu espacio privado}other{Se están moviendo los archivos que elegiste en tu espacio privado}}"</string>
-    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Se copió el archivo que elegiste en tu espacio privado}many{Se copiaron los archivos que elegiste en tu espacio privado}other{Se copiaron los archivos que elegiste en tu espacio privado}}"</string>
+    <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Se copió en tu espacio privado el archivo que elegiste}many{Se copiaron en tu espacio privado los archivos que elegiste}other{Se copiaron en tu espacio privado los archivos que elegiste}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Se movió el archivo que elegiste a tu espacio privado}many{Se movieron los archivos que elegiste en tu espacio privado}other{Se movieron los archivos que elegiste en tu espacio privado}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Mostrar archivos"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Notificaciones de transferencia de archivos"</string>
@@ -41,10 +43,10 @@
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"Puedes intentar transferir tus archivos de nuevo"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"Aún se están copiando los archivos"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"Aún se están transfiriendo los archivos"</string>
-    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Una vez que lo hagas, podrás copiar o transferir más archivos"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Podrás copiar o mover más archivos cuando se complete"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"No se pudieron copiar los archivos"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"No se pudieron transferir los archivos"</string>
-    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"El tamaño total del archivo es demasiado grande"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"El archivo es demasiado grande"</string>
     <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"Solo puedes copiar o transferir hasta 2 GB a la vez"</string>
     <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"Se seleccionaron demasiados archivos"</string>
     <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"Solo puedes copiar o transferir hasta 100 archivos a la vez"</string>

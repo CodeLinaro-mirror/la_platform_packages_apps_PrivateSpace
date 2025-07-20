@@ -17,6 +17,8 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Ruang Persendirian"</string>
+    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
+    <skip />
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Tambahkan fail"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Pasang apl"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Alihkan atau salin fail?"</string>
@@ -41,7 +43,7 @@
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"Anda boleh cuba mengalihkan fail anda sekali lagi"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"Masih menyalin fail"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"Masih mengalihkan fail"</string>
-    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Anda boleh menyalin atau mengalihkan lagi fail sebaik sahaja proses ini selesai"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Anda boleh menyalin atau mengalihkan fail lagi sebaik sahaja proses ini selesai"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"Tidak dapat menyalin fail"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"Tidak dapat mengalihkan fail"</string>
     <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Saiz jumlah fail terlalu besar"</string>
