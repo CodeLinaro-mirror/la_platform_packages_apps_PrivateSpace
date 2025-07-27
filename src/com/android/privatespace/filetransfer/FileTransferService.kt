@@ -74,7 +74,6 @@ class FileTransferService(
                     notificationsHelper,
                     applicationContext,
                     FileTransferStateRepository,
-                    serviceScope,
                 )
 
             serviceScope.launch {

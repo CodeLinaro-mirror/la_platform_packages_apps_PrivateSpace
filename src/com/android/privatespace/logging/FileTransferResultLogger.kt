@@ -25,34 +25,48 @@ import com.android.privatespace.PrivateSpaceStatsLog
 object FileTransferResultLogger {
 
     /**
-     * Logs a file transfer event that was either a complete success or a partial success.
+     * Logs a file transfer result event.
      *
-     * A transfer is considered a complete success if all selected files were moved without error.
-     * It is a partial success if some files were moved, but others failed.
+     * The final transfer result is determined based on the contents of [filesLoggingDetails]:
+     * - **Success**: If there is at least one successful file transfer and no failures.
+     * - **Failure**: If there are no successful file transfers.
+     * - **Partial Success**: If there are both successful and failed file transfers.
      *
-     * @param operationType The type of operation (move or copy).
-     * @param filesSelectedCount The total number of files the user initially selected to move.
-     * @param filesLoggingDetails An object containing details about the successful and failed
-     *   files, including counts, sizes, and MIME types.
+     * @param keepOriginal Specifies the type of operation: `false` for a move operation, or `true`
+     *   for a copy operation.
+     * @param filesSelectedCount The total number of files the user initially selected to transfer.
+     * @param filesLoggingDetails An object containing aggregated details about the successful and
+     *   failed files, including counts, total sizes, and MIME types.
      */
-    fun logTransferSuccessOrPartialSuccess(
-        operationType: Int,
+    fun logMoveContentResultEvent(
+        keepOriginal: Boolean,
         filesSelectedCount: Int,
         filesLoggingDetails: FilesLoggingDetails,
     ) {
-        val isFullTransferSuccess = filesLoggingDetails.failedFileDetails.isEmpty()
+        val operationType =
+            if (keepOriginal)
+                PrivateSpaceStatsLog
+                    .PRIVATE_SPACE_MOVE_CONTENT_EVENT__OPERATION_TYPE__OPERATION_COPY
+            else
+                PrivateSpaceStatsLog
+                    .PRIVATE_SPACE_MOVE_CONTENT_EVENT__OPERATION_TYPE__OPERATION_MOVE
         val transferResult =
-            if (isFullTransferSuccess) {
-                PrivateSpaceStatsLog
-                    .PRIVATE_SPACE_MOVE_CONTENT_EVENT__TRANSFER_RESULT__TRANSFER_RESULT_SUCCESS
-            } else {
-                PrivateSpaceStatsLog
-                    .PRIVATE_SPACE_MOVE_CONTENT_EVENT__TRANSFER_RESULT__TRANSFER_RESULT_PARTIAL_SUCCESS
+            when {
+                filesLoggingDetails.successFileMimeTypes.isNotEmpty() &&
+                    filesLoggingDetails.failedFileDetails.isEmpty() -> {
+                    PrivateSpaceStatsLog
+                        .PRIVATE_SPACE_MOVE_CONTENT_EVENT__TRANSFER_RESULT__TRANSFER_RESULT_SUCCESS
+                }
+                filesLoggingDetails.successFileMimeTypes.isEmpty() -> {
+                    PrivateSpaceStatsLog
+                        .PRIVATE_SPACE_MOVE_CONTENT_EVENT__TRANSFER_RESULT__TRANSFER_RESULT_FAILURE
+                }
+                else -> {
+                    PrivateSpaceStatsLog
+                        .PRIVATE_SPACE_MOVE_CONTENT_EVENT__TRANSFER_RESULT__TRANSFER_RESULT_PARTIAL_SUCCESS
+                }
             }
 
-        val totalFailureFilesSizeBucket =
-            if (isFullTransferSuccess) 0
-            else FileSizeBucketConverter.getFileSizeBucket(filesLoggingDetails.totalFailedFilesSize)
         PrivateSpaceStatsLog.write(
             PrivateSpaceStatsLog.PRIVATE_SPACE_MOVE_CONTENT_EVENT,
             operationType,
@@ -60,10 +74,20 @@ object FileTransferResultLogger {
             /* transfer_result */ transferResult,
             /* files_success_count */ filesLoggingDetails.successFileMimeTypes.size,
             /* files_failure_count */ filesLoggingDetails.failedFileDetails.size,
-            /* total_success_files_size_bucket */ FileSizeBucketConverter.getFileSizeBucket(
-                filesLoggingDetails.totalSuccessFilesSize
-            ),
-            /* total_failure_files_size_bucket */ totalFailureFilesSizeBucket,
+            /* total_success_files_size_bucket */ if (
+                filesLoggingDetails.successFileMimeTypes.isEmpty()
+            )
+                0
+            else
+                FileSizeBucketConverter.getFileSizeBucket(
+                    filesLoggingDetails.totalSuccessFilesSize
+                ),
+            /* total_failure_files_size_bucket */ if (
+                filesLoggingDetails.failedFileDetails.isEmpty()
+            )
+                0
+            else
+                FileSizeBucketConverter.getFileSizeBucket(filesLoggingDetails.totalFailedFilesSize),
             /* failed_file_error_codes */ filesLoggingDetails.failedFileDetails
                 .map { it.errorCode }
                 .toIntArray(),
@@ -81,27 +105,46 @@ object FileTransferResultLogger {
         )
     }
 
-    /**
-     * Logs a file transfer event that failed completely, where no files were successfully moved.
-     *
-     * @param operationType The type of operation (move or copy).
-     * @param filesSelectedCount The total number of files the user initially selected to move.
-     * @param totalBytes The total size of all files that were intended to be moved.
-     */
-    fun logTransferFailure(operationType: Int, filesSelectedCount: Int, totalBytes: Long) {
+    fun logTransferFailedOnPrechecks(
+        errorCode: Int,
+        numberOfFiles: Int,
+        totalSizeFilesSelected: Long,
+    ) {
         PrivateSpaceStatsLog.write(
             PrivateSpaceStatsLog.PRIVATE_SPACE_MOVE_CONTENT_EVENT,
-            operationType,
-            filesSelectedCount,
+            /* operation_type */ 0,
+            /* files_selected_count */ numberOfFiles,
             /* transfer_result */ PrivateSpaceStatsLog
                 .PRIVATE_SPACE_MOVE_CONTENT_EVENT__TRANSFER_RESULT__TRANSFER_RESULT_FAILURE,
             /* files_success_count */ 0,
-            /* files_failure_count */ filesSelectedCount,
+            /* files_failure_count */ numberOfFiles,
             /* total_success_files_size_bucket */ 0,
             /* total_failure_files_size_bucket */ FileSizeBucketConverter.getFileSizeBucket(
-                totalBytes
+                totalSizeFilesSelected
             ),
-            /* failed_file_error_codes */ null,
+            /* failed_file_error_codes */ IntArray(numberOfFiles) { errorCode },
+            /* failed_file_mime_types */ null,
+            /* success_file_mime_types */ null,
+            /* notification_event */ 0,
+            /* duration_ms */ 0,
+        )
+    }
+
+    fun logAnotherTransferInProgressEvent() {
+        val errorCode =
+            PrivateSpaceStatsLog
+                .PRIVATE_SPACE_MOVE_CONTENT_EVENT__FAILED_FILE_ERROR_CODES__TRANSFER_ERROR_ANOTHER_TRANSFER_IN_PROGRESS
+        PrivateSpaceStatsLog.write(
+            PrivateSpaceStatsLog.PRIVATE_SPACE_MOVE_CONTENT_EVENT,
+            /* operation_type */ 0,
+            /* files_selected_count */ 0,
+            /* transfer_result */ PrivateSpaceStatsLog
+                .PRIVATE_SPACE_MOVE_CONTENT_EVENT__TRANSFER_RESULT__TRANSFER_RESULT_FAILURE,
+            /* files_success_count */ 0,
+            /* files_failure_count */ 0,
+            /* total_success_files_size_bucket */ 0,
+            /* total_failure_files_size_bucket */ 0,
+            /* failed_file_error_codes */ intArrayOf(errorCode),
             /* failed_file_mime_types */ null,
             /* success_file_mime_types */ null,
             /* notification_event */ 0,

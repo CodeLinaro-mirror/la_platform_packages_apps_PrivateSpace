@@ -21,7 +21,8 @@
 
     <application
         android:label="@string/private_space_app_label"
-        android:icon="@mipmap/ic_app_icon">
+        android:icon="@mipmap/ic_app_icon"
+        android:supportsRtl="true">
         <activity android:name=".PrivateSpaceActivity"
             android:exported="true"
             android:theme="@style/Theme.TransparentActivity"

@@ -22,15 +22,23 @@ import android.content.Intent
 import android.multiuser.Flags
 import android.net.Uri
 import android.os.Environment
+import android.os.statsd.privatespace.TransferErrorCode
+import android.os.statsd.privatespace.TransferResult
 import android.platform.test.annotations.RequiresFlagsEnabled
 import android.platform.test.flag.junit.CheckFlagsRule
 import android.platform.test.flag.junit.DeviceFlagsValueProvider
 import android.privatespace.TestUtils.Companion.getTestUris
+import android.util.StatsEvent
+import android.util.StatsEventTestUtils
+import android.util.StatsLog
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.dx.mockito.inline.extended.ExtendedMockito
+import com.android.dx.mockito.inline.extended.ExtendedMockito.mockitoSession
 import com.android.privatespace.filetransfer.FileTransferService
 import com.android.privatespace.filetransfer.IFileTransferStateRepository
 import com.android.privatespace.filetransfer.TransferState
 import com.google.common.truth.Truth.assertThat
+import com.google.protobuf.ExtensionRegistryLite
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.test.StandardTestDispatcher
@@ -47,11 +55,13 @@ import org.junit.rules.TestWatcher
 import org.junit.runner.Description
 import org.junit.runner.RunWith
 import org.mockito.Mock
-import org.mockito.Mockito.`when` as whenever
-import org.mockito.MockitoAnnotations
+import org.mockito.MockitoSession
 import org.mockito.kotlin.any
 import org.mockito.kotlin.argumentCaptor
 import org.mockito.kotlin.verify
+import org.mockito.kotlin.verifyNoInteractions
+import org.mockito.kotlin.whenever
+import org.mockito.quality.Strictness
 
 @OptIn(ExperimentalCoroutinesApi::class)
 @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
@@ -65,15 +75,23 @@ class PrivateSpaceViewModelTest {
     @Mock private lateinit var mockContentResolver: ContentResolver
     @Mock private lateinit var mockStorageHelper: StorageHelper
     @Mock private lateinit var mockFileTransferStateRepository: IFileTransferStateRepository
+    private val statsEventCaptor = argumentCaptor<StatsEvent>()
+    private val registry = ExtensionRegistryLite.newInstance()
 
-    private var closeable: AutoCloseable? = null
+    private lateinit var mockitoSession: MockitoSession
 
     @Before
     fun setUp() {
-        closeable = MockitoAnnotations.openMocks(this)
+        mockitoSession =
+            mockitoSession()
+                .initMocks(this)
+                .strictness(Strictness.LENIENT)
+                .mockStatic(StatsLog::class.java)
+                .startMocking()
         whenever(mockStorageHelper.getAvailableDeviceStorage()).thenReturn(Long.MAX_VALUE)
         whenever(mockStorageHelper.calculateTotalSize(any(), any(), any())).thenReturn(1)
         whenever(mockContext.contentResolver).thenReturn(mockContentResolver)
+        registry.add(PrivatespaceExtensionAtoms.privateSpaceMoveContentEvent)
         privateSpaceViewModel =
             PrivateSpaceViewModel(
                 storageHelper = mockStorageHelper,
@@ -83,7 +101,7 @@ class PrivateSpaceViewModelTest {
 
     @After
     fun tearDown() {
-        closeable?.close()
+        mockitoSession.finishMocking()
     }
 
     @Test
@@ -127,6 +145,66 @@ class PrivateSpaceViewModelTest {
     }
 
     @Test
+    fun validateSelectedFileLimits_moreThanFilesCountLimit_noCallsToStorageHelper() {
+        val selectedUris: List<Uri> = (1..101).map { i -> Uri.parse("content://authority/item/$i") }
+        privateSpaceViewModel.validateSelectedFileLimits(mockContext, selectedUris)
+
+        verifyNoInteractions(mockStorageHelper)
+    }
+
+    @Test
+    fun validateSelectedFileLimits_moreThanAvailableDeviceStorage_logsEvent() {
+        val mockAvailableDeviceStorage = 500_000_000L
+        val mockTotalFilesSizeToBeTransferred =
+            1_500_000_000L // More than the mockAvailableDeviceStorage value
+        whenever(mockStorageHelper.calculateTotalSize(any(), any(), any()))
+            .thenReturn(mockTotalFilesSizeToBeTransferred)
+        whenever(mockStorageHelper.getAvailableDeviceStorage())
+            .thenReturn(mockAvailableDeviceStorage)
+
+        assertThat(privateSpaceViewModel.validateSelectedFileLimits(mockContext, getTestUris()))
+            .isFalse()
+
+        val event = getPrivateSpaceMoveContentStatsEvent()
+        assertThat(event.transferResult).isEqualTo(TransferResult.TRANSFER_RESULT_FAILURE)
+        assertThat(event.failedFileErrorCodesList)
+            .isEqualTo(List(2) { TransferErrorCode.TRANSFER_ERROR_ABOVE_AVAILABLE_DEVICE_STORAGE })
+    }
+
+    @Test
+    fun validateSelectedFileLimits_moreThanTotalFileSizeLimits_logsEvent() {
+        val aboveTotalLimitMockValue = PrivateSpaceViewModel.MAXIMUM_TRANSFER_BYTES_ALLOWED * 2
+        whenever(mockStorageHelper.calculateTotalSize(any(), any(), any()))
+            .thenReturn(aboveTotalLimitMockValue)
+
+        assertThat(privateSpaceViewModel.validateSelectedFileLimits(mockContext, getTestUris()))
+            .isFalse()
+
+        val event = getPrivateSpaceMoveContentStatsEvent()
+        assertThat(event.transferResult).isEqualTo(TransferResult.TRANSFER_RESULT_FAILURE)
+        assertThat(event.failedFileErrorCodesList)
+            .isEqualTo(List(2) { TransferErrorCode.TRANSFER_ERROR_ABOVE_FILE_SIZE_LIMITS })
+    }
+
+    @Test
+    fun validateSelectedFileLimits_moreThanFilesCountLimit_logsEvent() {
+        val fileCountLimit = PrivateSpaceViewModel.MAXIMUM_NUMBER_OF_FILES_ALLOWED
+        val selectedUris: List<Uri> =
+            (1..fileCountLimit + 1).map { i -> Uri.parse("content://authority/item/$i") }
+        assertThat(privateSpaceViewModel.validateSelectedFileLimits(mockContext, selectedUris))
+            .isFalse()
+
+        val event = getPrivateSpaceMoveContentStatsEvent()
+        assertThat(event.transferResult).isEqualTo(TransferResult.TRANSFER_RESULT_FAILURE)
+        assertThat(event.failedFileErrorCodesList)
+            .isEqualTo(
+                List(fileCountLimit + 1) {
+                    TransferErrorCode.TRANSFER_ERROR_TOO_MANY_FILES_SELECTED
+                }
+            )
+    }
+
+    @Test
     fun validateSelectedFileLimits() {
         val uri = Uri.parse("content://authority/item/1")
         assertThat(privateSpaceViewModel.validateSelectedFileLimits(mockContext, listOf(uri)))
@@ -138,6 +216,14 @@ class PrivateSpaceViewModelTest {
     fun validateSelectedFileLimits_multipleUris() {
         val selectedUris: List<Uri> = (1..10).map { i -> Uri.parse("content://authority/item/$i") }
         assertThat(privateSpaceViewModel.validateSelectedFileLimits(mockContext, selectedUris))
+            .isTrue()
+        assertThat(privateSpaceViewModel.uiState).isEqualTo(PrivateSpaceUiState.STARTED)
+    }
+
+    @Test
+    fun validateSelectedFileLimits_success_logsNoEvents() {
+        val uri = Uri.parse("content://authority/item/1")
+        assertThat(privateSpaceViewModel.validateSelectedFileLimits(mockContext, listOf(uri)))
             .isTrue()
         assertThat(privateSpaceViewModel.uiState).isEqualTo(PrivateSpaceUiState.STARTED)
     }
@@ -156,6 +242,20 @@ class PrivateSpaceViewModelTest {
         assertThat(privateSpaceViewModel.uiState)
             .isEqualTo(PrivateSpaceUiState.SHOW_TRANSFER_IN_PROGRESS_DIALOG)
         assertThat(privateSpaceViewModel.isPreviousTransferCopy).isTrue()
+    }
+
+    @Test
+    fun canStartNewTransfer_serviceRunning_logsEvent() = runTest {
+        whenever(mockFileTransferStateRepository.getTransferState(mockContext))
+            .thenReturn(TransferState(keepOriginal = true, transferInProgress = true))
+
+        privateSpaceViewModel.checkIfNewTransferCanStart(mockContext)
+        advanceUntilIdle()
+
+        val event = getPrivateSpaceMoveContentStatsEvent()
+        assertThat(event.transferResult).isEqualTo(TransferResult.TRANSFER_RESULT_FAILURE)
+        assertThat(event.failedFileErrorCodesList)
+            .containsExactly(TransferErrorCode.TRANSFER_ERROR_ANOTHER_TRANSFER_IN_PROGRESS)
     }
 
     @Test
@@ -295,6 +395,15 @@ class PrivateSpaceViewModelTest {
             .isEqualTo(Environment.DIRECTORY_DOWNLOADS)
         assertThat(intent.getBooleanExtra(FileTransferService.KEEP_ORIGINAL_EXTRA, !keepOriginal))
             .isEqualTo(keepOriginal)
+    }
+
+    private fun getPrivateSpaceMoveContentStatsEvent(): PrivateSpaceMoveContentEvent {
+        ExtendedMockito.verify { StatsLog.write(statsEventCaptor.capture()) }
+        val atom = StatsEventTestUtils.convertToAtom(statsEventCaptor.firstValue, registry)
+        assertThat(atom.hasExtension(PrivatespaceExtensionAtoms.privateSpaceMoveContentEvent))
+            .isTrue()
+        val event = atom.getExtension(PrivatespaceExtensionAtoms.privateSpaceMoveContentEvent)
+        return event
     }
 
     @ExperimentalCoroutinesApi
