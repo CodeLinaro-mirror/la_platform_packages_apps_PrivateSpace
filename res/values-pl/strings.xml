@@ -17,8 +17,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Przestrzeń prywatna"</string>
-    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
-    <skip />
+    <string name="private_space_activity_label" msgid="6398452817737883771">"Dodaj"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Dodaj pliki"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Zainstaluj aplikacje"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Przenieść czy skopiować pliki?"</string>

@@ -17,8 +17,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Espacio privado"</string>
-    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
-    <skip />
+    <string name="private_space_activity_label" msgid="6398452817737883771">"Agregar"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Agrega archivos"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Instala apps"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"¿Quieres mover o copiar los archivos?"</string>
@@ -31,7 +30,7 @@
     <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# archivo copiado}many{# de archivos copiados}other{# archivos copiados}}"</string>
     <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# archivo movido}many{# de archivos movidos}other{# archivos movidos}}"</string>
     <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Se está copiando en tu espacio privado el archivo que elegiste}many{Se están copiando en tu espacio privado los archivos que elegiste}other{Se están copiando en tu espacio privado los archivos que elegiste}}"</string>
-    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Se está moviendo el archivo que elegiste en tu espacio privado}many{Se están moviendo los archivos que elegiste en tu espacio privado}other{Se están moviendo los archivos que elegiste en tu espacio privado}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Se está moviendo el archivo que elegiste a tu espacio privado}many{Se están moviendo los archivos que elegiste a tu espacio privado}other{Se están moviendo los archivos que elegiste a tu espacio privado}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Se copió en tu espacio privado el archivo que elegiste}many{Se copiaron en tu espacio privado los archivos que elegiste}other{Se copiaron en tu espacio privado los archivos que elegiste}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Se movió el archivo que elegiste a tu espacio privado}many{Se movieron los archivos que elegiste en tu espacio privado}other{Se movieron los archivos que elegiste en tu espacio privado}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Mostrar archivos"</string>

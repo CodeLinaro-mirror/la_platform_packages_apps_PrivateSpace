@@ -47,7 +47,6 @@ class FileTransferManagerImpl(
     private val contentResolver = context.contentResolver
     private var lastUpdatedTime: Long = 0L
     private var totalCopiedBytes: Long = 0L
-    var failedToTransferSomeFiles = false
 
     companion object {
         private const val TAG: String = "FileTransferManagerImpl"
@@ -90,9 +89,9 @@ class FileTransferManagerImpl(
                 totalSizeFilesSelected = totalBytes,
             )
             notificationsHelper.postNotEnoughStorageNotification(keepOriginal)
-            logAllFilesFailedTransfer(
-                logMessage =
-                    "Total files size is above the $availableDeviceStorage available device storage"
+            Log.e(
+                TAG,
+                "Total files size is above the $availableDeviceStorage available device storage",
             )
             return
         }
@@ -101,7 +100,7 @@ class FileTransferManagerImpl(
         for (sourceUri in uris) {
             val metadata = getFileMetadata(sourceUri)
             if (metadata == null) {
-                logAndMarkError(logMessage = "Unable to get metadata for uri: $sourceUri")
+                Log.e(TAG, "Unable to get metadata for uri: $sourceUri")
                 // error handled inside of the getFileMetadata method
                 continue
             }
@@ -111,7 +110,7 @@ class FileTransferManagerImpl(
 
             val newUri = createNewMediaEntry(displayName, mimeType, destinationPath)
             if (newUri == null) {
-                logAndMarkError(logMessage = "Failed to create new media entry for: $displayName")
+                Log.e(TAG, "Failed to create new media entry for: $displayName")
                 filesLoggingDetails.addFailedFileDetails(
                     errorCode =
                         PrivateSpaceStatsLog
@@ -155,11 +154,11 @@ class FileTransferManagerImpl(
      * notification will be shown.
      */
     fun postEndOfTransferNotification(numberOfFiles: Int, keepOriginal: Boolean) {
-        if (failedToTransferSomeFiles) {
+        if (filesLoggingDetails.failedFileDetails.isEmpty()) {
+            notificationsHelper.displaySuccessfulCompletionNotification(numberOfFiles, keepOriginal)
+        } else {
             notificationsHelper.displayPartialTransferErrorNotification(keepOriginal)
-            return
         }
-        notificationsHelper.displaySuccessfulCompletionNotification(numberOfFiles, keepOriginal)
     }
 
     /** Retrieves file metadata such as display name and MIME type. */
@@ -173,7 +172,7 @@ class FileTransferManagerImpl(
         val cursor = contentResolver.query(uri, projection, null, null)
 
         if (cursor == null) {
-            logAndMarkError(logMessage = "Failed to query URI: $uri")
+            Log.e(TAG, "Failed to query URI: $uri")
             filesLoggingDetails.addFailedFileDetails(
                 errorCode =
                     PrivateSpaceStatsLog
@@ -199,10 +198,7 @@ class FileTransferManagerImpl(
                         is IllegalArgumentException,
                         is SecurityException,
                         is NullPointerException -> {
-                            logAndMarkError(
-                                logMessage = "getFileMetadata: Could not retrieve the file name ",
-                                e,
-                            )
+                            Log.e(TAG, "getFileMetadata: Could not retrieve the file name ", e)
                             filesLoggingDetails.addFailedFileDetails(
                                 errorCode =
                                     PrivateSpaceStatsLog
@@ -260,7 +256,7 @@ class FileTransferManagerImpl(
         try {
             val inputStream = contentResolver.openInputStream(sourceUri)
             if (inputStream == null) {
-                logAndMarkError(logMessage = "Failed to open input stream for URI: $sourceUri")
+                Log.e(TAG, "Failed to open input stream for URI: $sourceUri")
                 filesLoggingDetails.addFailedFileDetails(
                     errorCode =
                         PrivateSpaceStatsLog
@@ -273,9 +269,7 @@ class FileTransferManagerImpl(
             inputStream.use { inputStream ->
                 val outputStream = contentResolver.openOutputStream(destinationUri)
                 if (outputStream == null) {
-                    logAndMarkError(
-                        logMessage = "Failed to open output stream for URI: $destinationUri"
-                    )
+                    Log.e(TAG, "Failed to open output stream for URI: $destinationUri")
                     filesLoggingDetails.addFailedFileDetails(
                         errorCode =
                             PrivateSpaceStatsLog
@@ -312,7 +306,7 @@ class FileTransferManagerImpl(
                 }
             }
         } catch (e: IOException) {
-            logAndMarkError(logMessage = "Error copying file: ${e.message}")
+            Log.e(TAG, "Error copying file: ${e.message}")
             filesLoggingDetails.addFailedFileDetails(
                 errorCode =
                     PrivateSpaceStatsLog
@@ -335,7 +329,7 @@ class FileTransferManagerImpl(
             try {
                 DocumentsContract.deleteDocument(contentResolver, sourceUri)
             } catch (e: FileNotFoundException) {
-                logAndMarkError(logMessage = "Unable to remove the original file:", e)
+                Log.e(TAG, "Unable to remove the original file:", e)
                 filesLoggingDetails.addFailedFileDetails(
                     errorCode =
                         PrivateSpaceStatsLog
@@ -347,20 +341,6 @@ class FileTransferManagerImpl(
             }
         }
         return true
-    }
-
-    private fun logAndMarkError(logMessage: String) {
-        failedToTransferSomeFiles = true
-        Log.e(TAG, logMessage)
-    }
-
-    private fun logAndMarkError(logMessage: String, exception: Exception) {
-        failedToTransferSomeFiles = true
-        Log.e(TAG, logMessage, exception)
-    }
-
-    private fun logAllFilesFailedTransfer(logMessage: String) {
-        Log.e(TAG, logMessage)
     }
 
     private suspend fun updateTransferState(keepOriginal: Boolean, transferInProgress: Boolean) {
