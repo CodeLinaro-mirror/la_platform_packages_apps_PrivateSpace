@@ -17,8 +17,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Ruang Persendirian"</string>
-    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
-    <skip />
+    <string name="private_space_activity_label" msgid="6398452817737883771">"Tambah"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Tambahkan fail"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Pasang apl"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Alihkan atau salin fail?"</string>
@@ -31,7 +30,7 @@
     <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# fail disalin}other{# fail disalin}}"</string>
     <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# fail dialihkan}other{# fail dialihkan}}"</string>
     <string name="filetransfer_notification_copy_progress_text" msgid="7826033004395460524">"{count,plural, =1{Fail pilihan anda sedang disalin kepada ruang persendirian anda}other{Fail pilihan anda sedang disalin kepada ruang persendirian anda}}"</string>
-    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Fail pilihan anda sedang disalin kepada ruang persendirian anda}other{Fail pilihan anda sedang disalin kepada ruang persendirian anda}}"</string>
+    <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Fail pilihan anda sedang dialihkan kepada ruang persendirian anda}other{Fail pilihan anda sedang dialihkan kepada ruang persendirian anda}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Fail pilihan anda telah disalin kepada ruang persendirian anda}other{Fail pilihan anda telah disalin kepada ruang persendirian anda}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Fail pilihan anda telah dialih kepada ruang persendirian anda}other{Fail pilihan anda telah dialihkan kepada ruang persendirian anda}}"</string>
     <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Tunjukkan fail"</string>

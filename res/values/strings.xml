@@ -80,7 +80,12 @@
         }
     </string>
     <!-- Label for the copy/move files notification action button-->
-    <string name="filetransfer_notification_action_label">Show files</string>
+    <string name="filetransfer_notification_action_label">
+        {count, plural,
+        =1 {Show file}
+        other {Show files}
+        }
+    </string>
     <!-- Move content notification channel name as it appears in the notification settings of the Private space app. [CHAR LIMIT=40]-->
     <string name="filetransfer_notification_channel_name">File transfer notifications</string>
     <!-- Move content notification channel description as it appears in the notification settings of the Private space app. [CHAR LIMIT=300]-->

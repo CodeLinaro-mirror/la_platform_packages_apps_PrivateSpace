@@ -206,16 +206,7 @@ open class NotificationsHelper(val context: Context) {
             .setOngoing(true)
             .setProgress(100, progress, false)
             .setContentIntent(pendingIntent)
-            .addAction(
-                Notification.Action.Builder(
-                        Icon.createWithResource(context, R.drawable.ic_private_profile_badge),
-                        context.resources.getString(
-                            R.string.filetransfer_notification_action_label
-                        ),
-                        pendingIntent,
-                    )
-                    .build()
-            )
+            .addAction(showFilesNotificationAction(pendingIntent, numberOfFiles))
             .build()
     }
 
@@ -255,16 +246,7 @@ open class NotificationsHelper(val context: Context) {
         return baseNotificationBuilder(notificationTitle, notificationText, context)
             .setOngoing(false)
             .setContentIntent(pendingIntent)
-            .addAction(
-                Notification.Action.Builder(
-                        Icon.createWithResource(context, R.drawable.ic_private_profile_badge),
-                        context.resources.getString(
-                            R.string.filetransfer_notification_action_label
-                        ),
-                        pendingIntent,
-                    )
-                    .build()
-            )
+            .addAction(showFilesNotificationAction(pendingIntent, numberOfFiles))
             .build()
     }
 
@@ -286,5 +268,20 @@ open class NotificationsHelper(val context: Context) {
         val arguments = HashMap<String, Any>()
         arguments.put(COUNT_NOTIFICATION_ARGUMENT_KEY, count)
         return msgFormat.format(arguments)
+    }
+
+    private fun showFilesNotificationAction(
+        pendingIntent: PendingIntent,
+        numberOfFiles: Int,
+    ): Notification.Action {
+        return Notification.Action.Builder(
+                Icon.createWithResource(context, R.drawable.ic_private_profile_badge),
+                applyFilesCount(
+                    context.resources.getString(R.string.filetransfer_notification_action_label),
+                    numberOfFiles,
+                ),
+                pendingIntent,
+            )
+            .build()
     }
 }

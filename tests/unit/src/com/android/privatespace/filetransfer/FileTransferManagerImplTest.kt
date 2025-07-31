@@ -56,6 +56,7 @@ import org.mockito.kotlin.any
 import org.mockito.kotlin.argumentCaptor
 import org.mockito.kotlin.eq
 import org.mockito.kotlin.mock
+import org.mockito.kotlin.never
 import org.mockito.kotlin.whenever
 import org.mockito.quality.Strictness
 
@@ -123,6 +124,50 @@ class FileTransferManagerImplTest {
     @After
     fun tearDown() {
         mockitoSession.finishMocking()
+    }
+
+    @Test
+    fun transferFiles_success_displaysSuccessfulCompletionNotification() = runTest {
+        val numberOfFiles = 2
+        val keepOriginal = true
+        fileTransferManagerImpl.transferFiles(uris, keepOriginal, PATH)
+
+        fileTransferManagerImpl.postEndOfTransferNotification(numberOfFiles, keepOriginal)
+
+        verify(mockNotificationsHelper)
+            .displaySuccessfulCompletionNotification(numberOfFiles, keepOriginal)
+        verify(mockNotificationsHelper, never()).displayPartialTransferErrorNotification(any())
+    }
+
+    @Test
+    fun transferFiles_error_displaysPartialTransferErrorNotification() = runTest {
+        val numberOfFiles = 2
+        val keepOriginal = true
+        whenever(mockContentResolver.insert(any(), any())).thenReturn(null)
+        fileTransferManagerImpl.transferFiles(uris, true, PATH)
+
+        fileTransferManagerImpl.postEndOfTransferNotification(numberOfFiles, keepOriginal)
+
+        verify(mockNotificationsHelper).displayPartialTransferErrorNotification(keepOriginal)
+        verify(mockNotificationsHelper, never())
+            .displaySuccessfulCompletionNotification(any(), any())
+    }
+
+    @Test
+    fun transferFiles_errorAndSuccess_displayPartialTransferErrorNotification() = runTest {
+        val numberOfFiles = 2
+        val keepOriginal = true
+        val mockUris: List<Uri> = List(3) { mock() }
+        ExtendedMockito.doThrow(FileNotFoundException()).`when` {
+            DocumentsContract.deleteDocument(any(), eq(mockUris[0]))
+        }
+        fileTransferManagerImpl.transferFiles(mockUris, false, PATH)
+
+        fileTransferManagerImpl.postEndOfTransferNotification(numberOfFiles, keepOriginal)
+
+        verify(mockNotificationsHelper).displayPartialTransferErrorNotification(keepOriginal)
+        verify(mockNotificationsHelper, never())
+            .displaySuccessfulCompletionNotification(any(), any())
     }
 
     @Test

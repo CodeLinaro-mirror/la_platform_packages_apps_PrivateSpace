@@ -17,8 +17,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"ખાનગી સ્પેસ"</string>
-    <!-- no translation found for private_space_activity_label (6398452817737883771) -->
-    <skip />
+    <string name="private_space_activity_label" msgid="6398452817737883771">"ઉમેરો"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"ફાઇલો ઉમેરો"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"ઍપ ઇન્સ્ટૉલ કરો"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"ફાઇલોને ખસેડીએ કે કૉપિ કરીએ?"</string>
@@ -43,7 +42,7 @@
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"તમે તમારી ફાઇલોને ફરીથી ખસેડવાનો પ્રયાસ કરી શકો છો"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"ફાઇલો હજુ પણ કૉપિ કરી રહ્યા છીએ"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"ફાઇલો હજુ પણ ખસેડી રહ્યા છીએ"</string>
-    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"એકવાર આ થઈ જાય પછી તમે વધુ ફાઇલોને કૉપિ અથવા ખસેડી શકો છો"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"એકવાર આ થઈ જાય પછી તમે વધુ ફાઇલોને કૉપિ કરી શકો છો અથવા ખસેડી શકો છો"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"ફાઇલો કૉપિ કરી શક્યાં નહીં"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"ફાઇલો ખસેડી શકાઈ નથી"</string>
     <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"ફાઇલનું કુલ કદ ખૂબ મોટું છે"</string>

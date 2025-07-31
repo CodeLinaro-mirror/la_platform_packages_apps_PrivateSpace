@@ -18,9 +18,11 @@ package com.android.privatespace
 
 import android.app.Activity
 import android.app.Instrumentation
+import android.content.ClipData
 import android.content.Context
 import android.content.Intent
 import android.multiuser.Flags
+import android.net.Uri
 import android.os.statsd.privatespace.AddButtonShortcutClick
 import android.platform.test.annotations.RequiresFlagsDisabled
 import android.platform.test.annotations.RequiresFlagsEnabled
@@ -29,6 +31,7 @@ import android.platform.test.flag.junit.DeviceFlagsValueProvider
 import android.util.StatsEvent
 import android.util.StatsEventTestUtils
 import android.util.StatsLog
+import androidx.activity.result.launch
 import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
@@ -56,8 +59,10 @@ import org.mockito.Captor
 import org.mockito.MockitoSession
 import org.mockito.kotlin.argumentCaptor
 import org.mockito.kotlin.atLeastOnce
+import org.mockito.kotlin.mock
 import org.mockito.kotlin.times
 import org.mockito.kotlin.verify
+import org.mockito.kotlin.whenever
 
 @OptIn(ExperimentalCoroutinesApi::class)
 @RunWith(AndroidJUnit4::class)
@@ -155,6 +160,8 @@ class PrivateSpaceActivityTest {
                 action = PrivateSpaceActivity.ACTION_OPEN_MARKET_APP
             }
         ActivityScenario.launch<PrivateSpaceActivity>(intent).use { scenario ->
+            waitUntilActivityDestroyed(scenario)
+
             assertThat(scenario.state).isEqualTo(Lifecycle.State.DESTROYED)
         }
     }
@@ -199,6 +206,8 @@ class PrivateSpaceActivityTest {
             }
 
         ActivityScenario.launch<PrivateSpaceActivity>(intent).use { scenario ->
+            waitUntilActivityDestroyed(scenario)
+
             assertThat(scenario.state).isEqualTo(Lifecycle.State.DESTROYED)
         }
     }
@@ -209,6 +218,8 @@ class PrivateSpaceActivityTest {
         val intent = Intent(context, PrivateSpaceActivity::class.java) // action is null by default
 
         ActivityScenario.launch<PrivateSpaceActivity>(intent).use { scenario ->
+            waitUntilActivityDestroyed(scenario)
+
             assertThat(scenario.state).isEqualTo(Lifecycle.State.DESTROYED)
         }
     }
@@ -225,6 +236,80 @@ class PrivateSpaceActivityTest {
 
         ActivityScenario.launch<PrivateSpaceActivity>(launchIntent).use { scenario ->
             assertThat(scenario.state).isEqualTo(Lifecycle.State.DESTROYED)
+        }
+    }
+
+    @Test
+    @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
+    fun documentsPickerResult_singleFile_updatesViewModelState() {
+        val testUri: Uri = mock()
+        whenever(testUri.userInfo).thenReturn("not null")
+        val resultIntent = Intent().apply { data = testUri }
+        val resultData = Instrumentation.ActivityResult(Activity.RESULT_OK, resultIntent)
+        Intents.intending(hasAction(Intent.ACTION_OPEN_DOCUMENT)).respondWith(resultData)
+        val launchIntent =
+            Intent(context, PrivateSpaceActivity::class.java).apply {
+                action = PrivateSpaceActivity.ACTION_ADD_FILES
+            }
+
+        val scenario = ActivityScenario.launch<PrivateSpaceActivity>(launchIntent)
+
+        scenario.onActivity { activity ->
+            val viewModel = (activity as PrivateSpaceActivity).viewModel
+            val uiState = viewModel.uiState
+            assertThat(uiState).isEqualTo(PrivateSpaceUiState.SHOW_MOVE_FILES_DIALOG)
+            assertThat(viewModel.fileUris).containsExactly(testUri)
+        }
+
+        scenario.close()
+    }
+
+    @Test
+    @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
+    fun documentsPickerResult_multipleFiles_updatesViewModelState() {
+        val testUri1: Uri = mock()
+        val testUri2: Uri = mock()
+        whenever(testUri1.userInfo).thenReturn("not null")
+        whenever(testUri2.userInfo).thenReturn("not null")
+
+        val resultIntent =
+            Intent().apply {
+                clipData =
+                    ClipData.newUri(context.contentResolver, "files", testUri1).apply {
+                        addItem(ClipData.Item(testUri2))
+                    }
+            }
+        val resultData = Instrumentation.ActivityResult(Activity.RESULT_OK, resultIntent)
+
+        Intents.intending(hasAction(Intent.ACTION_OPEN_DOCUMENT)).respondWith(resultData)
+
+        val launchIntent =
+            Intent(context, PrivateSpaceActivity::class.java).apply {
+                action = PrivateSpaceActivity.ACTION_ADD_FILES
+            }
+        val scenario = ActivityScenario.launch<PrivateSpaceActivity>(launchIntent)
+
+        scenario.onActivity { activity ->
+            val viewModel = (activity as PrivateSpaceActivity).viewModel
+            val uiState = viewModel.uiState
+            assertThat(uiState).isEqualTo(PrivateSpaceUiState.SHOW_MOVE_FILES_DIALOG)
+            assertThat(viewModel.fileUris).containsExactly(testUri1, testUri2)
+        }
+        scenario.close()
+    }
+
+    /** Helper function to wait for an ActivityScenario to reach the DESTROYED Lifecycle.State. */
+    private fun <T : Activity> waitUntilActivityDestroyed(scenario: ActivityScenario<T>) {
+        val pollIntervalMillis = 200L
+        var pollRepetitions = 10 // total wait 2 seconds
+
+        while (scenario.state != Lifecycle.State.DESTROYED) {
+            Thread.sleep(pollIntervalMillis)
+            if (--pollRepetitions <= 0)
+                throw AssertionError(
+                    "Activity Scenario did not reach state destroyed within expected time. " +
+                        "Current state is '${scenario.state}'."
+                )
         }
     }
 }

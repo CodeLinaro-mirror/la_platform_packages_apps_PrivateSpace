@@ -48,7 +48,7 @@ class PrivateSpaceActivity : ComponentActivity() {
 
     private lateinit var documentPickerLauncher: ActivityResultLauncher<Intent>
 
-    private val viewModel: PrivateSpaceViewModel by viewModels()
+    @VisibleForTesting internal val viewModel: PrivateSpaceViewModel by viewModels()
 
     companion object {
         private const val TAG = "PrivateSpaceActivity"
