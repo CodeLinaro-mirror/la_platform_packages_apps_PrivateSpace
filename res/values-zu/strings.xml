@@ -33,7 +33,8 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Ifayela lakho olikhethile lihanjiswa endaweni yakho engasese}one{Amafayela akho owakhethile ahanjiswa endaweni yakho engasese}other{Amafayela akho owakhethile ahanjiswa endaweni yakho engasese}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Ifayela olikhethile likopishelwe endaweni yakho engasese}one{Amafayela akho owakhethile akopishelwe endaweni yakho engasese}other{Amafayela akho owakhethile akopishelwe endaweni yakho engasese}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Ifayela lakho olikhethile liyiswe endaweni yakho engasese}one{Amafayela akho owakhethile ayiswe endaweni yakho engasese}other{Amafayela akho owakhethile ayiswe endaweni yakho engasese}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Bonisa amafayela"</string>
+    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
+    <skip />
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Izaziso zalapho udlulisela amafayela"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Lapho ukopisha noma uthuthela amafayela endaweni engasese, ungathola izaziso ukuze zikutshele ukuthi sekukuliphi izinga lokhu okwenzayo"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Ayikwazi ukukopisha amanye amafayela"</string>

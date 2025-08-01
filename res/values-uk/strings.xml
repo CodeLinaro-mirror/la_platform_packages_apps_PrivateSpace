@@ -33,7 +33,8 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Вибраний файл переміщується в приватний простір}one{Вибрані файли переміщуються в приватний простір}few{Вибрані файли переміщуються в приватний простір}many{Вибрані файли переміщуються в приватний простір}other{Вибрані файли переміщуються в приватний простір}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Вибраний файл скопійовано в приватний простір}one{Вибрані файли скопійовано в приватний простір}few{Вибрані файли скопійовано в приватний простір}many{Вибрані файли скопійовано в приватний простір}other{Вибрані файли скопійовано в приватний простір}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Вибраний файл переміщено в приватний простір}one{Вибрані файли переміщено в приватний простір}few{Вибрані файли переміщено в приватний простір}many{Вибрані файли переміщено в приватний простір}other{Вибрані файли переміщено в приватний простір}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Показати файли"</string>
+    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
+    <skip />
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Сповіщення про перенесення файлів"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Коли ви копіюєте або переміщуєте файли в приватний простір, то можете отримувати сповіщення про перебіг процесу"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Не вдалося скопіювати деякі файли"</string>

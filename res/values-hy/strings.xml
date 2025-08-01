@@ -33,7 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Ընտրված ֆայլը տեղափոխվում է ձեր մասնավոր տարածք}one{Ընտրված ֆայլը տեղափոխվում է ձեր մասնավոր տարածք}other{Ընտրված ֆայլերը տեղափոխվում են ձեր մասնավոր տարածք}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Ընտրված ֆայլը պատճենվեց ձեր մասնավոր տարածքում}one{Ընտրված ֆայլը պատճենվեց ձեր մասնավոր տարածքում}other{Ընտրված ֆայլերը պատճենվեցին ձեր մասնավոր տարածքում}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Ընտրված ֆայլը տեղափոխվեց ձեր մասնավոր տարածք}one{Ընտրված ֆայլը տեղափոխվեց ձեր մասնավոր տարածք}other{Ընտրված ֆայլերը տեղափոխվեցին ձեր մասնավոր տարածք}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Ցույց տալ ֆայլերը"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{Ցույց տալ ֆայլը}one{Ցույց տալ ֆայլը}other{Ցույց տալ ֆայլերը}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Ֆայլերի տեղափոխման մասին ծանուցումներ"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Երբ դուք ֆայլեր եք պատճենում ձեր մասնավոր տարածքում կամ տեղափոխում այնտեղ, ձեզ կարող են ուղարկվել գործընթացի կարգավիճակի մասին ծանուցումներ"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Որոշ ֆայլեր չհաջողվեց պատճենել"</string>

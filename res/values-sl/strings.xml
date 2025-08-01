@@ -33,7 +33,8 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Poteka premikanje izbrane datoteke v zasebni prostor}one{Poteka premikanje izbranih datotek v zasebni prostor}two{Poteka premikanje izbranih datotek v zasebni prostor}few{Poteka premikanje izbranih datotek v zasebni prostor}other{Poteka premikanje izbranih datotek v zasebni prostor}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Izbrana datoteka je bila kopirana v zasebni prostor}one{Izbrane datoteke so bile kopirane v zasebni prostor}two{Izbrane datoteke so bile kopirane v zasebni prostor}few{Izbrane datoteke so bile kopirane v zasebni prostor}other{Izbrane datoteke so bile kopirane v zasebni prostor}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Izbrana datoteka je bila premaknjena v zasebni prostor}one{Izbrane datoteke so bile premaknjene v zasebni prostor}two{Izbrane datoteke so bile premaknjene v zasebni prostor}few{Izbrane datoteke so bile premaknjene v zasebni prostor}other{Izbrane datoteke so bile premaknjene v zasebni prostor}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Pokaži datoteke"</string>
+    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
+    <skip />
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Obvestila o prenosu datotek"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Ko kopirate ali premaknete datoteke v zasebni prostor, lahko prejmete obvestila o napredku"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Nekaterih datotek ni mogoče kopirati"</string>

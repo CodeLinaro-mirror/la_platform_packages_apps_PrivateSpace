@@ -33,7 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Fail pilihan anda sedang dialihkan kepada ruang persendirian anda}other{Fail pilihan anda sedang dialihkan kepada ruang persendirian anda}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Fail pilihan anda telah disalin kepada ruang persendirian anda}other{Fail pilihan anda telah disalin kepada ruang persendirian anda}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Fail pilihan anda telah dialih kepada ruang persendirian anda}other{Fail pilihan anda telah dialihkan kepada ruang persendirian anda}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Tunjukkan fail"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{Tunjukkan fail}other{Tunjukkan fail}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Pemberitahuan pemindahan fail"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Apabila anda menyalin atau mengalihkan fail kepada ruang persendirian anda, anda boleh menerima pemberitahuan untuk memaklumi anda tentang kemajuan proses itu"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Tidak dapat menyalin beberapa fail"</string>

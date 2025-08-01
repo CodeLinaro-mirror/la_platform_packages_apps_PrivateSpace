@@ -296,6 +296,59 @@ class PrivateSpaceActivityTest {
             assertThat(viewModel.fileUris).containsExactly(testUri1, testUri2)
         }
         scenario.close()
+
+        // assert only one intent to documents picker was launched
+        assertThat(
+                Intents.getIntents()
+                    .stream()
+                    .filter { intent -> intent.action == Intent.ACTION_OPEN_DOCUMENT }
+                    .toList()
+            )
+            .hasSize(1)
+    }
+
+    @Test
+    @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
+    fun addFiles_recreateActivity_retainsDialogStateAndDoesNotRelaunchPicker() {
+        val testUri1: Uri = mock()
+        val testUri2: Uri = mock()
+        whenever(testUri1.userInfo).thenReturn("not null")
+        whenever(testUri2.userInfo).thenReturn("not null")
+        val resultIntent =
+            Intent().apply {
+                clipData =
+                    ClipData.newUri(context.contentResolver, "files", testUri1).apply {
+                        addItem(ClipData.Item(testUri2))
+                    }
+            }
+        val resultData = Instrumentation.ActivityResult(Activity.RESULT_OK, resultIntent)
+        Intents.intending(hasAction(Intent.ACTION_OPEN_DOCUMENT)).respondWith(resultData)
+
+        val launchIntent =
+            Intent(context, PrivateSpaceActivity::class.java).apply {
+                action = PrivateSpaceActivity.ACTION_ADD_FILES
+            }
+        val scenario = ActivityScenario.launch<PrivateSpaceActivity>(launchIntent)
+        scenario.onActivity { activity ->
+            val viewModel = (activity as PrivateSpaceActivity).viewModel
+            val uiState = viewModel.uiState
+            assertThat(uiState).isEqualTo(PrivateSpaceUiState.SHOW_MOVE_FILES_DIALOG)
+            assertThat(viewModel.fileUris).containsExactly(testUri1, testUri2)
+        }
+
+        // Recreate the activity to simulate screen rotation.
+        scenario.recreate()
+
+        // Verify that the document picker was only launched once
+        assertThat(
+                Intents.getIntents()
+                    .stream()
+                    .filter { intent -> intent.action == Intent.ACTION_OPEN_DOCUMENT }
+                    .toList()
+            )
+            .hasSize(1)
+
+        scenario.close()
     }
 
     /** Helper function to wait for an ActivityScenario to reach the DESTROYED Lifecycle.State. */

@@ -33,7 +33,8 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{તમારી પસંદ કરેલી ફાઇલ તમારી ખાનગી સ્પેસમાં ખસેડવામાં આવી રહી છે}one{તમારી પસંદ કરેલી ફાઇલ તમારી ખાનગી સ્પેસમાં ખસેડવામાં આવી રહી છે}other{તમારી પસંદ કરેલી ફાઇલો તમારી ખાનગી સ્પેસમાં ખસેડવામાં આવી રહી છે}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{તમારી પસંદ કરેલી ફાઇલ તમારી ખાનગી સ્પેસમાં કૉપિ કરવામાં આવી હતી}one{તમારી પસંદ કરેલી ફાઇલ તમારી ખાનગી સ્પેસમાં કૉપિ કરવામાં આવી હતી}other{તમારી પસંદ કરેલી ફાઇલો તમારી ખાનગી સ્પેસમાં કૉપિ કરવામાં આવી હતી}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{તમારી પસંદ કરેલી ફાઇલ તમારી ખાનગી સ્પેસમાં ખસેડવામાં આવી હતી}one{તમારી પસંદ કરેલી ફાઇલ તમારી ખાનગી સ્પેસમાં ખસેડવામાં આવી હતી}other{તમારી પસંદ કરેલી ફાઇલો તમારી ખાનગી સ્પેસમાં ખસેડવામાં આવી હતી}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ફાઇલો બતાવો"</string>
+    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
+    <skip />
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ફાઇલ ટ્રાન્સફરના નોટિફિકેશન"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"જ્યારે તમે ફાઇલોને તમારી ખાનગી સ્પેસમાં કૉપિ કરો છો અથવા ખસેડો છો, ત્યારે તમને પ્રગતિ વિશે અપડેટ કરવા માટે નોટિફિકેશન પ્રાપ્ત થઈ શકે છે"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"કેટલીક ફાઇલો કૉપિ કરી શકાતી નથી"</string>

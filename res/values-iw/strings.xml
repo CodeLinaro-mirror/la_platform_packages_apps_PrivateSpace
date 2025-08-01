@@ -33,7 +33,8 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{הקובץ שבחרת מועבר למרחב הפרטי שלך}one{הקבצים שבחרת מועברים למרחב הפרטי שלך}two{הקבצים שבחרת מועברים למרחב הפרטי שלך}other{הקבצים שבחרת מועברים למרחב הפרטי שלך}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{הקובץ שבחרת הועתק למרחב הפרטי שלך}one{הקבצים שבחרת הועתקו למרחב הפרטי שלך}two{הקבצים שבחרת הועתקו למרחב הפרטי שלך}other{הקבצים שבחרת הועתקו למרחב הפרטי שלך}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{הקובץ שבחרת הועבר למרחב הפרטי שלך}one{הקבצים שבחרת הועברו למרחב הפרטי שלך}two{הקבצים שבחרת הועברו למרחב הפרטי שלך}other{הקבצים שבחרת הועברו למרחב הפרטי שלך}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"לצפייה בקבצים"</string>
+    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
+    <skip />
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"התראות לגבי העברת קבצים"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"כשמעתיקים או מעבירים קבצים למרחב הפרטי, אפשר לקבל התראות עם עדכונים על ההתקדמות"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"לא ניתן להעתיק חלק מהקבצים"</string>

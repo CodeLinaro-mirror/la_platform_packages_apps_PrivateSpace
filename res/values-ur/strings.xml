@@ -33,7 +33,8 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{آپ کی منتخب فائل کو آپ کی پرائیویٹ اسپیس میں منتقل کیا جا رہا ہے}other{آپ کی منتخب فائلز کو آپ کی پرائیویٹ اسپیس میں منتقل کیا جا رہا ہے}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{آپ کی منتخب کردہ فائل کو آپ کی پرائیویٹ اسپیس میں کاپی کیا گیا}other{آپ کی منتخب فائلز کو آپ کی پرائیویٹ اسپیس میں کاپی کیا گیا تھا}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{آپ کی منتخب کردہ فائل کو آپ کی پرائیویٹ اسپیس میں منتقل کیا گیا}other{آپ کی منتخب فائلز کو آپ کی پرائیویٹ اسپیس میں منتقل کیا گیا}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"فائلیں دکھائیں"</string>
+    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
+    <skip />
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"فائل منتقلی کی اطلاعات"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"جب آپ فائلوں کو اپنی پرائیویٹ اسپیس میں کاپی یا منتقل کرتے ہیں تو آپ کو پیش رفت کے بارے میں اپ ڈیٹ کرنے کے لیے اطلاعات موصول ہو سکتی ہیں"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"کچھ فائلز کو کاپی نہیں کیا جا سکتا"</string>

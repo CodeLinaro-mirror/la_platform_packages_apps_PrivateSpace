@@ -33,7 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{მიმდინარეობს თქვენ მიერ არჩეული ფაილის გადატანა თქვენს კერძო სივრცეში}other{მიმდინარეობს თქვენ მიერ არჩეული ფაილების გადატანა თქვენს კერძო სივრცეში}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{თქვენ მიერ არჩეული ფაილი დაკოპირდა თქვენს კერძო სივრცეში}other{თქვენ მიერ არჩეული ფაილები დაკოპირდა თქვენს კერძო სივრცეში}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{თქვენ მიერ არჩეული ფაილი გადატანილია თქვენს კერძო სივრცეში}other{თქვენ მიერ არჩეული ფაილი გადატანილია თქვენს კერძო სივრცეში}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ფაილების ჩვენება"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{ფაილის ჩვენება}other{ფაილების ჩვენება}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ფაილის გადატანის შეტყობინებები"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"თქვენს კერძო სივრცეში ფაილების კოპირების ან გადაადგილებისას შეგიძლიათ, პროგრესის შესახებ განახლებების თაობაზე შეტყობინებები მიიღოთ"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"ზოგიერთი ფაილის კოპირება ვერ ხერხდება"</string>

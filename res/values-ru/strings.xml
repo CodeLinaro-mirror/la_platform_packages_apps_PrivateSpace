@@ -33,7 +33,8 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Выбранный файл перемещается в частное пространство.}one{Выбранные файлы перемещаются в частное пространство.}few{Выбранные файлы перемещаются в частное пространство.}many{Выбранные файлы перемещаются в частное пространство.}other{Выбранные файлы перемещаются в частное пространство.}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Выбранный файл скопирован в частное пространство.}one{Выбранные файлы скопированы в частное пространство.}few{Выбранные файлы скопированы в частное пространство.}many{Выбранные файлы скопированы в частное пространство.}other{Выбранные файлы скопированы в частное пространство.}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Выбранный файл перемещен в частное пространство.}one{Выбранные файлы перемещены в частное пространство.}few{Выбранные файлы перемещены в частное пространство.}many{Выбранные файлы перемещены в частное пространство.}other{Выбранные файлы перемещены в частное пространство.}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Показать файлы"</string>
+    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
+    <skip />
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Уведомления о переносе файлов"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Когда вы копируете или перемещаете файлы в частное пространство, вам могут приходить уведомления о статусе этого процесса"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Не удалось скопировать некоторые файлы"</string>
