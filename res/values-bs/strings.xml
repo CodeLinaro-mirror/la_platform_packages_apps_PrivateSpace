@@ -33,7 +33,8 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Odabrani fajl se premješta u privatni prostor}one{Odabrani fajlovi se premještaju u privatni prostor}few{Odabrani fajlovi se premještaju u privatni prostor}other{Odabrani fajlovi se premještaju u privatni prostor}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Odabrani fajl je kopiran u privatni prostor}one{Odabrani fajlovi su kopirani u privatni prostor}few{Odabrani fajlovi su kopirani u privatni prostor}other{Odabrani fajlovi su kopirani u privatni prostor}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Odabrani fajl je premješten u privatni prostor}one{Odabrani fajlovi su premješteni u privatni prostor}few{Odabrani fajlovi su premješteni u privatni prostor}other{Odabrani fajlovi su premješteni u privatni prostor}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Prikaži fajlove"</string>
+    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
+    <skip />
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Obavještenja o prenosu fajlova"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Kada kopirate ili premještate fajlove u privatni prostor, možete primati obavještenja o napretku"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Nije moguće kopirati određene fajlove"</string>

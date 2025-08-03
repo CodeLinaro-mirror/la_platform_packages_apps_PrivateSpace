@@ -33,7 +33,8 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Trwa przenoszenie wybranego pliku do przestrzeni prywatnej}few{Trwa przenoszenie wybranych plików do przestrzeni prywatnej}many{Trwa przenoszenie wybranych plików do przestrzeni prywatnej}other{Trwa przenoszenie wybranych plików do przestrzeni prywatnej}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Wybrany plik został skopiowany do przestrzeni prywatnej}few{Wybrane pliki zostały skopiowane do przestrzeni prywatnej}many{Wybrane pliki zostały skopiowane do przestrzeni prywatnej}other{Wybrane pliki zostały skopiowane do przestrzeni prywatnej}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Wybrany plik został przeniesiony do przestrzeni prywatnej}few{Wybrane pliki zostały przeniesione do przestrzeni prywatnej}many{Wybrane pliki zostały przeniesione do przestrzeni prywatnej}other{Wybrane pliki zostały przeniesione do przestrzeni prywatnej}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Zobacz pliki"</string>
+    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
+    <skip />
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Powiadomienia o przesyłaniu plików"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Gdy kopiujesz lub przenosisz pliki do przestrzeni prywatnej, możesz otrzymywać powiadomienia o postępach"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Nie można skopiować niektórych plików"</string>

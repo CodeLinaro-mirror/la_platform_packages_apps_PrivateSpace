@@ -27,6 +27,7 @@
             android:exported="true"
             android:theme="@style/Theme.TransparentActivity"
             android:excludeFromRecents="true"
+            android:screenOrientation="user"
             android:featureFlag="android.multiuser.enable_moving_content_into_private_space"
             android:label="@string/private_space_activity_label">
             <intent-filter>

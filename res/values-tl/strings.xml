@@ -33,7 +33,8 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Inililipat sa iyong pribadong space ang napili mong file}one{Inililipat sa iyong pribadong space ang mga napili mong file}other{Inililipat sa iyong pribadong space ang mga napili mong file}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Nakopya sa iyong pribadong space ang napili mong file}one{Nakopya sa iyong pribadong space ang mga napili mong file}other{Nakopya sa iyong pribadong space ang mga napili mong file}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Nailipat sa iyong pribadong space ang napili mong file}one{Nailipat sa iyong pribadong space ang mga napili mong file}other{Nailipat sa iyong pribadong space ang mga napili mong file}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Ipakita ang mga file"</string>
+    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
+    <skip />
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Mga notification sa paglilipat ng file"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Kapag kumopya o naglipat ka ng mga file sa iyong pribadong space, puwede kang makatanggap ng mga notification para i-update ka sa pag-usad"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Hindi makopya ang ilang file"</string>

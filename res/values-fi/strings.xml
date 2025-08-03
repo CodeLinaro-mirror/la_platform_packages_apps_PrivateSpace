@@ -33,7 +33,8 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Valittua tiedostoa siirretään yksityiseen tilaan}other{Valittuja tiedostoja siirretään yksityiseen tilaan}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Valittu tiedosto on kopioitu yksityiseen tilaan}other{Valitut tiedostot on kopioitu yksityiseen tilaan}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Valittu tiedosto on siirretty yksityiseen tilaan}other{Valitut tiedostot on siirretty yksityiseen tilaan}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Näytä tiedostot"</string>
+    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
+    <skip />
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Tiedostonsiirtoilmoitukset"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Kun kopioit tai siirrät tiedostoja yksityiseen tilaan, saat ilmoituksia edistymisestä"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Joitakin tiedostoja ei voi kopioida"</string>

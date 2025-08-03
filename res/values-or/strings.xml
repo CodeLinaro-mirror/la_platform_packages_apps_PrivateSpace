@@ -33,7 +33,8 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{ଆପଣ ବାଛିଥିବା ଫାଇଲକୁ ଆପଣଙ୍କ ପ୍ରାଇଭେଟ ସ୍ପେସକୁ ମୁଭ କରାଯାଉଛି}other{ଆପଣ ବାଛିଥିବା ଫାଇଲଗୁଡ଼ିକୁ ଆପଣଙ୍କ ପ୍ରାଇଭେଟ ସ୍ପେସକୁ ମୁଭ କରାଯାଉଛି}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{ଆପଣ ବାଛିଥିବା ଫାଇଲକୁ ଆପଣଙ୍କ ପ୍ରାଇଭେଟ ସ୍ପେସରେ କପି କରାଯାଇଛି}other{ଆପଣ ବାଛିଥିବା ଫାଇଲଗୁଡ଼ିକୁ ଆପଣଙ୍କ ପ୍ରାଇଭେଟ ସ୍ପେସରେ କପି କରାଯାଇଛି}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{ଆପଣ ବାଛିଥିବା ଫାଇଲକୁ ଆପଣଙ୍କ ପ୍ରାଇଭେଟ ସ୍ପେସକୁ ମୁଭ କରାଯାଇଛି}other{ଆପଣ ବାଛିଥିବା ଫାଇଲଗୁଡ଼ିକୁ ଆପଣଙ୍କ ପ୍ରାଇଭେଟ ସ୍ପେସକୁ ମୁଭ କରାଯାଇଛି}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ଫାଇଲଗୁଡ଼ିକ ଦେଖାନ୍ତୁ"</string>
+    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
+    <skip />
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ଫାଇଲ ଟ୍ରାନ୍ସଫର ବିଜ୍ଞପ୍ତି"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"ଆପଣ ଫାଇଲଗୁଡ଼ିକୁ ଆପଣଙ୍କର ପ୍ରାଇଭେଟ ସ୍ପେସକୁ କପି କିମ୍ବା ମୁଭ କଲେ, ଆପଣଙ୍କୁ ପ୍ରୋଗ୍ରେସ ବିଷୟରେ ଅପଡେଟ କରିବା ପାଇଁ ଆପଣ ବିଜ୍ଞପ୍ତିଗୁଡ଼ିକ ପାଇପାରିବେ"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"କିଛି ଫାଇଲକୁ କପି କରାଯାଇପାରିବ ନାହିଁ"</string>

@@ -33,7 +33,8 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{ရွေးထားသောဖိုင်ကို သင်၏သီးသန့်နေရာသို့ ရွှေ့နေသည်}other{ရွေးထားသောဖိုင်များကို သင်၏သီးသန့်နေရာသို့ ရွှေ့နေသည်}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{ရွေးထားသောဖိုင်ကို သင်၏သီးသန့်နေရာသို့ မိတ္တူကူးလိုက်သည်}other{ရွေးထားသောဖိုင်များကို သင်၏သီးသန့်နေရာသို့ မိတ္တူကူးလိုက်သည်}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{ရွေးထားသောဖိုင်ကို သင်၏သီးသန့်နေရာသို့ ရွှေ့လိုက်သည်}other{ရွေးထားသောဖိုင်များကို သင်၏သီးသန့်နေရာသို့ ရွှေ့လိုက်သည်}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ဖိုင်များပြပါ"</string>
+    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
+    <skip />
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ဖိုင်လွှဲပြောင်းခြင်း အကြောင်းကြားချက်"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"ဖိုင်များကို သီးသန့်နေရာသို့ မိတ္တူကူး (သို့) ရွှေ့ပါက လုပ်ဆောင်ချက်အတွက် သင့်အားအပ်ဒိတ်လုပ်ရန် အကြောင်းကြားချက်များ ပို့မည်"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"ဖိုင်အချို့ကို မိတ္တူကူး၍မရပါ"</string>

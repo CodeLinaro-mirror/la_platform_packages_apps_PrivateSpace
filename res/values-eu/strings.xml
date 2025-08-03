@@ -33,7 +33,8 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Aukeratu duzun fitxategia eremu pribatura eramaten ari gara}other{Aukeratu dituzun fitxategiak eremu pribatura eramaten ari gara}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Kopiatu da aukeratu duzun fitxategia eremu pribatuan}other{Kopiatu dira aukeratu dituzun fitxategiak eremu pribatuan}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Eraman da aukeratu duzun fitxategia eremu pribatura}other{Eraman dira aukeratu dituzun fitxategiak eremu pribatura}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Erakutsi fitxategiak"</string>
+    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
+    <skip />
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Fitxategi-transferentziei buruzko jakinarazpenak"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Fitxategiak zure eremu pribatuan kopiatzen edo hartara eramaten dituzunean, garapenari buruzko jakinarazpenak jasoko dituzu"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Ezin dira kopiatu fitxategi batzuk"</string>

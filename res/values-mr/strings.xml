@@ -33,7 +33,8 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{तुमची निवडलेली फाइल तुमच्या खाजगी स्पेसमध्ये हलवली जात आहे}other{तुमच्या निवडलेल्या फाइल तुमच्या खाजगी स्पेसमध्ये हलवल्या जात आहेत}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{तुमची निवडलेली फाइल तुमच्या खाजगी स्पेसमध्ये कॉपी केली आहे}other{तुमच्या निवडलेल्या फाइल तुमच्या खाजगी स्पेसमध्ये कॉपी केल्या आहेत}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{तुमची निवडलेली फाइल तुमच्या खाजगी स्पेसमध्ये हलवली आहे}other{तुमच्या निवडलेल्या फाइल तुमच्या खाजगी स्पेसमध्ये हलवल्या आहेत}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"फाइल दाखवा"</string>
+    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
+    <skip />
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"फाइल ट्रान्सफरसंबंधित नोटिफिकेशन"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"तुम्ही तुमच्या खाजगी स्पेसमध्ये फाइल कॉपी केल्यास किंवा हलवल्यास, प्रगतीबाबत अपडेट मिळवण्यासाठी तुम्ही नोटिफिकेशन मिळवू शकता"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"काही फाइल कॉपी करू शकत नाही"</string>

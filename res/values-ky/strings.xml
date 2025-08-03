@@ -33,7 +33,8 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Тандалган файл жеке мейкиндигиңизге жылдырылууда}other{Тандалган файл жеке мейкиндигиңизге жылдырылууда}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Тандалган файл жеке мейкиндигиңизге көчүрүлдү}other{Тандалган файлдар жеке мейкиндигиңизге көчүрүлдү}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Тандалган файл жеке мейкиндигиңизге жылдырылды}other{Тандалган файлдар жеке мейкиндигиңизге жылдырылды}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Файлдарды көрсөтүү"</string>
+    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
+    <skip />
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Файлдын өткөрүлүшү жөнүндө билдирмелер"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Файлдарды жеке мейкиндикке көчүргөндө алардын көчүрүлүшү жөнүндө билдирмелерди алсаңыз болот"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Айрым файлдарды көчүрүү мүмкүн эмес"</string>
