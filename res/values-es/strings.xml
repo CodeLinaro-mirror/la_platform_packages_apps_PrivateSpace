@@ -33,8 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{El archivo seleccionado se está moviendo a tu espacio privado}many{Los archivos seleccionados se están moviendo a tu espacio privado}other{Los archivos seleccionados se están moviendo a tu espacio privado}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{El archivo seleccionado se ha copiado en tu espacio privado}many{Los archivos seleccionados se han copiado en tu espacio privado}other{Los archivos seleccionados se han copiado en tu espacio privado}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{El archivo seleccionado se ha movido a tu espacio privado}many{Los archivos seleccionados se han movido a tu espacio privado}other{Los archivos seleccionados se han movido a tu espacio privado}}"</string>
-    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{Mostrar archivo}many{Mostrar archivos}other{Mostrar archivos}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Notificaciones de transferencia de archivos"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Cuando copias o mueves archivos a tu espacio privado, puedes recibir notificaciones para estar al tanto del progreso"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"No se pueden copiar algunos archivos"</string>

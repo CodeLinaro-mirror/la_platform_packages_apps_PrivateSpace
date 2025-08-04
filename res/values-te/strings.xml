@@ -33,8 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{మీరు ఎంచుకున్న ఫైల్‌ను, మీ ప్రైవేట్ స్పేస్‌కు తరలిస్తున్నారు}other{మీరు ఎంచుకున్న ఫైల్స్‌ను, మీ ప్రైవేట్ స్పేస్‌కు తరలిస్తున్నారు}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{మీరు ఎంచుకున్న ఫైల్ మీ ప్రైవేట్ స్పేస్‌కు కాపీ అయింది}other{మీరు ఎంచుకున్న ఫైల్స్ మీ ప్రైవేట్ స్పేస్‌కు కాపీ అయ్యాయి}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{మీరు ఎంచుకున్న ఫైల్‌ను, మీ ప్రైవేట్ స్పేస్‌కు తరలించారు}other{మీరు ఎంచుకున్న ఫైల్స్‌ను, మీ ప్రైవేట్ స్పేస్‌కు తరలించారు}}"</string>
-    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{ఫైల్‌ను చూడండి}other{ఫైళ్లను చూడండి}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ఫైల్ బదిలీ నోటిఫికేషన్‌లు"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"మీరు ఫైళ్లను మీ ప్రైవేట్ స్పేస్‌కు తరలించినప్పుడు, ప్రోగ్రెస్ గురించి మీకు అప్‌డేట్ చేయడానికి మీరు నోటిఫికేషన్‌లను పొందవచ్చు"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"కొన్ని ఫైల్స్‌ను కాపీ చేయడం సాధ్యం కాదు"</string>
