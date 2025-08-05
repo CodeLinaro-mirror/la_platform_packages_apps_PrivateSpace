@@ -33,8 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{আপোনাৰ বাছনি কৰা ফাইলটো আপোনাৰ প্ৰাইভেট স্পে’চলৈ স্থানান্তৰ কৰি থকা হৈছে}one{আপোনাৰ বাছনি কৰা ফাইলসমূহ আপোনাৰ প্ৰাইভেট স্পে’চলৈ স্থানান্তৰ কৰি থকা হৈছে}other{আপোনাৰ বাছনি কৰা ফাইলসমূহ আপোনাৰ প্ৰাইভেট স্পে’চলৈ স্থানান্তৰ কৰি থকা হৈছে}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{আপোনাৰ বাছনি কৰা ফাইলটো আপোনাৰ প্ৰাইভেট স্পে’চলৈ প্ৰতিলিপি কৰা হৈছে}one{আপোনাৰ বাছনি কৰা ফাইলসমূহ আপোনাৰ প্ৰাইভেট স্পে’চলৈ প্ৰতিলিপি কৰা হৈছে}other{আপোনাৰ বাছনি কৰা ফাইলসমূহ আপোনাৰ প্ৰাইভেট স্পে’চলৈ প্ৰতিলিপি কৰা হৈছে}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{আপোনাৰ বাছনি কৰা ফাইলটো আপোনাৰ প্ৰাইভেট স্পে’চলৈ স্থানান্তৰ কৰা হৈছে}one{আপোনাৰ বাছনি কৰা ফাইলসমূহ আপোনাৰ প্ৰাইভেট স্পে’চলৈ স্থানান্তৰ কৰা হৈছে}other{আপোনাৰ বাছনি কৰা ফাইলসমূহ আপোনাৰ প্ৰাইভেট স্পে’চলৈ স্থানান্তৰ কৰা হৈছে}}"</string>
-    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{ফাইল দেখুৱাওক}one{ফাইলবোৰ দেখুৱাওক}other{ফাইলবোৰ দেখুৱাওক}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ফাইল স্থানান্তৰণৰ জাননী"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"আপুনি নিজৰ প্ৰাইভেট স্পে’চলৈ ফাইল প্ৰতিলিপি বা স্থানান্তৰ কৰিবলৈ, আপুনি প্ৰগতিৰ বিষয়ে আপডে’ট কৰিবলৈ জাননীসমূহ পাব পাৰে"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"কিছুমান ফাইল প্ৰতিলিপি কৰিব নোৱাৰি"</string>

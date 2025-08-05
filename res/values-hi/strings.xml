@@ -33,8 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{चुनी गई फ़ाइल को आपके प्राइवेट स्पेस में मूव किया जा रहा है}one{चुनी गई फ़ाइल को आपके प्राइवेट स्पेस में मूव किया जा रहा है}other{चुनी गई फ़ाइलों को आपके प्राइवेट स्पेस में मूव किया जा रहा है}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{चुनी गई फ़ाइल को आपके प्राइवेट स्पेस में कॉपी कर दिया गया}one{चुनी गई फ़ाइल को आपके प्राइवेट स्पेस में कॉपी कर दिया गया}other{चुनी गई फ़ाइलों को आपके प्राइवेट स्पेस में कॉपी कर दिया गया}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{चुनी गई फ़ाइल को आपके प्राइवेट स्पेस में मूव कर दिया गया}one{चुनी गई फ़ाइल को आपके प्राइवेट स्पेस में मूव कर दिया गया}other{चुनी गई फ़ाइलों को आपके प्राइवेट स्पेस में मूव कर दिया गया}}"</string>
-    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{फ़ाइल दिखाएं}one{फ़ाइल दिखाएं}other{फ़ाइलें दिखाएं}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"फ़ाइल ट्रांसफ़र करने से जुड़ी सूचनाएं"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"फ़ाइलों को प्राइवेट स्पेस में ले जाने या कॉपी करने पर, इसकी जानकारी देने के लिए आपको सूचनाएं मिल सकती हैं."</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"कुछ फ़ाइलों को कॉपी नहीं किया जा सकता"</string>
