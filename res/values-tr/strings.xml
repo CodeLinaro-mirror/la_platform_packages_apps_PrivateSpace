@@ -33,8 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Seçtiğiniz dosya özel alanınıza taşınıyor}other{Seçtiğiniz dosyalar özel alanınıza taşınıyor}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Seçtiğiniz dosya özel alanınıza kopyalandı}other{Seçtiğiniz dosyalar özel alanınıza kopyalandı}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Seçtiğiniz dosya özel alanınıza taşındı}other{Seçtiğiniz dosyalar özel alanınıza taşındı}}"</string>
-    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{Dosyayı göster}other{Dosyaları göster}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Dosya aktarımı bildirimleri"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Dosyaları özel alanınıza kopyaladığınızda veya taşıdığınızda ilerleme durumuyla ilgili güncelleme bildirimleri alabilirsiniz"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Bazı dosyalar kopyalanamıyor"</string>

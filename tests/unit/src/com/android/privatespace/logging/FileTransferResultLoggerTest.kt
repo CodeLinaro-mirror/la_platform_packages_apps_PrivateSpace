@@ -24,6 +24,8 @@ import android.os.statsd.privatespace.OperationType
 import android.os.statsd.privatespace.TransferErrorCode
 import android.os.statsd.privatespace.TransferResult
 import android.platform.test.annotations.RequiresFlagsEnabled
+import android.platform.test.flag.junit.CheckFlagsRule
+import android.platform.test.flag.junit.DeviceFlagsValueProvider
 import android.util.StatsEvent
 import android.util.StatsEventTestUtils
 import android.util.StatsLog
@@ -35,6 +37,7 @@ import com.google.common.truth.Truth.assertThat
 import com.google.protobuf.ExtensionRegistryLite
 import org.junit.After
 import org.junit.Before
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.Captor
@@ -44,6 +47,8 @@ import org.mockito.kotlin.argumentCaptor
 @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
 @RunWith(AndroidJUnit4::class)
 class FileTransferResultLoggerTest {
+
+    @get:Rule val checkFlagsRule: CheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
 
     @Captor val statsEventCaptor = argumentCaptor<StatsEvent>()
 

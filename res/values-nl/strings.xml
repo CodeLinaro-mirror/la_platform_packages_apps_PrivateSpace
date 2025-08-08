@@ -33,8 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Het gekozen bestand wordt verplaatst naar je privégedeelte}other{De gekozen bestanden worden verplaatst naar je privégedeelte}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Het gekozen bestand is gekopieerd naar je privégedeelte}other{De gekozen bestanden zijn gekopieerd naar je privégedeelte}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Het gekozen bestand is verplaatst naar je privégedeelte}other{De gekozen bestanden zijn verplaatst naar je privégedeelte}}"</string>
-    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{Bestand tonen}other{Bestanden tonen}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Meldingen over bestandsoverdracht"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Als je bestanden naar je privégedeelte kopieert of verplaatst, kun je meldingen krijgen over de voortgang"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Kan sommige bestanden niet kopiëren"</string>

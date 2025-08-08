@@ -33,8 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Fișierul ales este mutat în spațiul privat}few{Fișierele alese sunt mutate în spațiul privat}other{Fișierele alese sunt mutate în spațiul privat}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Fișierul ales a fost copiat în spațiul privat}few{Fișierele alese au fost copiate în spațiul privat}other{Fișierele alese au fost copiate în spațiul privat}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Fișierul ales a fost mutat în spațiul privat}few{Fișierele alese au fost mutate în spațiul privat}other{Fișierele alese au fost mutate în spațiul privat}}"</string>
-    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{Afișează fișierul}few{Afișează fișierele}other{Afișează fișierele}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Notificări privind transferul de fișiere"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Când copiezi sau muți fișiere în spațiul privat, poți primi notificări pentru a fi la curent cu progresul"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Nu se pot copia unele fișiere"</string>

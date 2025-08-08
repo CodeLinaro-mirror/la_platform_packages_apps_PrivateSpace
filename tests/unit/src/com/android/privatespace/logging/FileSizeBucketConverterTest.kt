@@ -18,6 +18,8 @@ package com.android.privatespace.logging
 
 import android.multiuser.Flags
 import android.platform.test.annotations.RequiresFlagsEnabled
+import android.platform.test.flag.junit.CheckFlagsRule
+import android.platform.test.flag.junit.DeviceFlagsValueProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.privatespace.PrivateSpaceStatsLog
 import com.android.privatespace.logging.FileSizeBucketConverter.fiveHundredKb
@@ -31,12 +33,15 @@ import com.android.privatespace.logging.FileSizeBucketConverter.tenKb
 import com.android.privatespace.logging.FileSizeBucketConverter.tenMb
 import com.android.privatespace.logging.FileSizeBucketConverter.twoGb
 import kotlin.test.assertEquals
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 
 @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
 @RunWith(AndroidJUnit4::class)
 class FileSizeBucketConverterTest {
+    @get:Rule val checkFlagsRule: CheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
+
     // Expected result constants
     private val unknown =
         PrivateSpaceStatsLog

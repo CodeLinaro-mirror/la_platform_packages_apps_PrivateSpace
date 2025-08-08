@@ -22,6 +22,8 @@ import android.multiuser.Flags
 import android.os.Environment
 import android.os.UserHandle
 import android.platform.test.annotations.RequiresFlagsEnabled
+import android.platform.test.flag.junit.CheckFlagsRule
+import android.platform.test.flag.junit.DeviceFlagsValueProvider
 import android.util.Log
 import androidx.compose.ui.semantics.text
 import androidx.test.InstrumentationRegistry
@@ -45,6 +47,7 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.runBlocking
 import org.junit.After
 import org.junit.Before
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 
@@ -52,6 +55,8 @@ import org.junit.runner.RunWith
 @RunWith(BedsteadJUnit4::class)
 @RequireRunOnPrivateProfile
 class MoveContentEndToEndTest {
+    @get:Rule val checkFlagsRule: CheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
+
     private lateinit var context: Context
     private lateinit var parentContext: Context
     private lateinit var device: UiDevice

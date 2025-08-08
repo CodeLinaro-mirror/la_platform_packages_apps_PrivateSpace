@@ -33,8 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{ඔබ තෝරාගත් ගොනුව ඔබේ රහසිගත අවකාශයට ගෙන යමින් පවතී}one{ඔබ තෝරාගත් ගොනු ඔබේ රහසිගත අවකාශයට ගෙන යමින් පවතී}other{ඔබ තෝරාගත් ගොනු ඔබේ රහසිගත අවකාශයට ගෙන යමින් පවතී}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{ඔබ තෝරාගත් ගොනුව ඔබේ රහසිගත අවකාශයට පිටපත් කරන ලදි}one{ඔබ තෝරාගත් ගොනු ඔබේ රහසිගත අවකාශයට පිටපත් කරන ලදි}other{ඔබ තෝරාගත් ගොනු ඔබේ රහසිගත අවකාශයට පිටපත් කරන ලදි}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{ඔබ තෝරාගත් ගොනුව ඔබේ රහසිගත අවකාශයට ගෙන යන ලදි}one{ඔබ තෝරාගත් ගොනු ඔබේ රහසිගත අවකාශයට ගෙන යන ලදි}other{ඔබ තෝරාගත් ගොනු ඔබේ රහසිගත අවකාශයට ගෙන යන ලදි}}"</string>
-    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{ගොනුව පෙන්වන්න}one{ගොනු පෙන්වන්න}other{ගොනු පෙන්වන්න}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ගොනු මාරු කිරීමේ දැනුම්දීම්"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"ඔබ ඔබේ රහසිගත අවකාශයට ගොනු පිටපත් කරන විට හෝ ගෙන යන විට, ප්‍රගතිය පිළිබඳව ඔබව යාවත්කාලීන කිරීමට ඔබට දැනුම්දීම් ලැබිය හැක"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"සමහර ගොනු පිටපත් කළ නොහැක"</string>
