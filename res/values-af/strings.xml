@@ -33,8 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Jou gekose lêer word tans na jou privaat ruimte geskuif}other{Jou gekose lêers word tans na jou privaat ruimte geskuif}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Jou gekose lêer is na jou privaat ruimte gekopieer}other{Jou gekose lêers is na jou privaat ruimte gekopieer}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Jou gekose lêer is na jou privaat ruimte geskuif}other{Jou gekose lêers is na jou privaat ruimte geskuif}}"</string>
-    <!-- no translation found for filetransfer_notification_action_label (7127650537841749589) -->
-    <skip />
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{Wys lêer}other{Wys lêers}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Kennisgewings oor lêeroordrag"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Wanneer jy lêers na jou privaat ruimte kopieer of skuif, kan jy kennisgewings ontvang om jou op te dateer oor hoe dit vorder"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Kan sommige lêers nie kopieer nie"</string>
