@@ -31,8 +31,8 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.dimensionResource
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.DialogProperties
 
 /**
@@ -55,29 +55,59 @@ fun ThreeButtonAlertDialog(
     ) {
         Surface(
             shape = MaterialTheme.shapes.extraLarge,
-            tonalElevation = 5.dp,
-            modifier = Modifier.padding(horizontal = 24.dp),
+            tonalElevation = dimensionResource(id = R.dimen.three_button_alert_elevation),
+            modifier =
+                Modifier.padding(
+                    horizontal =
+                        dimensionResource(id = R.dimen.three_button_alert_padding_horizontal)
+                ),
         ) {
-            Column(modifier = Modifier.padding(24.dp)) {
+            Column(
+                modifier =
+                    Modifier.padding(
+                        dimensionResource(id = R.dimen.three_button_alert_padding_column)
+                    )
+            ) {
                 Text(
                     text = title,
                     style = MaterialTheme.typography.headlineSmall,
                     modifier = Modifier.align(Alignment.CenterHorizontally),
                     textAlign = TextAlign.Center,
                 )
-                Spacer(modifier = Modifier.height(16.dp))
+                Spacer(
+                    modifier =
+                        Modifier.height(
+                            dimensionResource(id = R.dimen.three_button_alert_spacing_headline_body)
+                        )
+                )
                 Text(
                     text = message,
                     style = MaterialTheme.typography.bodyMedium,
                     modifier = Modifier.align(Alignment.CenterHorizontally),
                     textAlign = TextAlign.Center,
                 )
-                Spacer(modifier = Modifier.height(24.dp))
+                Spacer(
+                    modifier =
+                        Modifier.height(
+                            dimensionResource(id = R.dimen.three_button_alert_spacing_body_buttons)
+                        )
+                )
 
                 FlowRow(
                     modifier = Modifier.fillMaxWidth(),
-                    verticalArrangement = Arrangement.spacedBy(8.dp),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp, alignment = Alignment.End),
+                    verticalArrangement =
+                        Arrangement.spacedBy(
+                            dimensionResource(
+                                id = R.dimen.three_button_alert_button_spacing_vertical
+                            )
+                        ),
+                    horizontalArrangement =
+                        Arrangement.spacedBy(
+                            dimensionResource(
+                                id = R.dimen.three_button_alert_button_spacing_horizontal
+                            ),
+                            alignment = Alignment.End,
+                        ),
                 ) {
                     dismissButton()
                     Spacer(modifier = Modifier.weight(1.0f))

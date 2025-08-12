@@ -31,9 +31,9 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.dimensionResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.DialogProperties
 
 internal const val CIRCULAR_PROGRESS_INDICATOR_TEST_TAG = "CIRCULAR_PROGRESS_INDICATOR"
@@ -167,7 +167,11 @@ private fun buildErrorDialog(viewModel: PrivateSpaceViewModel, title: String, me
             }
         },
         properties = DialogProperties(usePlatformDefaultWidth = false),
-        modifier = Modifier.padding(horizontal = 24.dp),
+        modifier =
+            Modifier.padding(
+                horizontal =
+                    dimensionResource(id = R.dimen.private_space_alert_error_padding_horizontal)
+            ),
     )
 }
 
