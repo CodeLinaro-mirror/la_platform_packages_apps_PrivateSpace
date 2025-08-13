@@ -19,7 +19,6 @@ package com.android.privatespace.filetransfer
 import android.content.ContentValues
 import android.content.Context
 import android.net.Uri
-import android.os.SystemClock
 import android.provider.DocumentsContract
 import android.provider.MediaStore
 import android.util.Log
@@ -43,6 +42,7 @@ class FileTransferManagerImpl(
     private var fileTransferStateRepository: IFileTransferStateRepository,
     private var storageHelper: StorageHelper = StorageHelperImpl,
     private var filesLoggingDetails: FilesLoggingDetails = FilesLoggingDetails(),
+    private var clock: SystemClockWrapper = SystemClockWrapper(),
 ) : IFileTransferManager {
     private val contentResolver = context.contentResolver
     private var lastUpdatedTime: Long = 0L
@@ -77,7 +77,7 @@ class FileTransferManagerImpl(
                 },
             )
 
-        lastUpdatedTime = SystemClock.elapsedRealtime()
+        lastUpdatedTime = clock.elapsedRealtime()
 
         val availableDeviceStorage = storageHelper.getAvailableDeviceStorage()
         if (totalBytes > availableDeviceStorage) {
@@ -132,7 +132,6 @@ class FileTransferManagerImpl(
                         )
                     }
                 }
-            // TODO(b/400701740): add a test that the original file is not removed when copy failed
             if (copySuccess && removeFileIfRequired(sourceUri, keepOriginal, mimeType)) {
                 filesLoggingDetails.addSuccessFileDetails(
                     // TODO(b/400696164): refactor StorageHelper to support size-per-file info
@@ -294,7 +293,7 @@ class FileTransferManagerImpl(
                                 (((totalCopiedBytes + currentFileCopiedBytes) * 100) / totalBytes)
                                     .toInt()
                             }
-                        val currentTime = SystemClock.elapsedRealtime()
+                        val currentTime = clock.elapsedRealtime()
 
                         if (
                             currentTime - lastUpdatedTime > PROGRESS_NOTIFICATION_UPDATE_INTERVAL_MS

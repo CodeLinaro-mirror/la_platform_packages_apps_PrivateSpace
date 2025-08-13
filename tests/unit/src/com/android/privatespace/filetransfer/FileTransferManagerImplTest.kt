@@ -50,6 +50,7 @@ import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.Mockito.inOrder
 import org.mockito.Mockito.verify
 import org.mockito.MockitoSession
 import org.mockito.kotlin.any
@@ -81,6 +82,7 @@ class FileTransferManagerImplTest {
     private val mockInsertUri: Uri = mock()
     private val mockInputStream: InputStream = mock()
     private val mockOutputStream: OutputStream = mock()
+    private val mockClock: SystemClockWrapper = mock()
     private lateinit var mockitoSession: MockitoSession
     private val statsEventCaptor = argumentCaptor<StatsEvent>()
     private val registry = ExtensionRegistryLite.newInstance()
@@ -118,6 +120,7 @@ class FileTransferManagerImplTest {
                 context = mockContext,
                 fileTransferStateRepository = mockFileTransferStateRepository,
                 storageHelper = mockStorageHelper,
+                clock = mockClock,
             )
     }
 
@@ -307,6 +310,70 @@ class FileTransferManagerImplTest {
             )
             .inOrder()
         assertThat(event.successFileMimeTypesCount).isEqualTo(2)
+    }
+
+    @Test
+    fun transferFiles_copySuccess_doesNotRemoveOriginal() = runTest {
+        val keepOriginal = true
+        val testData = "file content".toByteArray()
+
+        whenever(mockInputStream.read(any())).thenAnswer {
+            val buffer = it.arguments[0] as ByteArray
+            System.arraycopy(testData, 0, buffer, 0, testData.size)
+            // In the next call, return -1 to signify the end of the stream
+            whenever(mockInputStream.read(any())).thenReturn(-1)
+            return@thenAnswer testData.size
+        }
+
+        fileTransferManagerImpl.transferFiles(uris, keepOriginal, PATH)
+        val inOrder = inOrder(mockContentResolver, mockOutputStream)
+        inOrder.verify(mockContentResolver).openInputStream(mockUri)
+        inOrder.verify(mockContentResolver).openOutputStream(mockInsertUri)
+        inOrder.verify(mockOutputStream).write(any(), eq(0), eq(testData.size))
+
+        ExtendedMockito.verify({ DocumentsContract.deleteDocument(any(), eq(mockUri)) }, never())
+    }
+
+    @Test
+    fun transferFiles_moveSuccess_removesOriginal() = runTest {
+        val keepOriginal = false
+        ExtendedMockito.doReturn(true).`when` { DocumentsContract.deleteDocument(any(), any()) }
+
+        fileTransferManagerImpl.transferFiles(uris, keepOriginal, PATH)
+
+        verify(mockContentResolver).openInputStream(mockUri)
+        verify(mockContentResolver).openOutputStream(mockInsertUri)
+
+        ExtendedMockito.verify { DocumentsContract.deleteDocument(mockContentResolver, mockUri) }
+    }
+
+    @Test
+    fun transferFiles_copyFails_doesNotRemoveOriginal() = runTest {
+        val keepOriginal = false
+        whenever(mockInputStream.read(any())).thenThrow(IOException("Disk full"))
+
+        fileTransferManagerImpl.transferFiles(uris, keepOriginal, PATH)
+
+        ExtendedMockito.verify({ DocumentsContract.deleteDocument(any(), any()) }, never())
+    }
+
+    @Test
+    fun transferFiles_updatesProgressNotification() = runTest {
+        val totalBytes = 1000L
+        val chunkSize = 100
+        whenever(mockStorageHelper.calculateTotalSize(any(), any(), any())).thenReturn(totalBytes)
+
+        // Simulate reading two chunks of data before the stream ends
+        whenever(mockInputStream.read(any()))
+            .thenReturn(chunkSize) // First read
+            .thenReturn(chunkSize) // Second read
+            .thenReturn(-1) // End of stream
+
+        whenever(mockClock.elapsedRealtime()).thenReturn(0L).thenReturn(100L).thenReturn(1200L)
+
+        fileTransferManagerImpl.transferFiles(uris, true, PATH)
+
+        verify(mockNotificationsHelper).updateProgressNotification(eq(20), eq(1), eq(true))
     }
 
     private fun getPrivateSpaceMoveContentStatsEvent(): PrivateSpaceMoveContentEvent {
