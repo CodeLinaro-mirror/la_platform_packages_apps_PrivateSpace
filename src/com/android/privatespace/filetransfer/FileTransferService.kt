@@ -93,7 +93,6 @@ class FileTransferService(
             }
         }
             ?:
-            // TODO(b/401000421): Notify the user that we are unable to read the files
             Log.e(TAG, "Unable to parse uris from the intent: $intent")
 
         return START_NOT_STICKY
