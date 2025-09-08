@@ -21,7 +21,6 @@ import android.content.Intent
 import android.content.IntentSender
 import android.content.IntentSender.SendIntentException
 import android.content.pm.LauncherApps
-import android.net.Uri
 import android.os.Bundle
 import android.provider.DocumentsContract
 import android.util.Log
@@ -32,7 +31,9 @@ import androidx.activity.result.ActivityResultLauncher
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
 import androidx.annotation.VisibleForTesting
+import androidx.lifecycle.lifecycleScope
 import java.util.function.Supplier
+import kotlinx.coroutines.launch
 
 /**
  * The main activity for the Private Space system app.
@@ -64,16 +65,20 @@ class PrivateSpaceActivity : ComponentActivity() {
 
         documentPickerLauncher =
             registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
-                if (result.resultCode == RESULT_OK) {
-                    result.data?.let { handleDocumentSelection(it) }
-                } else {
-                    Log.w(
-                        TAG,
-                        "Document picker activity result not OK: resultCode = ${result.resultCode}",
-                    )
-                    viewModel.finishFlow()
+                viewModel.onDocumentSelectionFromDocumentPicker(
+                    result,
+                    applicationContext.contentResolver,
+                )
+            }
+
+        lifecycleScope.launch {
+            viewModel.uiEventFlow.collect { event ->
+                when (event) {
+                    PrivateSpaceUIEvent.SHOW_CANNOT_TRANSFER_FROM_SAME_USER_TOAST ->
+                        showCannotTransferFromSameUserToast()
                 }
             }
+        }
 
         setContent {
             PrivateSpaceAppTheme {
@@ -183,44 +188,6 @@ class PrivateSpaceActivity : ComponentActivity() {
                 viewModel.finishFlow()
             }
         } ?: run { Log.e(TAG, "Failed to get IntentSender") }
-    }
-
-    private fun handleDocumentSelection(data: Intent) {
-        val uris = getValidatedUriList(data)
-        if (viewModel.validateSelectedFileLimits(applicationContext, uris)) {
-            viewModel.showMoveFilesDialog(uris)
-        }
-    }
-
-    private fun getValidatedUriList(data: Intent): ArrayList<Uri> {
-        // Single Uri is passed in intent's data, multiple uris in clip data
-        data.data?.let {
-            if (isUriFromSameUser(it)) {
-                showCannotTransferFromSameUserToast()
-                return arrayListOf()
-            }
-            return arrayListOf(it)
-        }
-        data.clipData?.let { clipData ->
-            val uriList = ArrayList<Uri>()
-            for (i in 0 until clipData.itemCount) {
-                val uri = clipData.getItemAt(i).uri
-                if (isUriFromSameUser(uri)) {
-                    showCannotTransferFromSameUserToast()
-                    return arrayListOf()
-                }
-                uriList.add(uri)
-            }
-            return uriList
-        }
-        return arrayListOf()
-    }
-
-    private fun isUriFromSameUser(uri: Uri): Boolean {
-        // DocumentsUI uris contain a user id as part of the authority if the file is from a
-        // different user than the current user. If the user is null, the file is from the current
-        // user.
-        return uri.userInfo == null
     }
 
     private fun showCannotTransferFromSameUserToast() {

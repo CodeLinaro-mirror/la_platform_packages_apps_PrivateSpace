@@ -15,11 +15,15 @@
  */
 package com.android.privatespace
 
+import android.app.Activity.RESULT_OK
+import android.content.ContentResolver
 import android.content.Context
 import android.content.Intent
+import android.multiuser.Flags
 import android.net.Uri
 import android.os.Environment
 import android.util.Log
+import androidx.activity.result.ActivityResult
 import androidx.annotation.OpenForTesting
 import androidx.annotation.VisibleForTesting
 import androidx.compose.runtime.getValue
@@ -35,6 +39,8 @@ import com.android.privatespace.filetransfer.FileTransferStateRepository
 import com.android.privatespace.filetransfer.IFileTransferStateRepository
 import com.android.privatespace.logging.FileTransferResultLogger
 import java.util.ArrayList
+import kotlinx.coroutines.flow.MutableSharedFlow
+import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeoutOrNull
 
@@ -50,6 +56,7 @@ open class PrivateSpaceViewModel(
         internal const val MAXIMUM_TRANSFER_BYTES_ALLOWED: Long = 2_000_000_000L
         internal const val MAXIMUM_NUMBER_OF_FILES_ALLOWED: Int = 100
         internal const val TRANSFER_STATUS_TIMEOUT_MS = 3_000L // 3 seconds
+        internal const val FILE_LIMIT_CHECK_TIMEOUT_MS = 3_000L // 3 seconds
     }
 
     open var uiState by mutableStateOf(PrivateSpaceUiState.STARTED)
@@ -57,6 +64,9 @@ open class PrivateSpaceViewModel(
 
     var isPreviousTransferCopy: Boolean = true
         private set
+
+    private val _uiEventFlow = MutableSharedFlow<PrivateSpaceUIEvent>()
+    val uiEventFlow = _uiEventFlow.asSharedFlow()
 
     @VisibleForTesting internal var fileUris: ArrayList<Uri> = ArrayList()
 
@@ -96,6 +106,87 @@ open class PrivateSpaceViewModel(
         }
     }
 
+    internal fun onDocumentSelectionFromDocumentPicker(
+        result: ActivityResult,
+        contentResolver: ContentResolver,
+    ) {
+        uiState = PrivateSpaceUiState.CHECKING_PROGRESS_INDICATOR
+        if (result.resultCode == RESULT_OK) {
+            result.data?.let { validateAndTransferSelectedDocuments(it, contentResolver) }
+        } else {
+            Log.w(TAG, "Document picker activity result not OK: resultCode = ${result.resultCode}")
+            finishFlow()
+        }
+    }
+
+    private fun validateAndTransferSelectedDocuments(
+        resultIntent: Intent,
+        contentResolver: ContentResolver,
+    ) {
+        val uris = getValidatedUriList(resultIntent)
+
+        if (Flags.privateSpaceFileLimitCheckTimeout()) {
+            viewModelScope.launch {
+                val passedFileLimitChecks =
+                    withTimeoutOrNull(FILE_LIMIT_CHECK_TIMEOUT_MS) {
+                        validateSelectedFileLimits(uris, contentResolver)
+                    }
+                Log.d(
+                    TAG,
+                    "File limit checks result: ${passedFileLimitChecks?.let { "passed=$it" } ?: "timed out"}",
+                )
+                // Proceed if the check timed out or checks have passed
+                if (passedFileLimitChecks == null || passedFileLimitChecks) {
+                    showMoveFilesDialog(uris)
+                }
+            }
+        } else {
+            viewModelScope.launch {
+                if (validateSelectedFileLimits(uris, contentResolver)) {
+                    showMoveFilesDialog(uris)
+                }
+            }
+        }
+    }
+
+    private fun getValidatedUriList(resultIntent: Intent): ArrayList<Uri> {
+        // Single Uri is passed in intent's data, multiple uris in clip data
+        resultIntent.data?.let {
+            if (isUriFromSameUser(it)) {
+                sendCannotTransferFromSameUserEvent()
+                return arrayListOf()
+            }
+            return arrayListOf(it)
+        }
+        resultIntent.clipData?.let { clipData ->
+            val uriList = ArrayList<Uri>()
+            for (i in 0 until clipData.itemCount) {
+                val uri = clipData.getItemAt(i).uri
+                if (isUriFromSameUser(uri)) {
+                    sendCannotTransferFromSameUserEvent()
+                    return arrayListOf()
+                }
+                uriList.add(uri)
+            }
+            return uriList
+        }
+        return arrayListOf()
+    }
+
+    @OpenForTesting
+    internal fun isUriFromSameUser(uri: Uri): Boolean {
+        // DocumentsUI uris contain a user id as part of the authority if the file is from a
+        // different user than the current user. If the user is null, the file is from the current
+        // user.
+        return uri.userInfo == null
+    }
+
+    private fun sendCannotTransferFromSameUserEvent() {
+        viewModelScope.launch {
+            _uiEventFlow.emit(PrivateSpaceUIEvent.SHOW_CANNOT_TRANSFER_FROM_SAME_USER_TOAST)
+        }
+    }
+
     @OpenForTesting
     open fun isCopyOperationForErrorDialog(): Boolean {
         return isPreviousTransferCopy
@@ -124,7 +215,11 @@ open class PrivateSpaceViewModel(
         uiState = PrivateSpaceUiState.FINISHED
     }
 
-    fun validateSelectedFileLimits(context: Context, uris: List<Uri>): Boolean {
+    @OpenForTesting
+    internal suspend fun validateSelectedFileLimits(
+        uris: List<Uri>,
+        contentResolver: ContentResolver,
+    ): Boolean {
         val numberOfFiles = uris.size
         if (numberOfFiles > MAXIMUM_NUMBER_OF_FILES_ALLOWED) {
             uiState = PrivateSpaceUiState.SHOW_TOO_MANY_FILES_SELECTED_DIALOG
@@ -143,7 +238,7 @@ open class PrivateSpaceViewModel(
         }
         val totalBytes =
             storageHelper.calculateTotalSize(
-                context,
+                contentResolver,
                 uris,
                 { uri, e ->
                     Log.e(

@@ -66,7 +66,7 @@ class FileTransferManagerImpl(
 
         val totalBytes =
             storageHelper.calculateTotalSize(
-                context,
+                contentResolver,
                 uris,
                 { uri, e ->
                     Log.e(

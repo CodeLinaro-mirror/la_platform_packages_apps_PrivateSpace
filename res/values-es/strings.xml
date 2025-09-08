@@ -19,7 +19,7 @@
     <string name="private_space_app_label" msgid="4816454052314284927">"Espacio privado"</string>
     <string name="private_space_activity_label" msgid="6398452817737883771">"Añadir"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Añadir archivos"</string>
-    <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Instalar aplicaciones"</string>
+    <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Instalar apps"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"¿Mover o copiar archivos?"</string>
     <string name="move_files_dialog_summary" msgid="5669539681627056766">"Si mueves estos archivos a tu espacio privado, se eliminarán de sus carpetas originales"</string>
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Mover"</string>
