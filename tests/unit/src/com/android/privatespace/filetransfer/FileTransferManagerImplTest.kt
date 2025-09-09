@@ -44,6 +44,7 @@ import com.google.protobuf.ExtensionRegistryLite
 import java.io.FileNotFoundException
 import java.io.InputStream
 import java.io.OutputStream
+import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.test.runTest
 import org.junit.After
 import org.junit.Before
@@ -90,7 +91,7 @@ class FileTransferManagerImplTest {
     private val uris = listOf(mockUri)
 
     @Before
-    fun setUp() {
+    fun setUp() = runBlocking {
         mockitoSession =
             mockitoSession()
                 .strictness(Strictness.LENIENT)

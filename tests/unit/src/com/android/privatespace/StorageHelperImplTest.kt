@@ -17,7 +17,6 @@
 package com.android.privatespace
 
 import android.content.ContentResolver
-import android.content.Context
 import android.net.Uri
 import android.os.Environment
 import android.os.ParcelFileDescriptor
@@ -29,6 +28,7 @@ import com.android.dx.mockito.inline.extended.ExtendedMockito.mockitoSession
 import com.google.common.truth.Truth.assertThat
 import java.io.File
 import java.io.FileNotFoundException
+import kotlinx.coroutines.test.runTest
 import org.junit.After
 import org.junit.Before
 import org.junit.Test
@@ -42,7 +42,6 @@ import org.mockito.quality.Strictness
 
 @RunWith(AndroidJUnit4::class)
 class StorageHelperImplTest {
-    private lateinit var mockContext: Context
     private lateinit var mockContentResolver: ContentResolver
     private lateinit var storageHelper: StorageHelper
 
@@ -72,9 +71,7 @@ class StorageHelperImplTest {
                 .mockStatic(Os::class.java)
                 .startMocking()
 
-        mockContext = mock()
         mockContentResolver = mock()
-        whenever(mockContext.contentResolver).thenReturn(mockContentResolver)
         storageHelper = StorageHelperImpl
     }
 
@@ -91,7 +88,7 @@ class StorageHelperImplTest {
     }
 
     @Test
-    fun getAvailableDeviceStorage_returnsCorrectCalculation() {
+    fun getAvailableDeviceStorage_returnsCorrectCalculation() = runTest {
         val mockFile = mock<File>()
         whenever(mockFile.path).thenReturn("/storage/emulated/0")
         ExtendedMockito.doReturn(mockFile).`when` { Environment.getExternalStorageDirectory() }
@@ -120,17 +117,17 @@ class StorageHelperImplTest {
     }
 
     @Test
-    fun calculateTotalSize_success_returnsTotalSize() {
+    fun calculateTotalSize_success_returnsTotalSize() = runTest {
         whenever(mockContentResolver.openFileDescriptor(TEST_URI_1, "r")).thenReturn(pfd1)
         whenever(mockContentResolver.openFileDescriptor(TEST_URI_2, "r")).thenReturn(pfd2)
 
-        val totalSize = storageHelper.calculateTotalSize(mockContext, uris) { _, _ -> }
+        val totalSize = storageHelper.calculateTotalSize(mockContentResolver, uris) { _, _ -> }
 
         assertThat(totalSize).isEqualTo(PDF_1_FILE_SIZE + PDF_2_FILE_SIZE)
     }
 
     @Test
-    fun calculateTotalSize_fileNotFound_callsOnError() {
+    fun calculateTotalSize_fileNotFound_callsOnError() = runTest {
         var errorUri: Uri? = null
         var errorException: Exception? = null
 
@@ -139,7 +136,7 @@ class StorageHelperImplTest {
             .thenThrow(FileNotFoundException("File not found"))
 
         val totalSize =
-            storageHelper.calculateTotalSize(mockContext, uris) { uri, e ->
+            storageHelper.calculateTotalSize(mockContentResolver, uris) { uri, e ->
                 errorUri = uri
                 errorException = e
             }
@@ -150,7 +147,7 @@ class StorageHelperImplTest {
     }
 
     @Test
-    fun calculateTotalSize_nullFileDescriptor_callsOnError() {
+    fun calculateTotalSize_nullFileDescriptor_callsOnError() = runTest {
         var errorUri: Uri? = null
         var errorException: Exception? = null
 
@@ -158,7 +155,7 @@ class StorageHelperImplTest {
         whenever(mockContentResolver.openFileDescriptor(TEST_URI_2, "r")).thenReturn(null)
 
         val totalSize =
-            storageHelper.calculateTotalSize(mockContext, uris) { uri, e ->
+            storageHelper.calculateTotalSize(mockContentResolver, uris) { uri, e ->
                 errorUri = uri
                 errorException = e
             }
