@@ -35,6 +35,11 @@ class BootCompletedBroadcastReceiver : BroadcastReceiver() {
 
     override fun onReceive(context: Context, intent: Intent) {
         if (intent.action == Intent.ACTION_BOOT_COMPLETED) {
+
+            if (PrivateSpaceActivityDisabler.disableActivityIfNotPrivateProfile(context)) {
+                return
+            }
+
             val pendingResult = goAsync()
             coroutineScope.launch {
                 //  Check and handle the last known file transfer state

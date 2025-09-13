@@ -41,7 +41,8 @@ import androidx.test.espresso.intent.matcher.IntentMatchers.hasCategories
 import androidx.test.espresso.intent.matcher.IntentMatchers.hasExtra
 import androidx.test.espresso.intent.matcher.IntentMatchers.hasType
 import androidx.test.espresso.intent.rule.IntentsRule
-import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.bedstead.harrier.BedsteadJUnit4
+import com.android.bedstead.multiuser.annotations.RequireRunOnPrivateProfile
 import com.android.dx.mockito.inline.extended.ExtendedMockito
 import com.android.dx.mockito.inline.extended.ExtendedMockito.mockitoSession
 import com.google.common.truth.Truth.assertThat
@@ -64,8 +65,9 @@ import org.mockito.kotlin.times
 import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
 
+@RequireRunOnPrivateProfile
 @OptIn(ExperimentalCoroutinesApi::class)
-@RunWith(AndroidJUnit4::class)
+@RunWith(BedsteadJUnit4::class)
 class PrivateSpaceActivityTest {
 
     @get:Rule val intentsTestRule = IntentsRule()

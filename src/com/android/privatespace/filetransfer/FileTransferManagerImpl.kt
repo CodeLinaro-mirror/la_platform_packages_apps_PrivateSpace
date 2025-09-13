@@ -152,7 +152,7 @@ class FileTransferManagerImpl(
      * partial transfer notification will be displayed. Otherwise a successful transfer completion
      * notification will be shown.
      */
-    fun postEndOfTransferNotification(numberOfFiles: Int, keepOriginal: Boolean) {
+    override fun postEndOfTransferNotification(numberOfFiles: Int, keepOriginal: Boolean) {
         if (filesLoggingDetails.failedFileDetails.isEmpty()) {
             notificationsHelper.displaySuccessfulCompletionNotification(numberOfFiles, keepOriginal)
         } else {

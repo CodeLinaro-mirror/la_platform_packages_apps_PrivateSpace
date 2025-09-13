@@ -15,6 +15,7 @@
 -->
 <configuration description="Tests for PrivateSpace">
     <option name="test-suite-tag" value="device-tests" />
+    <option name="config-descriptor:metadata" key="parameter" value="multiuser" />
     <target_preparer class="com.android.tradefed.targetprep.TestAppInstallSetup">
         <option name="test-file-name" value="PrivateSpaceTests.apk" />
     </target_preparer>
@@ -23,5 +24,7 @@
         <option name="package" value="com.android.privatespace.tests" />
         <option name="runner" value="androidx.test.runner.AndroidJUnitRunner" />
         <option name="hidden-api-checks" value="false" />
+        <option name="exclude-annotation" value="com.android.bedstead.harrier.annotations.RequireRunOnWorkProfile" />
+        <option name="exclude-annotation" value="com.android.bedstead.harrier.annotations.RequireRunOnSecondaryUser" />
     </test>
 </configuration>
