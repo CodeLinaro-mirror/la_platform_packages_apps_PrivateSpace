@@ -63,6 +63,10 @@ class PrivateSpaceActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
+        if (PrivateSpaceActivityDisabler.disableActivityIfNotPrivateProfile(applicationContext)) {
+            return
+        }
+
         documentPickerLauncher =
             registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
                 viewModel.onDocumentSelectionFromDocumentPicker(

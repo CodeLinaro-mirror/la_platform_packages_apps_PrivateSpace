@@ -18,9 +18,18 @@ package com.android.privatespace.filetransfer
 
 import android.net.Uri
 
+/**
+ * Interface for managing file transfers within Private Space.
+ *
+ * This interface defines methods for transferring files and posting notifications about the
+ * transfer status.
+ */
 interface IFileTransferManager {
     /*
      * Copy the given files and remove the original files if keepOriginal is set to false
      */
     suspend fun transferFiles(uris: List<Uri>, keepOriginal: Boolean, destinationPath: String)
+
+    /** Posts a notification at the end of a file transfer operation. */
+    fun postEndOfTransferNotification(numberOfFiles: Int, keepOriginal: Boolean)
 }

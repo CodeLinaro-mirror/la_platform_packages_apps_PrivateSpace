@@ -28,9 +28,10 @@ import android.platform.test.flag.junit.CheckFlagsRule
 import android.platform.test.flag.junit.DeviceFlagsValueProvider
 import androidx.test.platform.app.InstrumentationRegistry
 import com.android.bedstead.harrier.BedsteadJUnit4
-import com.android.bedstead.harrier.annotations.EnumTestParameter
-import com.android.bedstead.harrier.annotations.IntTestParameter
 import com.android.privatespace.R
+import com.android.privatespace.annotation.NumberOfFilesTestParameter
+import com.android.privatespace.annotation.TransferType
+import com.android.privatespace.annotation.TransferTypeTestParameter
 import com.google.common.truth.Truth.assertThat
 import java.util.HashMap
 import java.util.Locale
@@ -240,9 +241,8 @@ class NotificationsHelperTest {
 
     @Test
     fun testDifferentNotificationHelpersHaveDifferentIds() {
-        assertThat(notificationsHelper.notificationId).isNotEqualTo(
-            NotificationsHelper(mockContext).notificationId
-        )
+        assertThat(notificationsHelper.notificationId)
+            .isNotEqualTo(NotificationsHelper(mockContext).notificationId)
     }
 
     private fun verifySuccessfulCompletionNotification(
@@ -360,18 +360,5 @@ class NotificationsHelperTest {
         val arguments = HashMap<String, Any>()
         arguments.put(COUNT_NOTIFICATION_ARGUMENT_KEY, count)
         return msgFormat.format(arguments)
-    }
-
-    @IntTestParameter(1, 10)
-    @Retention(AnnotationRetention.RUNTIME)
-    private annotation class NumberOfFilesTestParameter
-
-    @EnumTestParameter(TransferType::class)
-    @Retention(AnnotationRetention.RUNTIME)
-    private annotation class TransferTypeTestParameter
-
-    enum class TransferType {
-        COPY,
-        MOVE,
     }
 }
