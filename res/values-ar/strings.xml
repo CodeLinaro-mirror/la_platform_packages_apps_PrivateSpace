@@ -17,8 +17,9 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"المساحة الخاصّة"</string>
+    <string name="private_space_activity_label" msgid="6398452817737883771">"إضافة"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"إضافة ملفات"</string>
-    <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"تثبيت التطبيقات"</string>
+    <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"تثبيت تطبيقات"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"هل المطلوب نقل الملفات أو نسخها؟"</string>
     <string name="move_files_dialog_summary" msgid="5669539681627056766">"في حال نقل هذه الملفات إلى مساحتك الخاصّة، ستتم إزالتها من مجلّداتها الأصلية"</string>
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"نقل الملفات"</string>
@@ -32,7 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{جارٍ نقل الملف المحدَّد إلى مساحتك الخاصّة}zero{جارٍ نقل الملفات المحدَّدة إلى مساحتك الخاصّة}two{جارٍ نقل الملفَين المحدَّدَين إلى مساحتك الخاصّة}few{جارٍ نقل الملفات المحدَّدة إلى مساحتك الخاصّة}many{جارٍ نقل الملفات المحدَّدة إلى مساحتك الخاصّة}other{جارٍ نقل الملفات المحدَّدة إلى مساحتك الخاصّة}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{تم نسخ الملف المحدَّد إلى مساحتك الخاصّة}zero{تم نسخ الملفات المحدَّدة إلى مساحتك الخاصّة}two{تم نسخ الملفَين المحدَّدَين إلى مساحتك الخاصّة}few{تم نسخ الملفات المحدَّدة إلى مساحتك الخاصّة}many{تم نسخ الملفات المحدَّدة إلى مساحتك الخاصّة}other{تم نسخ الملفات المحدَّدة إلى مساحتك الخاصّة}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{تم نقل الملف المحدَّد إلى مساحتك الخاصّة}zero{تم نقل الملفات المحدَّدة إلى مساحتك الخاصّة}two{تم نقل الملفَين المحدَّدَين إلى مساحتك الخاصّة}few{تم نقل الملفات المحدَّدة إلى مساحتك الخاصّة}many{تم نقل الملفات المحدَّدة إلى مساحتك الخاصّة}other{تم نقل الملفات المحدَّدة إلى مساحتك الخاصّة}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"عرض الملفات"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{عرض الملف}zero{عرض الملفات}two{عرض الملفان}few{عرض الملفات}many{عرض الملفات}other{عرض الملفات}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"إشعارات نقل الملفات"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"عند نسخ الملفات أو نقلها إلى مساحتك الخاصّة، يمكنك تلقّي إشعارات لإطلاعك على مستوى التقدّم"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"يتعذَّر نسخ بعض الملفات"</string>

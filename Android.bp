@@ -1,5 +1,5 @@
 package {
-    default_team: "trendy_team_android_profile_experiences",
+    default_team: "trendy_team_android_data_aegis",
     default_applicable_licenses: ["packages_apps_PrivateSpace_license"],
 }
 
@@ -56,5 +56,5 @@ genrule {
     tools: ["stats-log-api-gen"],
     cmd: "$(location stats-log-api-gen) --java $(out) --module privatespace" +
         " --javaPackage com.android.privatespace --javaClass PrivateSpaceStatsLog",
-    out: ["com/android/privatespace/logging/PrivateSpaceStatsLog.java"],
+    out: ["com/android/privatespace/PrivateSpaceStatsLog.java"],
 }

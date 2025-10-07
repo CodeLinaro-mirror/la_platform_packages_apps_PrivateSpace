@@ -17,6 +17,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Privātā telpa"</string>
+    <string name="private_space_activity_label" msgid="6398452817737883771">"Pievienot"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Pievienot failus"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Instalēt lietotnes"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Vai pārvietot vai kopēt failus?"</string>
@@ -32,7 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Jūsu izvēlētais fails tiek pārvietots uz jūsu privāto telpu}zero{Jūsu izvēlētie faili tiek pārvietoti uz jūsu privāto telpu}one{Jūsu izvēlētie faili tiek pārvietoti uz jūsu privāto telpu}other{Jūsu izvēlētie faili tiek pārvietoti uz jūsu privāto telpu}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Jūsu izvēlētais fails tika pārkopēts uz jūsu privāto telpu.}zero{Jūsu izvēlētie faili tika pārkopēti uz jūsu privāto telpu.}one{Jūsu izvēlētie faili tika pārkopēti uz jūsu privāto telpu.}other{Jūsu izvēlētie faili tika pārkopēti uz jūsu privāto telpu.}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Jūsu izvēlētais fails tika pārvietots uz jūsu privāto telpu.}zero{Jūsu izvēlētie faili tika pārvietoti uz jūsu privāto telpu.}one{Jūsu izvēlētie faili tika pārvietoti uz jūsu privāto telpu.}other{Jūsu izvēlētie faili tika pārvietoti uz jūsu privāto telpu.}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Rādīt failus"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{Rādīt failu}zero{Rādīt failus}one{Rādīt failus}other{Rādīt failus}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Paziņojumi par failu pārsūtīšanu"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Kad kopējat vai pārvietojat failus uz savu privāto telpu, varat saņemt paziņojumus par failu kopēšanas vai pārvietošanas norisi."</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Nevar kopēt dažus failus"</string>

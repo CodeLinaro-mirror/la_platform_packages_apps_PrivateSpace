@@ -17,6 +17,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Súkromný priestor"</string>
+    <string name="private_space_activity_label" msgid="6398452817737883771">"Pridať"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Pridať súbory"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Inštalovať aplikácie"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Chcete súbory presunúť alebo skopírovať?"</string>
@@ -32,20 +33,20 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Vybraný súbor sa presúva do vášho súkromného priestoru}few{Vybrané súbory sa presúvajú do vášho súkromného priestoru}many{Vybrané súbory sa presúvajú do vášho súkromného priestoru}other{Vybrané súbory sa presúvajú do vášho súkromného priestoru}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Vybraný súbor bol skopírovaný do vášho súkromného priestoru}few{Vybrané súbory boli skopírované do vášho súkromného priestoru}many{Vybrané súbory boli skopírované do vášho súkromného priestoru}other{Vybrané súbory boli skopírované do vášho súkromného priestoru}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Vybraný súbor bol presunutý do vášho súkromného priestoru}few{Vybrané súbory boli presunuté do vášho súkromného priestoru}many{Vybrané súbory boli presunuté do vášho súkromného priestoru}other{Vybrané súbory boli presunuté do vášho súkromného priestoru}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Zobraziť súbory"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{Zobraziť súbor}few{Zobraziť súbory}many{Show files}other{Zobraziť súbory}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Upozornenia na prenos súborov"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Keď kopírujete alebo presúvate súbory do svojho súkromného priestoru, môžete dostávať upozornenia s informáciami o priebehu"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Niektoré súbory sa nedajú skopírovať"</string>
     <string name="filetransfer_notification_partial_move_error_title" msgid="876116969364070849">"Niektoré súbory sa nedajú presunúť"</string>
     <string name="filetransfer_generic_copy_error_message" msgid="5632773012035808586">"Súbory môžete skúsiť znova skopírovať"</string>
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"Súbory môžete skúsiť znova presunúť"</string>
-    <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"Súbory sa stále kopírujú"</string>
+    <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"Prebieha kopírovanie súborov"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"Súbory sa stále presúvajú"</string>
-    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Po dokončení môžete skopírovať alebo presunúť ďalšie súbory"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Ďalšie súbory môžete kopírovať alebo presúvať po dokončení"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"Súbory sa nepodarilo skopírovať"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"Súbory sa nepodarilo presunúť"</string>
-    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Celková veľkosť súborov je príliš veľká"</string>
-    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"Naraz môžete skopírovať alebo presunúť súbory s veľkosťou maximálne 2 GB"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Súbory sú spolu príliš veľké"</string>
+    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"Naraz môžete skopírovať alebo presunúť maximálne 2 GB"</string>
     <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"Príliš veľa vybraných súborov"</string>
     <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"Naraz môžete skopírovať alebo presunúť maximálne 100 súborov"</string>
     <string name="filetransfer_notification_transfer_error_title" msgid="8560198738417942070">"Súbory sa nedajú pridať"</string>

@@ -17,6 +17,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Частно пространство"</string>
+    <string name="private_space_activity_label" msgid="6398452817737883771">"Добавяне"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Добавяне на файлове"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Инсталиране на приложения"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Да се преместят ли, или да се копират файловете?"</string>
@@ -32,7 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Избраният от вас файл се премества в частното ви пространство}other{Избраните от вас файлове се преместват в частното ви пространство}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Избраният от вас файл бе копиран в частното ви пространство}other{Избраните от вас файлове бяха копирани в частното ви пространство}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Избраният от вас файл бе преместен в частното ви пространство}other{Избраните от вас файлове бяха преместени в частното ви пространство}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Показване на файловете"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{Показване на файла}other{Показване на файловете}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Известия за прехвърлянето на файлове"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Когато копирате или премествате файлове в частното си пространство, можете да получавате известия с актуална информация за напредъка"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Някои файлове не бяха копирани"</string>

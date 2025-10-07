@@ -17,6 +17,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Eremu pribatua"</string>
+    <string name="private_space_activity_label" msgid="6398452817737883771">"Gehitu"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Gehitu fitxategiak"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Instalatu aplikazioak"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Fitxategiak mugitu edo kopiatu nahi dituzu?"</string>
@@ -32,7 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Aukeratu duzun fitxategia eremu pribatura eramaten ari gara}other{Aukeratu dituzun fitxategiak eremu pribatura eramaten ari gara}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Kopiatu da aukeratu duzun fitxategia eremu pribatuan}other{Kopiatu dira aukeratu dituzun fitxategiak eremu pribatuan}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Eraman da aukeratu duzun fitxategia eremu pribatura}other{Eraman dira aukeratu dituzun fitxategiak eremu pribatura}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Erakutsi fitxategiak"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{Erakutsi fitxategia}other{Erakutsi fitxategiak}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Fitxategi-transferentziei buruzko jakinarazpenak"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Fitxategiak zure eremu pribatuan kopiatzen edo hartara eramaten dituzunean, garapenari buruzko jakinarazpenak jasoko dituzu"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Ezin dira kopiatu fitxategi batzuk"</string>
@@ -45,9 +46,9 @@
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"Ezin izan dira kopiatu fitxategiak"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"Ezin izan dira mugitu fitxategiak"</string>
     <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Fitxategien guztizko tamaina handiegia da"</string>
-    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"2 GB gehienez kopiatu edo mugi ditzakezu aldi berean"</string>
+    <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"Gehienez 2 GB kopiatu edo mugi ditzakezu aldi berean"</string>
     <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"Fitxategi gehiegi hautatu dituzu"</string>
-    <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"100 fitxategi gehienez kopiatu edo mugi ditzakezu aldi berean"</string>
+    <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"Gehienez 100 fitxategi kopiatu edo mugi ditzakezu aldi berean"</string>
     <string name="filetransfer_notification_transfer_error_title" msgid="8560198738417942070">"Ezin dira gehitu fitxategiak"</string>
     <string name="filetransfer_notification_insufficient_storage_error_message" msgid="1077849452734339820">"Ez duzu behar adina biltegiratze gailuan"</string>
     <string name="filetransfer_error_dialog_button" msgid="5066514769596768979">"Ados"</string>

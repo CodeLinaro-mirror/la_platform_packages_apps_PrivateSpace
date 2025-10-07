@@ -17,10 +17,11 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"លំហឯកជន"</string>
+    <string name="private_space_activity_label" msgid="6398452817737883771">"បញ្ចូល"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"បញ្ចូល​ឯកសារ"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"ដំឡើង​កម្មវិធី"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"ផ្លាស់ទី ឬចម្លងឯកសារឬ?"</string>
-    <string name="move_files_dialog_summary" msgid="5669539681627056766">"ប្រសិនបើអ្នកផ្លាស់ទីឯកសារទាំងនេះទៅកាន់លំហឯកជនរបស់អ្នក ឯកសារទាំងនេះនឹងត្រូវបានដកចេញពីថតដើមរបស់ឯកសារទាំងនោះ"</string>
+    <string name="move_files_dialog_summary" msgid="5669539681627056766">"ប្រសិនបើអ្នកផ្លាស់ទីឯកសារទាំងនេះទៅកាន់លំហឯកជនរបស់អ្នក ឯកសារទាំងនេះនឹងត្រូវបានដកចេញពីថតដើមរបស់ឯកសារទាំងនេះ"</string>
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"ផ្លាស់ទី"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"ចម្លង"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"បោះបង់"</string>
@@ -32,7 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{ឯកសារដែលអ្នកបានជ្រើសរើសកំពុងត្រូវបានផ្លាស់ទីទៅលំហឯកជនរបស់អ្នក}other{ឯកសារដែលអ្នកបានជ្រើសរើសកំពុងត្រូវបានផ្លាស់ទីទៅលំហឯកជនរបស់អ្នក}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{ឯកសារដែលអ្នកបានជ្រើសរើសត្រូវបានចម្លងទៅលំហឯកជនរបស់អ្នក}other{ឯកសារដែលអ្នកបានជ្រើសរើសត្រូវបានចម្លងទៅលំហឯកជនរបស់អ្នក}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{ឯកសារដែលអ្នកបានជ្រើសរើសត្រូវបានផ្លាស់ទីទៅលំហឯកជនរបស់អ្នក}other{ឯកសារដែលអ្នកបានជ្រើសរើសត្រូវបានផ្លាស់ទីទៅលំហឯកជនរបស់អ្នក}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"បង្ហាញឯកសារ"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{បង្ហាញឯកសារ}other{បង្ហាញឯកសារ}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ការ​ជូនដំណឹងអំពីការផ្ទេរឯកសារ"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"នៅពេលអ្នកចម្លង ឬផ្លាស់ទីឯកសារទៅលំហឯកជនរបស់អ្នក អ្នកអាចទទួលបានការ​ជូនដំណឹង ដើម្បីផ្ដល់ព័ត៌មាន​ថ្មីៗ​ដល់​អ្នក​អំពីដំណើរការ"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"មិនអាចចម្លងឯកសារមួយចំនួនបានទេ"</string>

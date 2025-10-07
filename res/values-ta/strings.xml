@@ -17,6 +17,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"ரகசிய இடம்"</string>
+    <string name="private_space_activity_label" msgid="6398452817737883771">"சேர்"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"ஃபைல்களைச் சேர்"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"ஆப்ஸை நிறுவு"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"ஃபைல்களை நகர்த்தவா அல்லது நகலெடுக்கவா?"</string>
@@ -32,7 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{நீங்கள் தேர்வுசெய்த ஃபைல் உங்கள் ரகசிய இடத்திற்கு நகர்த்தப்படுகிறது}other{நீங்கள் தேர்வுசெய்த ஃபைல்கள் உங்கள் ரகசிய இடத்திற்கு நகர்த்தப்படுகின்றன}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{நீங்கள் தேர்வுசெய்த ஃபைல் உங்கள் ரகசிய இடத்திற்கு நகலெடுக்கப்பட்டது}other{நீங்கள் தேர்வுசெய்த ஃபைல்கள் உங்கள் ரகசிய இடத்திற்கு நகலெடுக்கப்பட்டன}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{நீங்கள் தேர்வுசெய்த ஃபைல் உங்கள் ரகசிய இடத்திற்கு நகர்த்தப்பட்டது}other{நீங்கள் தேர்வுசெய்த ஃபைல்கள் உங்கள் ரகசிய இடத்திற்கு நகர்த்தப்பட்டன}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ஃபைல்களைக் காட்டு"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{ஃபைலைக் காட்டு}other{ஃபைல்களைக் காட்டு}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ஃபைல் பரிமாற்ற அறிவிப்புகள்"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"ரகசிய இடத்திற்கு ஃபைல்களை நகலெடுக்கும்போது அல்லது நகர்த்தும்போது, செயல்நிலை குறித்து உங்களுக்குத் தெரிவிக்க அறிவிப்புகளைப் பெறலாம்"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"சில ஃபைல்களை நகலெடுக்க முடியவில்லை"</string>

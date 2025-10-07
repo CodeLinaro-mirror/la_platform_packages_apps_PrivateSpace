@@ -17,6 +17,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Privát terület"</string>
+    <string name="private_space_activity_label" msgid="6398452817737883771">"Hozzáadás"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Fájlok hozzáadása"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Alkalmazástelepítés"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Áthelyezi vagy másolja a fájlokat?"</string>
@@ -32,7 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Folyamatban van a kiválasztott fájl áthelyezése a privát területre}other{Folyamatban van a kiválasztott fájlok áthelyezése a privát területre}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{A kiválasztott fájl át lett másolva a privát területre}other{A kiválasztott fájlok át lettek másolva a privát területre}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{A kiválasztott fájl át lett helyezve a privát területre}other{A kiválasztott fájlok át lettek helyezve a privát területre}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Fájlok megjelenítése"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{Fájl megjelenítése}other{Fájlok megjelenítése}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Fájlátviteli értesítések"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Amikor fájlokat másol vagy helyez át a privát területére, tájékoztató értesítéseket kaphat az előrehaladásról"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Néhány fájl másolása nem sikerült"</string>

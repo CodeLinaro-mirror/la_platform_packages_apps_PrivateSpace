@@ -23,6 +23,7 @@ import android.content.IntentSender.SendIntentException
 import android.content.pm.LauncherApps
 import android.net.Uri
 import android.os.Bundle
+import android.provider.DocumentsContract
 import android.util.Log
 import android.widget.Toast
 import androidx.activity.ComponentActivity
@@ -47,7 +48,7 @@ class PrivateSpaceActivity : ComponentActivity() {
 
     private lateinit var documentPickerLauncher: ActivityResultLauncher<Intent>
 
-    private val viewModel: PrivateSpaceViewModel by viewModels()
+    @VisibleForTesting internal val viewModel: PrivateSpaceViewModel by viewModels()
 
     companion object {
         private const val TAG = "PrivateSpaceActivity"
@@ -84,7 +85,9 @@ class PrivateSpaceActivity : ComponentActivity() {
                 )
             }
         }
-        handleIntent(intent)
+        if (savedInstanceState == null) {
+            handleIntent(intent)
+        }
     }
 
     private fun handleIntent(intent: Intent) {
@@ -118,6 +121,10 @@ class PrivateSpaceActivity : ComponentActivity() {
                 addCategory(Intent.CATEGORY_OPENABLE)
                 putExtra(Intent.EXTRA_ALLOW_MULTIPLE, true)
                 putExtra(Intent.EXTRA_LOCAL_ONLY, true)
+                putExtra(
+                    DocumentsContract.EXTRA_EXCLUDED_USERS,
+                    arrayListOf(applicationContext.user),
+                )
             }
         documentPickerLauncher.launch(intent)
     }

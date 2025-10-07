@@ -17,6 +17,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"የግል ቦታ"</string>
+    <string name="private_space_activity_label" msgid="6398452817737883771">"አክል"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"ፋይሎችን ያክሉ"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"መተግበሪያዎችን ይጫኑ"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"ፋይሎች ይንቀሳቀሱ ወይም ይቀዱ?"</string>
@@ -32,7 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{የተመረጠ ፋይልዎ ወደ የእርስዎ የግል ቦታ እየተንቀሳቀሰ ነው}one{የተመረጠ ፋይልዎ ወደ የእርስዎ የግል ቦታ እየተንቀሳቀሰ ነው}other{የተመረጡ ፋይሎችዎ ወደ የእርስዎ የግል ቦታ እየተንቀሳቀሱ ነው}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{የተመረጠ ፋይልዎ ወደ የእርስዎ የግል ቦታ ተቀድቷል}one{የተመረጠ ፋይልዎ ወደ የእርስዎ የግል ቦታ ተቀድቷል}other{የተመረጡ ፋይሎችዎ ወደ የእርስዎ የግል ቦታ ተቀድተዋል}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{የተመረጠ ፋይልዎ ወደ የእርስዎ የግል ቦታ ተንቀሳቅሷል}one{የተመረጠ ፋይልዎ ወደ የእርስዎ የግል ቦታ ተንቀሳቅሷል}other{የተመረጡ ፋይሎችዎ ወደ የእርስዎ የግል ቦታ ተንቀሳቅሰዋል}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ፋይሎችን አሳይ"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{ፋይል አሳይ}one{ፋይልን አሳይ}other{ፋይሎችን አሳይ}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"የፋይል ማስተላለፍ ማሳወቂያዎች"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"ወደ የግል ቦታዎ ፋይሎችን ሲቀዱ ወይም ሲያንቀሳቅሱ በሂደቱ ላይ ለእርስዎ ዝማኔ ለመስጠት ማሳወቂያዎች ይደርሱዎታል"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"አንዳንድ ፋይሎችን መቅዳት አልተቻለም"</string>

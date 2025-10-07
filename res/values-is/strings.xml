@@ -17,10 +17,11 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Leynirými"</string>
+    <string name="private_space_activity_label" msgid="6398452817737883771">"Bæta við"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Bæta skrám við"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Setja upp forrit"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Færa eða afrita skrár?"</string>
-    <string name="move_files_dialog_summary" msgid="5669539681627056766">"Ef þú færir skrárnar yfir í leynirýmið þitt verða þær fjarlægðar úr upprunalegu möppum sínum"</string>
+    <string name="move_files_dialog_summary" msgid="5669539681627056766">"Ef þú færir skrárnar yfir í leynirýmið þitt verða þær fjarlægðar úr upprunalegu möppunum"</string>
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Færa"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Afrita"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Hætta við"</string>
@@ -32,7 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Verið er að flytja völdu skrána yfir í leynirýmið þitt}one{Verið er að flytja völdu skrárnar yfir í leynirýmið þitt}other{Verið er að flytja völdu skrárnar yfir í leynirýmið þitt}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Valda skráin var afrituð yfir í leynirýmið þitt}one{Völdu skrárnar voru afritaðar yfir í leynirýmið þitt}other{Völdu skrárnar voru afritaðar yfir í leynirýmið þitt}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Valda skráin var færð yfir í leynirýmið þitt}one{Völdu skrárnar voru fluttar yfir í leynirýmið þitt}other{Völdu skrárnar voru fluttar yfir í leynirýmið þitt}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Sýna skrár"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{Sýna skrá}one{Sýna skrár}other{Sýna skrár}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Tilkynningar um skráarflutning"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Þegar þú afritar að flytur skrár yfir í leynirýmið geturðu fengið tilkynningar sem uppfæra þig um framvinduna"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Ekki tókst að afrita sumar skrárnar"</string>

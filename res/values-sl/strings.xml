@@ -17,6 +17,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Zasebni prostor"</string>
+    <string name="private_space_activity_label" msgid="6398452817737883771">"Dodaj"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Dodajanje datotek"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Nameščanje aplikacij"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Želite premakniti ali kopirati datoteke?"</string>
@@ -32,7 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Poteka premikanje izbrane datoteke v zasebni prostor}one{Poteka premikanje izbranih datotek v zasebni prostor}two{Poteka premikanje izbranih datotek v zasebni prostor}few{Poteka premikanje izbranih datotek v zasebni prostor}other{Poteka premikanje izbranih datotek v zasebni prostor}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Izbrana datoteka je bila kopirana v zasebni prostor}one{Izbrane datoteke so bile kopirane v zasebni prostor}two{Izbrane datoteke so bile kopirane v zasebni prostor}few{Izbrane datoteke so bile kopirane v zasebni prostor}other{Izbrane datoteke so bile kopirane v zasebni prostor}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Izbrana datoteka je bila premaknjena v zasebni prostor}one{Izbrane datoteke so bile premaknjene v zasebni prostor}two{Izbrane datoteke so bile premaknjene v zasebni prostor}few{Izbrane datoteke so bile premaknjene v zasebni prostor}other{Izbrane datoteke so bile premaknjene v zasebni prostor}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Pokaži datoteke"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{Prikaži datoteko}one{Prikaži datoteke}two{Prikaži datoteke}few{Prikaži datoteke}other{Prikaži datoteke}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Obvestila o prenosu datotek"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Ko kopirate ali premaknete datoteke v zasebni prostor, lahko prejmete obvestila o napredku"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Nekaterih datotek ni mogoče kopirati"</string>
@@ -44,7 +45,7 @@
     <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Ko bo to končano, boste lahko kopirali ali premaknili še več datotek"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"Datotek ni bilo mogoče kopirati"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"Datotek ni bilo mogoče premakniti"</string>
-    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Skupna velikost datoteke je prevelika"</string>
+    <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Skupna velikost datotek je prevelika"</string>
     <string name="filetransfer_large_files_size_error_message" msgid="2003755260732056369">"Hkrati lahko kopirate ali premaknete največ 2 GB"</string>
     <string name="filetransfer_too_many_files_error_title" msgid="6511377405439734732">"Izbranih je preveč datotek"</string>
     <string name="filetransfer_too_many_files_error_message" msgid="7423256743455308539">"Hkrati lahko kopirate ali premaknete največ 100 datotek"</string>

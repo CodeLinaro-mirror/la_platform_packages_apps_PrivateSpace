@@ -17,6 +17,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Yksityinen tila"</string>
+    <string name="private_space_activity_label" msgid="6398452817737883771">"Lisää"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Lisää tiedostoja"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Asenna sovelluksia"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Siirretäänkö vai kopioidaanko tiedostot?"</string>
@@ -24,7 +25,7 @@
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Siirrä"</string>
     <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Kopioi"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Peru"</string>
-    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Kopioidaan # tiedostoa}other{Kopioidaan # tiedostoa}}"</string>
+    <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Kopioidaan # tiedosto}other{Kopioidaan # tiedostoa}}"</string>
     <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Siirretään # tiedostoa}other{Siirretään # tiedostoa}}"</string>
     <string name="filetransfer_notification_copy_complete_title" msgid="5723966267168662496">"{count,plural, =1{# tiedosto kopioitu}other{# tiedostoa kopioitu}}"</string>
     <string name="filetransfer_notification_move_complete_title" msgid="6984589616628431425">"{count,plural, =1{# tiedosto siirretty}other{# tiedostoa siirretty}}"</string>
@@ -32,7 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Valittua tiedostoa siirretään yksityiseen tilaan}other{Valittuja tiedostoja siirretään yksityiseen tilaan}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Valittu tiedosto on kopioitu yksityiseen tilaan}other{Valitut tiedostot on kopioitu yksityiseen tilaan}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Valittu tiedosto on siirretty yksityiseen tilaan}other{Valitut tiedostot on siirretty yksityiseen tilaan}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Näytä tiedostot"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{Näytä tiedosto}other{Näytä tiedostot}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Tiedostonsiirtoilmoitukset"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Kun kopioit tai siirrät tiedostoja yksityiseen tilaan, saat ilmoituksia edistymisestä"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Joitakin tiedostoja ei voi kopioida"</string>

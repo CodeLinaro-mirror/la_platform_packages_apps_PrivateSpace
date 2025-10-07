@@ -20,10 +20,9 @@ import android.app.Notification
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.content.Context
-import android.content.pm.ApplicationInfo
+import android.content.ContextWrapper
 import android.icu.text.MessageFormat
 import android.multiuser.Flags
-import android.os.Build
 import android.platform.test.annotations.RequiresFlagsEnabled
 import android.platform.test.flag.junit.CheckFlagsRule
 import android.platform.test.flag.junit.DeviceFlagsValueProvider
@@ -45,9 +44,9 @@ import org.mockito.ArgumentMatchers.any
 import org.mockito.ArgumentMatchers.eq
 import org.mockito.Mock
 import org.mockito.Mockito.atMostOnce
+import org.mockito.Mockito.mockitoSession
 import org.mockito.Mockito.verify
-import org.mockito.Mockito.`when` as whenever
-import org.mockito.MockitoAnnotations
+import org.mockito.MockitoSession
 import org.mockito.kotlin.verifyNoMoreInteractions
 
 @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
@@ -56,39 +55,36 @@ class NotificationsHelperTest {
     @get:Rule val checkFlagsRule: CheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
     private lateinit var notificationsHelper: NotificationsHelper
 
-    @Mock private lateinit var mockContext: Context
-    private var realContext: Context =
-        InstrumentationRegistry.getInstrumentation().getTargetContext()
+    private lateinit var mockContext: Context
+    private var realContext: Context = InstrumentationRegistry.getInstrumentation().targetContext
 
     @Mock private lateinit var notificationManager: NotificationManager
 
-    private var applicationInfo = ApplicationInfo()
-    private var closeable: AutoCloseable? = null
+    private lateinit var mockitoSession: MockitoSession
 
     companion object {
-        private const val PACKAGE_NAME = "com.android.privatespace.tests"
         private const val CHANNEL_ID: String = "FileTransferProgress"
         private const val COUNT_NOTIFICATION_ARGUMENT_KEY: String = "count"
-        private const val NOTIFICATION_ID: Int = 1
     }
 
     @Before
     fun setUp() {
-        closeable = MockitoAnnotations.openMocks(this)
-        whenever(mockContext.getSystemService(eq(Context.NOTIFICATION_SERVICE)))
-            .thenReturn(notificationManager)
-        whenever(mockContext.getSystemServiceName(eq(NotificationManager::class.java)))
-            .thenReturn(Context.NOTIFICATION_SERVICE)
-        whenever(mockContext.resources).thenReturn(realContext.resources)
-        whenever(mockContext.user).thenReturn(realContext.user)
-        whenever(mockContext.userId).thenReturn(realContext.userId)
+        mockitoSession = mockitoSession().initMocks(this).startMocking()
+        mockContext =
+            object : ContextWrapper(realContext) {
+                override fun getSystemService(name: String): Any? {
+                    if (NOTIFICATION_SERVICE == name) {
+                        return notificationManager
+                    }
+                    return super.getSystemService(name)
+                }
+            }
         notificationsHelper = NotificationsHelper(mockContext)
-        mockContextProperties()
     }
 
     @After
     fun tearDown() {
-        closeable?.close()
+        mockitoSession.finishMocking()
     }
 
     @Test
@@ -101,6 +97,7 @@ class NotificationsHelperTest {
         assertThat(notificationChannel.importance).isEqualTo(NotificationManager.IMPORTANCE_HIGH)
         assertThat(notificationChannel.name).isNotNull()
         assertThat(notificationChannel.description).isNotNull()
+        assertThat(notificationChannel.canShowBadge()).isFalse()
     }
 
     @Test
@@ -111,7 +108,8 @@ class NotificationsHelperTest {
         val keepOriginal = transferTypeEnum == TransferType.COPY
         notificationsHelper.updateProgressNotification(progress = 23, numberOfFiles, keepOriginal)
         val notificationCaptor = ArgumentCaptor.forClass(Notification::class.java)
-        verify(notificationManager).notify(eq(NOTIFICATION_ID), notificationCaptor.capture())
+        verify(notificationManager)
+            .notify(eq(notificationsHelper.notificationId), notificationCaptor.capture())
         verifyProgressNotification(notificationCaptor.value, keepOriginal, numberOfFiles)
     }
 
@@ -126,7 +124,8 @@ class NotificationsHelperTest {
             numberOfFiles = 10,
             keepOriginal = true,
         )
-        verify(notificationManager, atMostOnce()).notify(eq(NOTIFICATION_ID), any())
+        verify(notificationManager, atMostOnce())
+            .notify(eq(notificationsHelper.notificationId), any())
     }
 
     @Test
@@ -137,7 +136,8 @@ class NotificationsHelperTest {
         val keepOriginal = transferType == TransferType.COPY
         notificationsHelper.displaySuccessfulCompletionNotification(numberOfFiles, keepOriginal)
         val notificationCaptor = ArgumentCaptor.forClass(Notification::class.java)
-        verify(notificationManager).notify(eq(NOTIFICATION_ID), notificationCaptor.capture())
+        verify(notificationManager)
+            .notify(eq(notificationsHelper.notificationId), notificationCaptor.capture())
         verifySuccessfulCompletionNotification(
             notificationCaptor.value,
             keepOriginal,
@@ -167,14 +167,15 @@ class NotificationsHelperTest {
         val keepOriginal = transferTypeEnum == TransferType.COPY
         notificationsHelper.displayPartialTransferErrorNotification(keepOriginal)
         val notificationCaptor = ArgumentCaptor.forClass(Notification::class.java)
-        verify(notificationManager).notify(eq(NOTIFICATION_ID), notificationCaptor.capture())
+        verify(notificationManager)
+            .notify(eq(notificationsHelper.notificationId), notificationCaptor.capture())
         verifyPartialTransferErrorNotification(notificationCaptor.value, keepOriginal)
     }
 
     @Test
     fun testNoProgressNotificationAfterPartialTransferErrorNotification() {
         notificationsHelper.displayPartialTransferErrorNotification(false)
-        verify(notificationManager).notify(eq(NOTIFICATION_ID), any())
+        verify(notificationManager).notify(eq(notificationsHelper.notificationId), any())
 
         notificationsHelper.updateProgressNotification(
             progress = 90,
@@ -192,14 +193,15 @@ class NotificationsHelperTest {
         val keepOriginal = transferTypeEnum == TransferType.COPY
         notificationsHelper.postNotEnoughStorageNotification(keepOriginal)
         val notificationCaptor = ArgumentCaptor.forClass(Notification::class.java)
-        verify(notificationManager).notify(eq(NOTIFICATION_ID), notificationCaptor.capture())
+        verify(notificationManager)
+            .notify(eq(notificationsHelper.notificationId), notificationCaptor.capture())
         verifyNotEnoughStorageNotification(notificationCaptor.value, keepOriginal)
     }
 
     @Test
     fun testNoProgressNotificationAfterNotEnoughStorageNotification() {
         notificationsHelper.postNotEnoughStorageNotification(false)
-        verify(notificationManager).notify(eq(NOTIFICATION_ID), any())
+        verify(notificationManager).notify(eq(notificationsHelper.notificationId), any())
 
         notificationsHelper.updateProgressNotification(
             progress = 90,
@@ -217,14 +219,15 @@ class NotificationsHelperTest {
         val keepOriginal = transferTypeEnum == TransferType.COPY
         notificationsHelper.displayInterruptedTransferNotification(keepOriginal)
         val notificationCaptor = ArgumentCaptor.forClass(Notification::class.java)
-        verify(notificationManager).notify(eq(NOTIFICATION_ID), notificationCaptor.capture())
+        verify(notificationManager)
+            .notify(eq(notificationsHelper.notificationId), notificationCaptor.capture())
         verifyInterruptedTransferNotification(notificationCaptor.value, keepOriginal)
     }
 
     @Test
     fun testNoProgressNotificationAfterInterruptedTransferNotification() {
         notificationsHelper.displayInterruptedTransferNotification(false)
-        verify(notificationManager).notify(eq(NOTIFICATION_ID), any())
+        verify(notificationManager).notify(eq(notificationsHelper.notificationId), any())
 
         notificationsHelper.updateProgressNotification(
             progress = 90,
@@ -233,6 +236,13 @@ class NotificationsHelperTest {
         )
 
         verifyNoMoreInteractions(notificationManager)
+    }
+
+    @Test
+    fun testDifferentNotificationHelpersHaveDifferentIds() {
+        assertThat(notificationsHelper.notificationId).isNotEqualTo(
+            NotificationsHelper(mockContext).notificationId
+        )
     }
 
     private fun verifySuccessfulCompletionNotification(
@@ -352,18 +362,12 @@ class NotificationsHelperTest {
         return msgFormat.format(arguments)
     }
 
-    private fun mockContextProperties() {
-        whenever(mockContext.packageName).thenReturn(PACKAGE_NAME)
-        applicationInfo.targetSdkVersion = Build.VERSION_CODES.BAKLAVA
-        whenever(mockContext.applicationInfo).thenReturn(applicationInfo)
-    }
-
     @IntTestParameter(1, 10)
-    @kotlin.annotation.Retention(AnnotationRetention.RUNTIME)
+    @Retention(AnnotationRetention.RUNTIME)
     private annotation class NumberOfFilesTestParameter
 
     @EnumTestParameter(TransferType::class)
-    @kotlin.annotation.Retention(AnnotationRetention.RUNTIME)
+    @Retention(AnnotationRetention.RUNTIME)
     private annotation class TransferTypeTestParameter
 
     enum class TransferType {

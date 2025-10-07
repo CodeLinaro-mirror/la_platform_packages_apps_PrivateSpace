@@ -17,6 +17,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Приватен простор"</string>
+    <string name="private_space_activity_label" msgid="6398452817737883771">"Додај"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Додајте датотеки"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Инсталирајте апликации"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Да се преместат или да се копираат датотеките?"</string>
@@ -32,7 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Избраната датотека се преместува во вашиот „Приватен простор“}one{Избраните датотеки се преместуваат во вашиот „Приватен простор“}other{Избраните датотеки се преместуваат во вашиот „Приватен простор“}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Избраната датотека е копирана во вашиот „Приватен простор“}one{Избраните датотеки се копирани во вашиот „Приватен простор“}other{Избраните датотеки се копирани во вашиот „Приватен простор“}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Избраната датотека е преместена во вашиот „Приватен простор“}one{Избраните датотеки се преместени во вашиот „Приватен простор“}other{Избраните датотеки се преместени во вашиот „Приватен простор“}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Прикажи датотеки"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{Прикажи датотека}one{Прикажи датотеки}other{Прикажи датотеки}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Известувања за префрлање датотеки"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Кога копирате или префрлате датотеки во вашиот „Приватен простор“, може да добивате известувања за напредокот"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Не може да се копираат некои датотеки"</string>
@@ -41,7 +42,7 @@
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"Може да се обидете да ги префрлите датотеките повторно"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"Сѐ уште се копираат датотеките"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"Сѐ уште се префрлаат датотеките"</string>
-    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Може да копирате или префрлате повеќе датотеки откако ќе го направите ова"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Може да копирате или префрлите други датотеки откако ќе заврши ова"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"Не можеше да се копираат датотеките"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"Не можеше да се префрлат датотеките"</string>
     <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Вкупната големина на датотеката е преголема"</string>

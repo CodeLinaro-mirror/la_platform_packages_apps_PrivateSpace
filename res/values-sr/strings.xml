@@ -17,8 +17,9 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Приватан простор"</string>
-    <string name="shortcut_label_add_files" msgid="5537029952988156354">"Додајте фајлове"</string>
-    <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Инсталирајте апликације"</string>
+    <string name="private_space_activity_label" msgid="6398452817737883771">"Додајте"</string>
+    <string name="shortcut_label_add_files" msgid="5537029952988156354">"Додај фајлове"</string>
+    <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Инсталирај апликације"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Желите да преместите или копирате фајлове?"</string>
     <string name="move_files_dialog_summary" msgid="5669539681627056766">"Ако преместите ове фајлове у приватан простор, уклонићете их из првобитних фолдера"</string>
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Премести"</string>
@@ -32,7 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Одабрани фајл се премешта у приватан простор}one{Одабрани фајлови се премештају у приватан простор}few{Одабрани фајлови се премештају у приватан простор}other{Одабрани фајлови се премештају у приватан простор}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Одабрани фајл је копиран у приватан простор}one{Одабрани фајлови су копирани у приватан простор}few{Одабрани фајлови су копирани у приватан простор}other{Одабрани фајлови су копирани у приватан простор}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Одабрани фајл је премештен у приватан простор}one{Одабрани фајлови су премештени у приватан простор}few{Одабрани фајлови су премештени у приватан простор}other{Одабрани фајлови су премештени у приватан простор}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Прикажи фајлове"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{Прикажи фајл}one{Прикажи фајлове}few{Прикажи фајлове}other{Прикажи фајлове}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Обавештења о преносу фајлова"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Када копирате или премештате фајлове у приватан простор, можете да добијате обавештења о напретку"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Копирање неких фајлова није успело"</string>

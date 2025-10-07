@@ -20,7 +20,6 @@ import android.content.Context
 import android.net.Uri
 import android.os.Environment
 import android.os.StatFs
-import java.io.File
 import java.io.FileNotFoundException
 
 /** An interface declaring storage operations helper methods */
@@ -39,7 +38,7 @@ object StorageHelperImpl : StorageHelper {
     private const val AVAILABLE_DEVICE_STORAGE_BUFFER: Long = 256_000_000L
 
     override fun getAvailableDeviceStorage(): Long {
-        val file = File(Environment.getExternalStorageDirectory().absolutePath)
+        val file = Environment.getExternalStorageDirectory()
         val stat = StatFs(file.path)
         val availableBytes = stat.availableBlocksLong * stat.blockSizeLong
         return availableBytes - AVAILABLE_DEVICE_STORAGE_BUFFER
@@ -56,7 +55,7 @@ object StorageHelperImpl : StorageHelper {
                 context.contentResolver.openFileDescriptor(fileUri, "r")?.use { fileDescriptor ->
                     totalBytes += fileDescriptor.statSize
                 }
-                    ?: {
+                    ?: run {
                         onError(
                             fileUri,
                             IllegalStateException(

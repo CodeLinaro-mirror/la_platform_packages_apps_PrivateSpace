@@ -17,6 +17,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"ખાનગી સ્પેસ"</string>
+    <string name="private_space_activity_label" msgid="6398452817737883771">"ઉમેરો"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"ફાઇલો ઉમેરો"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"ઍપ ઇન્સ્ટૉલ કરો"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"ફાઇલોને ખસેડીએ કે કૉપિ કરીએ?"</string>
@@ -32,7 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{તમારી પસંદ કરેલી ફાઇલ તમારી ખાનગી સ્પેસમાં ખસેડવામાં આવી રહી છે}one{તમારી પસંદ કરેલી ફાઇલ તમારી ખાનગી સ્પેસમાં ખસેડવામાં આવી રહી છે}other{તમારી પસંદ કરેલી ફાઇલો તમારી ખાનગી સ્પેસમાં ખસેડવામાં આવી રહી છે}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{તમારી પસંદ કરેલી ફાઇલ તમારી ખાનગી સ્પેસમાં કૉપિ કરવામાં આવી હતી}one{તમારી પસંદ કરેલી ફાઇલ તમારી ખાનગી સ્પેસમાં કૉપિ કરવામાં આવી હતી}other{તમારી પસંદ કરેલી ફાઇલો તમારી ખાનગી સ્પેસમાં કૉપિ કરવામાં આવી હતી}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{તમારી પસંદ કરેલી ફાઇલ તમારી ખાનગી સ્પેસમાં ખસેડવામાં આવી હતી}one{તમારી પસંદ કરેલી ફાઇલ તમારી ખાનગી સ્પેસમાં ખસેડવામાં આવી હતી}other{તમારી પસંદ કરેલી ફાઇલો તમારી ખાનગી સ્પેસમાં ખસેડવામાં આવી હતી}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ફાઇલો બતાવો"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{ફાઇલ બતાવો}one{ફાઇલ બતાવો}other{ફાઇલો બતાવો}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ફાઇલ ટ્રાન્સફરના નોટિફિકેશન"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"જ્યારે તમે ફાઇલોને તમારી ખાનગી સ્પેસમાં કૉપિ કરો છો અથવા ખસેડો છો, ત્યારે તમને પ્રગતિ વિશે અપડેટ કરવા માટે નોટિફિકેશન પ્રાપ્ત થઈ શકે છે"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"કેટલીક ફાઇલો કૉપિ કરી શકાતી નથી"</string>
@@ -41,7 +42,7 @@
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"તમે તમારી ફાઇલોને ફરીથી ખસેડવાનો પ્રયાસ કરી શકો છો"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"ફાઇલો હજુ પણ કૉપિ કરી રહ્યા છીએ"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"ફાઇલો હજુ પણ ખસેડી રહ્યા છીએ"</string>
-    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"એકવાર આ થઈ જાય પછી તમે વધુ ફાઇલોને કૉપિ અથવા ખસેડી શકો છો"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"એકવાર આ થઈ જાય પછી તમે વધુ ફાઇલોને કૉપિ કરી શકો છો અથવા ખસેડી શકો છો"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"ફાઇલો કૉપિ કરી શક્યાં નહીં"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"ફાઇલો ખસેડી શકાઈ નથી"</string>
     <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"ફાઇલનું કુલ કદ ખૂબ મોટું છે"</string>

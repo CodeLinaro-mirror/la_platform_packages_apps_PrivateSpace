@@ -17,6 +17,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Приватний простір"</string>
+    <string name="private_space_activity_label" msgid="6398452817737883771">"Додати"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Додати файли"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Установити додатки"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Перемістити чи скопіювати файли?"</string>
@@ -32,7 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Вибраний файл переміщується в приватний простір}one{Вибрані файли переміщуються в приватний простір}few{Вибрані файли переміщуються в приватний простір}many{Вибрані файли переміщуються в приватний простір}other{Вибрані файли переміщуються в приватний простір}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Вибраний файл скопійовано в приватний простір}one{Вибрані файли скопійовано в приватний простір}few{Вибрані файли скопійовано в приватний простір}many{Вибрані файли скопійовано в приватний простір}other{Вибрані файли скопійовано в приватний простір}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Вибраний файл переміщено в приватний простір}one{Вибрані файли переміщено в приватний простір}few{Вибрані файли переміщено в приватний простір}many{Вибрані файли переміщено в приватний простір}other{Вибрані файли переміщено в приватний простір}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Показати файли"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{Показати файл}one{Показати файли}few{Показати файли}many{Показати файли}other{Показати файли}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Сповіщення про перенесення файлів"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Коли ви копіюєте або переміщуєте файли в приватний простір, то можете отримувати сповіщення про перебіг процесу"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Не вдалося скопіювати деякі файли"</string>
@@ -41,7 +42,7 @@
     <string name="filetransfer_generic_move_error_message" msgid="6148258308893327201">"Ви можете спробувати перемістити файли ще раз"</string>
     <string name="filetransfer_dialog_still_copying_error_title" msgid="5641360898141140186">"Триває копіювання файлів"</string>
     <string name="filetransfer_dialog_still_moving_error_title" msgid="5943530378894921491">"Триває переміщення файлів"</string>
-    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Коли це буде зроблено, ви зможете скопіювати або перемістити інші файли"</string>
+    <string name="filetransfer_dialog_still_transferring_error_message" msgid="6497954259225540223">"Коли цей процес завершиться, ви зможете скопіювати або перемістити інші файли"</string>
     <string name="filetransfer_notification_copy_error_title" msgid="3389760086373476260">"Не вдалося скопіювати файли"</string>
     <string name="filetransfer_notification_move_error_title" msgid="8076458375024121497">"Не вдалося перемістити файли"</string>
     <string name="filetransfer_large_files_size_error_title" msgid="6423154416185732854">"Загальний розмір файлів завеликий"</string>

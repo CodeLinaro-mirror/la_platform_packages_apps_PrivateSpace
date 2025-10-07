@@ -17,6 +17,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"Хаалттай орон зай"</string>
+    <string name="private_space_activity_label" msgid="6398452817737883771">"Нэмэх"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"Файл нэмэх"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"Апп суулгах"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Файлуудыг зөөх үү эсвэл хуулах уу?"</string>
@@ -32,7 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{Таны сонгосон файлыг хаалттай орон зай руу тань зөөж байна}other{Таны сонгосон файлуудыг хаалттай орон зай руу тань зөөж байна}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{Таны сонгосон файлыг хаалттай орон зай руу тань хуулсан}other{Таны сонгосон файлуудыг хаалттай орон зай руу тань хуулсан}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{Таны сонгосон файлыг хаалттай орон зай руу тань зөөсөн}other{Таны сонгосон файлуудыг хаалттай орон зай руу тань зөөсөн}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"Файлыг харуулах"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{Файлыг харуулах}other{Файлуудыг харуулах}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"Файл шилжүүлэх талаарх мэдэгдэл"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"Та хаалттай орон зай руугаа файл хуулах, зөөхдөө танд явцын талаар шинэ мэдээлэл өгөх мэдэгдэл хүлээн авах боломжтой"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"Зарим файлыг хуулах боломжгүй"</string>

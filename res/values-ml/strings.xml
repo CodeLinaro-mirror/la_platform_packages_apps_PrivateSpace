@@ -17,6 +17,7 @@
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="private_space_app_label" msgid="4816454052314284927">"സ്വകാര്യ സ്‌പേസ്"</string>
+    <string name="private_space_activity_label" msgid="6398452817737883771">"ചേർക്കുക"</string>
     <string name="shortcut_label_add_files" msgid="5537029952988156354">"ഫയലുകൾ ചേർക്കുക"</string>
     <string name="shortcut_label_open_market_app" msgid="4433521224840755768">"ആപ്പുകൾ ഇൻസ്റ്റാൾ ചെയ്യുക"</string>
     <string name="move_files_dialog_title" msgid="4288920082565374705">"ഫയലുകൾ നീക്കണോ അതോ പകർത്തണോ?"</string>
@@ -32,7 +33,7 @@
     <string name="filetransfer_notification_move_progress_text" msgid="7520839052374095824">"{count,plural, =1{തിരഞ്ഞെടുത്ത ഫയൽ നിങ്ങളുടെ സ്വകാര്യ സ്പേസിലേക്ക് നീക്കുകയാണ്}other{തിരഞ്ഞെടുത്ത ഫയലുകൾ നിങ്ങളുടെ സ്വകാര്യ സ്പേസിലേക്ക് നീക്കുകയാണ്}}"</string>
     <string name="filetransfer_notification_copy_complete_text" msgid="7118479336695406242">"{count,plural, =1{തിരഞ്ഞെടുത്ത ഫയൽ നിങ്ങളുടെ സ്വകാര്യ സ്പേസിലേക്ക് പകർത്തി}other{തിരഞ്ഞെടുത്ത ഫയലുകൾ നിങ്ങളുടെ സ്വകാര്യ സ്പേസിലേക്ക് പകർത്തി}}"</string>
     <string name="filetransfer_notification_move_complete_text" msgid="7466128588012981125">"{count,plural, =1{തിരഞ്ഞെടുത്ത ഫയൽ നിങ്ങളുടെ സ്വകാര്യ സ്പേസിലേക്ക് നീക്കി}other{തിരഞ്ഞെടുത്ത ഫയലുകൾ നിങ്ങളുടെ സ്വകാര്യ സ്പേസിലേക്ക് നീക്കി}}"</string>
-    <string name="filetransfer_notification_action_label" msgid="3580418408308393674">"ഫയലുകൾ കാണിക്കുക"</string>
+    <string name="filetransfer_notification_action_label" msgid="7127650537841749589">"{count,plural, =1{ഫയൽ കാണിക്കുക}other{ഫയലുകൾ കാണിക്കുക}}"</string>
     <string name="filetransfer_notification_channel_name" msgid="5904517724807973216">"ഫയൽ കൈമാറ്റം സംബന്ധിച്ച അറിയിപ്പുകൾ"</string>
     <string name="filetransfer_notification_channel_description" msgid="6731093270622225619">"ഈ ഫയലുകൾ നിങ്ങളുടെ സ്വകാര്യ സ്പേസിലേക്ക് പകർത്തുകയോ നീക്കുകയോ ചെയ്‌താൽ, പുരോഗതി അറിയിച്ചുകൊണ്ടുള്ള അറിയിപ്പുകൾ നിങ്ങൾക്ക് സ്വീകരിക്കാം"</string>
     <string name="filetransfer_notification_partial_copy_error_title" msgid="1677347860559329792">"ചില ഫയലുകൾ പകർത്താനാകുന്നില്ല"</string>
