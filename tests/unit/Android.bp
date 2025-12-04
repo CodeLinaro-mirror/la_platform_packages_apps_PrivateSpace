@@ -25,7 +25,7 @@ android_test {
         "androidx.test.ext.truth",
         "androidx.test.rules",
         "androidx.test.runner",
-        "Harrier",
+        "bedstead",
         "flag-junit",
         "kotlin-test",
         "kotlinx_coroutines_test",
