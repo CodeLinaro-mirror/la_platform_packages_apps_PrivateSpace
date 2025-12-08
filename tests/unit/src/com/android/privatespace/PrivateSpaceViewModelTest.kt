@@ -22,13 +22,10 @@ import android.content.ClipDescription
 import android.content.ContentResolver
 import android.content.Context
 import android.content.Intent
-import android.multiuser.Flags
 import android.net.Uri
 import android.os.Environment
 import android.os.statsd.privatespace.TransferErrorCode
 import android.os.statsd.privatespace.TransferResult
-import android.platform.test.annotations.RequiresFlagsDisabled
-import android.platform.test.annotations.RequiresFlagsEnabled
 import android.platform.test.flag.junit.CheckFlagsRule
 import android.platform.test.flag.junit.DeviceFlagsValueProvider
 import android.privatespace.TestUtils.Companion.getTestUris
@@ -74,7 +71,6 @@ import org.mockito.kotlin.whenever
 import org.mockito.quality.Strictness
 
 @OptIn(ExperimentalCoroutinesApi::class)
-@RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
 @RunWith(AndroidJUnit4::class)
 class PrivateSpaceViewModelTest {
 
@@ -250,30 +246,8 @@ class PrivateSpaceViewModelTest {
         assertThat(privateSpaceViewModel.uiState).isEqualTo(PrivateSpaceUiState.STARTED)
     }
 
-    @RequiresFlagsDisabled(Flags.FLAG_PRIVATE_SPACE_FILE_LIMIT_CHECK_TIMEOUT)
     @Test
-    fun onDocumentSelectionFromDocumentPicker_withFlagDisabled_validationSucceeds_showsMoveFilesDialog() =
-        runTest {
-            val mockIntent = createIntentWithClipData(listOf(testUri1))
-            val activityResult = ActivityResult(Activity.RESULT_OK, mockIntent)
-
-            whenever(mockStorageHelper.calculateTotalSize(any(), any(), any())).thenReturn(100L)
-            whenever(mockStorageHelper.getAvailableDeviceStorage()).thenReturn(Long.MAX_VALUE)
-
-            privateSpaceViewModel.onDocumentSelectionFromDocumentPicker(
-                activityResult,
-                mockContentResolver,
-            )
-            assertThat(privateSpaceViewModel.uiState)
-                .isEqualTo(PrivateSpaceUiState.CHECKING_PROGRESS_INDICATOR)
-            advanceUntilIdle()
-            assertThat(privateSpaceViewModel.uiState)
-                .isEqualTo(PrivateSpaceUiState.SHOW_MOVE_FILES_DIALOG)
-        }
-
-    @RequiresFlagsEnabled(Flags.FLAG_PRIVATE_SPACE_FILE_LIMIT_CHECK_TIMEOUT)
-    @Test
-    fun onDocumentSelectionFromDocumentPicker_withFlagEnabled_validationSucceedsWithinTime_showsMoveFilesDialog() =
+    fun onDocumentSelectionFromDocumentPicker_validationSucceedsWithinTime_showsMoveFilesDialog() =
         runTest {
             val viewModelSpy = spy(privateSpaceViewModel)
             doAnswer {
@@ -294,7 +268,7 @@ class PrivateSpaceViewModelTest {
         }
 
     @Test
-    fun onDocumentSelectionFromDocumentPicker_withFlagEnabled_validationFailsWithinTime_skipMoveFilesDialog() =
+    fun onDocumentSelectionFromDocumentPicker_validationFailsWithinTime_skipMoveFilesDialog() =
         runTest {
             val viewModelSpy = spy(privateSpaceViewModel)
             doAnswer {
@@ -315,10 +289,8 @@ class PrivateSpaceViewModelTest {
                 .isNotEqualTo(PrivateSpaceUiState.SHOW_MOVE_FILES_DIALOG)
         }
 
-    @RequiresFlagsEnabled(Flags.FLAG_PRIVATE_SPACE_FILE_LIMIT_CHECK_TIMEOUT)
     @Test
-    fun onDocumentSelectionFromDocumentPicker_withFlagEnabled_whenFileLimitCheckTimesOut_showsMoveFilesDialog() =
-        runTest {
+    fun onDocumentSelectionFromDocumentPicker_whenFileLimitCheckTimesOut_showsMoveFilesDialog() = runTest {
             val viewModelSpy = spy(privateSpaceViewModel)
             doAnswer {
                     runBlocking { delay(PrivateSpaceViewModel.FILE_LIMIT_CHECK_TIMEOUT_MS + 10000) }
