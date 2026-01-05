@@ -19,7 +19,6 @@ import android.app.Activity.RESULT_OK
 import android.content.ContentResolver
 import android.content.Context
 import android.content.Intent
-import android.multiuser.Flags
 import android.net.Uri
 import android.os.Environment
 import android.util.Log
@@ -125,26 +124,18 @@ open class PrivateSpaceViewModel(
     ) {
         val uris = getValidatedUriList(resultIntent)
 
-        if (Flags.privateSpaceFileLimitCheckTimeout()) {
-            viewModelScope.launch {
-                val passedFileLimitChecks =
-                    withTimeoutOrNull(FILE_LIMIT_CHECK_TIMEOUT_MS) {
-                        validateSelectedFileLimits(uris, contentResolver)
-                    }
-                Log.d(
-                    TAG,
-                    "File limit checks result: ${passedFileLimitChecks?.let { "passed=$it" } ?: "timed out"}",
-                )
-                // Proceed if the check timed out or checks have passed
-                if (passedFileLimitChecks == null || passedFileLimitChecks) {
-                    showMoveFilesDialog(uris)
+        viewModelScope.launch {
+            val passedFileLimitChecks =
+                withTimeoutOrNull(FILE_LIMIT_CHECK_TIMEOUT_MS) {
+                    validateSelectedFileLimits(uris, contentResolver)
                 }
-            }
-        } else {
-            viewModelScope.launch {
-                if (validateSelectedFileLimits(uris, contentResolver)) {
-                    showMoveFilesDialog(uris)
-                }
+            Log.d(
+                TAG,
+                "File limit checks result: ${passedFileLimitChecks?.let { "passed=$it" } ?: "timed out"}",
+            )
+            // Proceed if the check timed out or checks have passed
+            if (passedFileLimitChecks == null || passedFileLimitChecks) {
+                showMoveFilesDialog(uris)
             }
         }
     }
