@@ -23,7 +23,7 @@
     <string name="move_files_dialog_title" msgid="4288920082565374705">"فایل‌ها کپی یا منتقل شوند؟"</string>
     <string name="move_files_dialog_summary" msgid="5669539681627056766">"اگر این فایل‌ها را به فضای خصوصی‌تان منتقل کنید، از پوشه‌های اصلی‌شان برداشته می‌شوند"</string>
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"انتقال"</string>
-    <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"کپی"</string>
+    <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"کپی کردن"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"لغو"</string>
     <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{درحال کپی کردن # فایل}one{درحال کپی کردن # فایل}other{درحال کپی کردن # فایل}}"</string>
     <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{درحال انتقال # فایل}one{درحال انتقال # فایل}other{درحال انتقال # فایل}}"</string>
