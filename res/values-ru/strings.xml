@@ -23,7 +23,7 @@
     <string name="move_files_dialog_title" msgid="4288920082565374705">"Копировать или переместить файлы?"</string>
     <string name="move_files_dialog_summary" msgid="5669539681627056766">"Если вы переместите файлы в частное пространство, они будут удалены из папок, в которых сейчас находятся."</string>
     <string name="move_files_dialog_button_label_move" msgid="1751064793113192183">"Переместить"</string>
-    <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Копировать"</string>
+    <string name="move_files_dialog_button_label_copy" msgid="7432216057718935377">"Скопировать"</string>
     <string name="move_files_dialog_button_label_cancel" msgid="1323427446951554831">"Отмена"</string>
     <string name="filetransfer_notification_copy_progress_title" msgid="1273317697415657776">"{count,plural, =1{Копирование # файла…}one{Копирование # файла…}few{Копирование # файлов…}many{Копирование # файлов…}other{Копирование # файла…}}"</string>
     <string name="filetransfer_notification_move_progress_title" msgid="6257049184801798568">"{count,plural, =1{Перемещение # файла…}one{Перемещение # файла…}few{Перемещение # файлов…}many{Перемещение # файлов…}other{Перемещение # файла…}}"</string>
