@@ -28,7 +28,6 @@
             android:theme="@style/Theme.TransparentActivity"
             android:excludeFromRecents="true"
             android:screenOrientation="user"
-            android:featureFlag="android.multiuser.enable_moving_content_into_private_space"
             android:label="@string/private_space_activity_label">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -41,12 +40,10 @@
         <service
             android:name=".filetransfer.FileTransferService"
             android:exported="false"
-            android:foregroundServiceType="mediaProcessing"
-            android:featureFlag="android.multiuser.enable_moving_content_into_private_space"/>
+            android:foregroundServiceType="mediaProcessing"/>
 
         <receiver android:name=".BootCompletedBroadcastReceiver"
-            android:exported="false"
-            android:featureFlag="android.multiuser.enable_moving_content_into_private_space">
+            android:exported="false">
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
             </intent-filter>

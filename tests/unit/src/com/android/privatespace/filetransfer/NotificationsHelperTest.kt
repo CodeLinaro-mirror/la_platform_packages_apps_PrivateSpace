@@ -22,8 +22,6 @@ import android.app.NotificationManager
 import android.content.Context
 import android.content.ContextWrapper
 import android.icu.text.MessageFormat
-import android.multiuser.Flags
-import android.platform.test.annotations.RequiresFlagsEnabled
 import android.platform.test.flag.junit.CheckFlagsRule
 import android.platform.test.flag.junit.DeviceFlagsValueProvider
 import androidx.test.platform.app.InstrumentationRegistry
@@ -50,7 +48,6 @@ import org.mockito.Mockito.verify
 import org.mockito.MockitoSession
 import org.mockito.kotlin.verifyNoMoreInteractions
 
-@RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
 @RunWith(BedsteadJUnit4::class)
 class NotificationsHelperTest {
     @get:Rule val checkFlagsRule: CheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()

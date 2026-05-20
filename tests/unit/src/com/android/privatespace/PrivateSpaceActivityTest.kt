@@ -21,13 +21,8 @@ import android.app.Instrumentation
 import android.content.ClipData
 import android.content.Context
 import android.content.Intent
-import android.multiuser.Flags
 import android.net.Uri
 import android.os.statsd.privatespace.AddButtonShortcutClick
-import android.platform.test.annotations.RequiresFlagsDisabled
-import android.platform.test.annotations.RequiresFlagsEnabled
-import android.platform.test.flag.junit.CheckFlagsRule
-import android.platform.test.flag.junit.DeviceFlagsValueProvider
 import android.util.StatsEvent
 import android.util.StatsEventTestUtils
 import android.util.StatsLog
@@ -51,7 +46,6 @@ import java.util.stream.Collectors.toList
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import org.hamcrest.core.AllOf.allOf
 import org.junit.After
-import org.junit.Assert.assertThrows
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -71,8 +65,6 @@ import org.mockito.kotlin.whenever
 class PrivateSpaceActivityTest {
 
     @get:Rule val intentsTestRule = IntentsRule()
-
-    @get:Rule val checkFlagsRule: CheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
 
     @Captor val statsEventCaptor = argumentCaptor<StatsEvent>()
 
@@ -94,17 +86,6 @@ class PrivateSpaceActivityTest {
     }
 
     @Test
-    @RequiresFlagsDisabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
-    fun intentActionMain_movingContentFlagDisabled_throws() {
-        val intent =
-            Intent(context, PrivateSpaceActivity::class.java).apply { action = Intent.ACTION_MAIN }
-        assertThrows(RuntimeException::class.java) {
-            ActivityScenario.launch<PrivateSpaceActivity>(intent)
-        }
-    }
-
-    @Test
-    @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
     fun intentActionAddFiles_triggersDocumentPickerIntent() {
         val intent =
             Intent(context, PrivateSpaceActivity::class.java).apply {
@@ -124,7 +105,6 @@ class PrivateSpaceActivityTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
     fun intentActionAddFiles_logsEvent() {
 
         val intent =
@@ -155,7 +135,6 @@ class PrivateSpaceActivityTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
     fun intentActionOpenMarketApp_finishesActivity() {
         val intent =
             Intent(context, PrivateSpaceActivity::class.java).apply {
@@ -169,7 +148,6 @@ class PrivateSpaceActivityTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
     fun intentActionOpenMarketApp_logsEvent() {
 
         val intent =
@@ -200,7 +178,6 @@ class PrivateSpaceActivityTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
     fun intentActionUnknown_finishesActivity() {
         val intent =
             Intent(context, PrivateSpaceActivity::class.java).apply {
@@ -215,7 +192,6 @@ class PrivateSpaceActivityTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
     fun intentActionNull_finishesActivity() {
         val intent = Intent(context, PrivateSpaceActivity::class.java) // action is null by default
 
@@ -227,7 +203,6 @@ class PrivateSpaceActivityTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
     fun intentActionAddFiles_activityResultNotOk_finishesActivity() {
         val launchIntent =
             Intent(context, PrivateSpaceActivity::class.java).apply {
@@ -242,7 +217,6 @@ class PrivateSpaceActivityTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
     fun documentsPickerResult_singleFile_updatesViewModelState() {
         val testUri: Uri = mock()
         whenever(testUri.userInfo).thenReturn("not null")
@@ -267,7 +241,6 @@ class PrivateSpaceActivityTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
     fun documentsPickerResult_multipleFiles_updatesViewModelState() {
         val testUri1: Uri = mock()
         val testUri2: Uri = mock()
@@ -310,7 +283,6 @@ class PrivateSpaceActivityTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
     fun addFiles_recreateActivity_retainsDialogStateAndDoesNotRelaunchPicker() {
         val testUri1: Uri = mock()
         val testUri2: Uri = mock()

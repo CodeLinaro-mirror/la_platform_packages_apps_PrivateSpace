@@ -17,12 +17,10 @@
 package com.android.privatespace
 
 import android.content.Context
-import android.multiuser.Flags
 import android.os.statsd.privatespace.FileSizeBucket
 import android.os.statsd.privatespace.NotificationEventType
 import android.os.statsd.privatespace.OperationType
 import android.os.statsd.privatespace.TransferResult
-import android.platform.test.annotations.RequiresFlagsEnabled
 import android.platform.test.flag.junit.CheckFlagsRule
 import android.platform.test.flag.junit.DeviceFlagsValueProvider
 import android.util.StatsEvent
@@ -53,7 +51,6 @@ import org.mockito.kotlin.mock
 import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
 
-@RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
 @RunWith(AndroidJUnit4::class)
 class PrivateSpaceActivityScreenTest {
 

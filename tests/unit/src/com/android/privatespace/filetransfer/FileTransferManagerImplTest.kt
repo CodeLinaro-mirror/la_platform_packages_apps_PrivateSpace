@@ -20,11 +20,9 @@ import android.content.ContentResolver
 import android.content.Context
 import android.content.ContextWrapper
 import android.database.Cursor
-import android.multiuser.Flags
 import android.net.Uri
 import android.os.statsd.privatespace.TransferErrorCode
 import android.os.statsd.privatespace.TransferResult
-import android.platform.test.annotations.RequiresFlagsEnabled
 import android.platform.test.flag.junit.CheckFlagsRule
 import android.platform.test.flag.junit.DeviceFlagsValueProvider
 import android.provider.DocumentsContract
@@ -64,7 +62,6 @@ import org.mockito.quality.Strictness
 
 private const val PATH = "PATH"
 
-@RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
 @RunWith(BedsteadJUnit4::class)
 class FileTransferManagerImplTest {
     @get:Rule val checkFlagsRule: CheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
