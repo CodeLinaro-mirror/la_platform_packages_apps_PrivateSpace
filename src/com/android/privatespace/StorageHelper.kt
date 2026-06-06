@@ -16,18 +16,23 @@
 
 package com.android.privatespace
 
-import android.content.Context
+import android.content.ContentResolver
 import android.net.Uri
 import android.os.Environment
 import android.os.StatFs
+import androidx.annotation.VisibleForTesting
 import java.io.FileNotFoundException
+import kotlinx.coroutines.CoroutineDispatcher
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.ensureActive
+import kotlinx.coroutines.withContext
 
 /** An interface declaring storage operations helper methods */
 interface StorageHelper {
-    fun getAvailableDeviceStorage(): Long
+    suspend fun getAvailableDeviceStorage(): Long
 
-    fun calculateTotalSize(
-        context: Context,
+    suspend fun calculateTotalSize(
+        contentResolver: ContentResolver,
         uris: List<Uri>,
         onError: (Uri, Exception) -> Unit,
     ): Long
@@ -37,36 +42,41 @@ interface StorageHelper {
 object StorageHelperImpl : StorageHelper {
     private const val AVAILABLE_DEVICE_STORAGE_BUFFER: Long = 256_000_000L
 
-    override fun getAvailableDeviceStorage(): Long {
-        val file = Environment.getExternalStorageDirectory()
-        val stat = StatFs(file.path)
-        val availableBytes = stat.availableBlocksLong * stat.blockSizeLong
-        return availableBytes - AVAILABLE_DEVICE_STORAGE_BUFFER
-    }
+    @VisibleForTesting var ioDispatcher: CoroutineDispatcher = Dispatchers.IO
 
-    override fun calculateTotalSize(
-        context: Context,
+    override suspend fun getAvailableDeviceStorage(): Long =
+        withContext(ioDispatcher) {
+            val file = Environment.getExternalStorageDirectory()
+            val stat = StatFs(file.path)
+            val availableBytes = stat.availableBlocksLong * stat.blockSizeLong
+            (availableBytes - AVAILABLE_DEVICE_STORAGE_BUFFER)
+        }
+
+    override suspend fun calculateTotalSize(
+        contentResolver: ContentResolver,
         uris: List<Uri>,
         onError: (Uri, Exception) -> Unit,
-    ): Long {
-        var totalBytes: Long = 0
-        for (fileUri in uris) {
-            try {
-                context.contentResolver.openFileDescriptor(fileUri, "r")?.use { fileDescriptor ->
-                    totalBytes += fileDescriptor.statSize
-                }
-                    ?: run {
-                        onError(
-                            fileUri,
-                            IllegalStateException(
-                                "A null ParcelFileDescriptor was returned from ContentResolver"
-                            ),
-                        )
+    ): Long =
+        withContext(ioDispatcher) {
+            var totalBytes: Long = 0
+            for (fileUri in uris) {
+                ensureActive()
+                try {
+                    contentResolver.openFileDescriptor(fileUri, "r")?.use { fileDescriptor ->
+                        totalBytes += fileDescriptor.statSize
                     }
-            } catch (e: FileNotFoundException) {
-                onError(fileUri, e)
+                        ?: run {
+                            onError(
+                                fileUri,
+                                IllegalStateException(
+                                    "A null ParcelFileDescriptor was returned from ContentResolver"
+                                ),
+                            )
+                        }
+                } catch (e: FileNotFoundException) {
+                    onError(fileUri, e)
+                }
             }
+            totalBytes
         }
-        return totalBytes
-    }
 }

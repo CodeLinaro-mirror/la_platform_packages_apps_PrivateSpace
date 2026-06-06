@@ -22,6 +22,7 @@ import android.net.Uri
 import android.os.Environment
 import android.os.IBinder
 import android.util.Log
+import androidx.annotation.OpenForTesting
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -30,7 +31,8 @@ import kotlinx.coroutines.launch
  * An object responsible for starting a foreground service to copy/move the user selected files into
  * private space.
  */
-class FileTransferService(
+@OpenForTesting
+open class FileTransferService(
     private val serviceScope: CoroutineScope = CoroutineScope(Dispatchers.IO)
 ) : Service() {
     companion object {
@@ -49,7 +51,17 @@ class FileTransferService(
         private const val TAG: String = "FileTransferService"
     }
 
-    var uris: List<Uri>? = null
+    private lateinit var notificationsHelper: NotificationsHelper
+    private lateinit var fileTransferManager: IFileTransferManager
+    private lateinit var fileTransferStateRepository: FileTransferStateRepository
+    private var uris: List<Uri>? = null
+
+    override fun onCreate() {
+        super.onCreate()
+        notificationsHelper = initializeNotificationsHelper()
+        fileTransferStateRepository = initializeFileTransferStateRepository()
+        fileTransferManager = initializeFileTransferManager(notificationsHelper)
+    }
 
     override fun onStartCommand(intent: Intent, flags: Int, startId: Int): Int {
         val uris: ArrayList<Uri>? =
@@ -66,35 +78,24 @@ class FileTransferService(
                 return@let
             }
 
-            val notificationsHelper = NotificationsHelper(applicationContext)
             notificationsHelper.createNotificationChannel()
-
-            val fileTransferImpl =
-                FileTransferManagerImpl(
-                    notificationsHelper,
-                    applicationContext,
-                    FileTransferStateRepository,
-                )
 
             serviceScope.launch {
                 startForeground(
                     notificationsHelper.notificationId,
                     notificationsHelper.buildProgressNotification(0, numberOfFiles, keepOriginal),
                 )
-                fileTransferImpl.transferFiles(it, keepOriginal, destinationPath)
-                FileTransferStateRepository.saveState(
+                fileTransferManager.transferFiles(it, keepOriginal, destinationPath)
+                fileTransferStateRepository.saveState(
                     applicationContext,
                     keepOriginal,
                     transferInProgress = false,
                 )
                 stopForeground(STOP_FOREGROUND_REMOVE)
                 stopSelf()
-                fileTransferImpl.postEndOfTransferNotification(numberOfFiles, keepOriginal)
+                fileTransferManager.postEndOfTransferNotification(numberOfFiles, keepOriginal)
             }
-        }
-            ?:
-            // TODO(b/401000421): Notify the user that we are unable to read the files
-            Log.e(TAG, "Unable to parse uris from the intent: $intent")
+        } ?: Log.e(TAG, "Unable to parse uris from the intent: $intent")
 
         return START_NOT_STICKY
     }
@@ -104,7 +105,6 @@ class FileTransferService(
     }
 
     override fun onDestroy() {
-        // TODO (b/400701740): Add tests for releasing the permissions
         if (keepOriginal) {
             uris?.forEach { uri ->
                 try {
@@ -118,5 +118,26 @@ class FileTransferService(
                 }
             }
         }
+    }
+
+    @OpenForTesting
+    open fun initializeNotificationsHelper(): NotificationsHelper {
+        return NotificationsHelper(applicationContext)
+    }
+
+    @OpenForTesting
+    open fun initializeFileTransferStateRepository(): FileTransferStateRepository {
+        return FileTransferStateRepository
+    }
+
+    @OpenForTesting
+    open fun initializeFileTransferManager(
+        notificationsHelper: NotificationsHelper
+    ): IFileTransferManager {
+        return FileTransferManagerImpl(
+            notificationsHelper,
+            applicationContext,
+            FileTransferStateRepository,
+        )
     }
 }

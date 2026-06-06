@@ -22,15 +22,14 @@ import android.app.NotificationManager
 import android.content.Context
 import android.content.ContextWrapper
 import android.icu.text.MessageFormat
-import android.multiuser.Flags
-import android.platform.test.annotations.RequiresFlagsEnabled
 import android.platform.test.flag.junit.CheckFlagsRule
 import android.platform.test.flag.junit.DeviceFlagsValueProvider
 import androidx.test.platform.app.InstrumentationRegistry
 import com.android.bedstead.harrier.BedsteadJUnit4
-import com.android.bedstead.harrier.annotations.EnumTestParameter
-import com.android.bedstead.harrier.annotations.IntTestParameter
 import com.android.privatespace.R
+import com.android.privatespace.annotation.NumberOfFilesTestParameter
+import com.android.privatespace.annotation.TransferType
+import com.android.privatespace.annotation.TransferTypeTestParameter
 import com.google.common.truth.Truth.assertThat
 import java.util.HashMap
 import java.util.Locale
@@ -49,7 +48,6 @@ import org.mockito.Mockito.verify
 import org.mockito.MockitoSession
 import org.mockito.kotlin.verifyNoMoreInteractions
 
-@RequiresFlagsEnabled(Flags.FLAG_ENABLE_MOVING_CONTENT_INTO_PRIVATE_SPACE)
 @RunWith(BedsteadJUnit4::class)
 class NotificationsHelperTest {
     @get:Rule val checkFlagsRule: CheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
@@ -240,9 +238,8 @@ class NotificationsHelperTest {
 
     @Test
     fun testDifferentNotificationHelpersHaveDifferentIds() {
-        assertThat(notificationsHelper.notificationId).isNotEqualTo(
-            NotificationsHelper(mockContext).notificationId
-        )
+        assertThat(notificationsHelper.notificationId)
+            .isNotEqualTo(NotificationsHelper(mockContext).notificationId)
     }
 
     private fun verifySuccessfulCompletionNotification(
@@ -360,18 +357,5 @@ class NotificationsHelperTest {
         val arguments = HashMap<String, Any>()
         arguments.put(COUNT_NOTIFICATION_ARGUMENT_KEY, count)
         return msgFormat.format(arguments)
-    }
-
-    @IntTestParameter(1, 10)
-    @Retention(AnnotationRetention.RUNTIME)
-    private annotation class NumberOfFilesTestParameter
-
-    @EnumTestParameter(TransferType::class)
-    @Retention(AnnotationRetention.RUNTIME)
-    private annotation class TransferTypeTestParameter
-
-    enum class TransferType {
-        COPY,
-        MOVE,
     }
 }
