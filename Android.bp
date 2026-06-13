@@ -19,7 +19,6 @@ android_library {
     manifest: "AndroidManifest.xml",
     srcs: [
         "src/**/*.kt",
-        ":statslog-privatespace-java-gen",
     ],
     static_libs: [
         "androidx.appcompat_appcompat",
@@ -29,6 +28,7 @@ android_library {
         "androidx.compose.runtime_runtime",
         "androidx.datastore_datastore-preferences",
         "dynamiccolors",
+        "statslog-privatespace",
     ],
     resource_dirs: ["res"],
     platform_apis: true,
@@ -52,10 +52,10 @@ android_app {
     ],
 }
 
-genrule {
-    name: "statslog-privatespace-java-gen",
-    tools: ["stats-log-api-gen"],
-    cmd: "$(location stats-log-api-gen) --java $(out) --module privatespace" +
-        " --javaPackage com.android.privatespace --javaClass PrivateSpaceStatsLog",
-    out: ["com/android/privatespace/PrivateSpaceStatsLog.java"],
+java_stats_log_library {
+    name: "statslog-privatespace",
+    module_name: "privatespace",
+    package_name: "com.android.privatespace",
+    class_name: "PrivateSpaceStatsLog",
+    sdk_version: "system_current",
 }
