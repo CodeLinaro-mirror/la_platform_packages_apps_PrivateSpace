@@ -58,7 +58,7 @@ open class PrivateSpaceViewModel(
         internal const val FILE_LIMIT_CHECK_TIMEOUT_MS = 3_000L // 3 seconds
     }
 
-    open var uiState by mutableStateOf(PrivateSpaceUiState.STARTED)
+    var uiState by mutableStateOf(PrivateSpaceUiState.STARTED)
         private set
 
     var isPreviousTransferCopy: Boolean = true
